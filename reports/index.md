@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_29 Nov 2026 01:21_
+_29 Nov 2026 19:16_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -13,7 +13,7 @@ _29 Nov 2026 01:21_
 | [FOODLINK](FOODLINK.md) | 2026-11-30 | 59 | NEUTRAL | +12.3% | 19% |
 | [AJPACK](AJPACK.md) | 2026-12-03 | 54 | NEUTRAL | +18.1% | — |
 | [SWARA](SWARA.md) | 2026-12-04 | 54 | NEUTRAL | +9.9% | 32% |
-| [AIRPRO](AIRPRO.md) | 2026-12-01 | 52 | NEUTRAL | +12.6% | — |
+| [AIRPRO](AIRPRO.md) | 2026-12-01 | 53 | NEUTRAL | +12.6% | — |
 
 ## Suggested applications
 
@@ -44,7 +44,7 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 - **FOODLINK** — score 59 below cutoff 61
 - **AJPACK** — score 54 below cutoff 61
 - **SWARA** — score 54 below cutoff 61
-- **AIRPRO** — score 52 below cutoff 61
+- **AIRPRO** — score 53 below cutoff 61
 
 ## Closed and listed
 

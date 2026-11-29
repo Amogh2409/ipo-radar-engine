@@ -1,7 +1,7 @@
 [
   {
     "symbol": "MATANGI",
-    "ts": "2026-11-29T01:21:17",
+    "ts": "2026-11-29T19:15:46",
     "score": 65.5,
     "grade": "APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -192,13 +192,13 @@
       "symbol": "MATANGI",
       "name": "Matangi Rubber Limited",
       "clock": {
-        "now_ist": "2026-11-29T01:21:17+05:30",
+        "now_ist": "2026-11-29T19:15:46+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-03T17:00+05:30",
         "submit_by": "2026-12-03T16:00+05:30",
         "mandate_by": "2026-12-03T16:40+05:30",
-        "countdown": "111h 38m",
+        "countdown": "93h 44m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -214,7 +214,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 03 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 111h 38m"
+          "time to cut-off: 93h 44m"
         ]
       },
       "alerts": [],
@@ -283,7 +283,7 @@
   },
   {
     "symbol": "MONOMARK",
-    "ts": "2026-11-29T01:21:33",
+    "ts": "2026-11-29T19:16:08",
     "score": 62.2,
     "grade": "APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -473,13 +473,13 @@
       "symbol": "MONOMARK",
       "name": "Monomark Engineering (India) Limited",
       "clock": {
-        "now_ist": "2026-11-29T01:21:33+05:30",
+        "now_ist": "2026-11-29T19:16:08+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-04T17:00+05:30",
         "submit_by": "2026-12-04T16:00+05:30",
         "mandate_by": "2026-12-04T16:40+05:30",
-        "countdown": "135h 38m",
+        "countdown": "117h 43m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -495,7 +495,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 04 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 135h 38m"
+          "time to cut-off: 117h 43m"
         ]
       },
       "alerts": [],
@@ -558,8 +558,8 @@
   },
   {
     "symbol": "FOODLINK",
-    "ts": "2026-11-29T01:20:46",
-    "score": 58.6,
+    "ts": "2026-11-29T19:15:06",
+    "score": 58.8,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - moderate upside",
     "stance_longterm": "average - no strong long-term case",
@@ -750,13 +750,13 @@
       "symbol": "FOODLINK",
       "name": "Foodlink F&B Holdings (India) Limited",
       "clock": {
-        "now_ist": "2026-11-29T01:20:46+05:30",
+        "now_ist": "2026-11-29T19:15:06+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-11-30T17:00+05:30",
         "submit_by": "2026-11-30T16:00+05:30",
         "mandate_by": "2026-11-30T16:40+05:30",
-        "countdown": "39h 39m",
+        "countdown": "21h 44m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -772,16 +772,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 30 Nov 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 39h 39m"
+          "time to cut-off: 21h 44m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 18.4,
-      "valuation": 18.8,
-      "financials": 20.8
+      "demand": 22.9,
+      "valuation": 16.6,
+      "financials": 18.5
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -845,7 +845,7 @@
   },
   {
     "symbol": "AJPACK",
-    "ts": "2026-11-29T01:20:57",
+    "ts": "2026-11-29T19:15:20",
     "score": 54.2,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -992,13 +992,13 @@
       "symbol": "AJPACK",
       "name": "A J Packaging Limited",
       "clock": {
-        "now_ist": "2026-11-29T01:20:57+05:30",
+        "now_ist": "2026-11-29T19:15:20+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-03T17:00+05:30",
         "submit_by": "2026-12-03T16:00+05:30",
         "mandate_by": "2026-12-03T16:40+05:30",
-        "countdown": "111h 39m",
+        "countdown": "93h 44m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1014,7 +1014,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 03 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 111h 39m"
+          "time to cut-off: 93h 44m"
         ]
       },
       "alerts": [],
@@ -1080,7 +1080,7 @@
   },
   {
     "symbol": "SWARA",
-    "ts": "2026-11-29T01:21:58",
+    "ts": "2026-11-29T19:16:41",
     "score": 54.1,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - moderate upside",
@@ -1272,13 +1272,13 @@
       "symbol": "SWARA",
       "name": "Swara Baby Products Limited",
       "clock": {
-        "now_ist": "2026-11-29T01:21:58+05:30",
+        "now_ist": "2026-11-29T19:16:41+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-04T17:00+05:30",
         "submit_by": "2026-12-04T16:00+05:30",
         "mandate_by": "2026-12-04T16:40+05:30",
-        "countdown": "135h 38m",
+        "countdown": "117h 43m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1294,7 +1294,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 04 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 135h 38m"
+          "time to cut-off: 117h 43m"
         ]
       },
       "alerts": [],
@@ -1365,8 +1365,8 @@
   },
   {
     "symbol": "AIRPRO",
-    "ts": "2026-11-29T01:20:46",
-    "score": 52.1,
+    "ts": "2026-11-29T19:15:06",
+    "score": 53.2,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - moderate upside",
     "stance_longterm": "average - no strong long-term case",
@@ -1509,13 +1509,13 @@
       "symbol": "AIRPRO",
       "name": "Airpro Technology India Limited",
       "clock": {
-        "now_ist": "2026-11-29T01:20:46+05:30",
+        "now_ist": "2026-11-29T19:15:06+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-01T17:00+05:30",
         "submit_by": "2026-12-01T16:00+05:30",
         "mandate_by": "2026-12-01T16:40+05:30",
-        "countdown": "63h 39m",
+        "countdown": "45h 44m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1531,16 +1531,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 01 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 63h 39m"
+          "time to cut-off: 45h 44m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 13.7,
-      "valuation": 21.0,
-      "financials": 23.3
+      "demand": 18.4,
+      "valuation": 18.8,
+      "financials": 20.8
     },
     "valuation": {
       "sector_key": "unclassified",
