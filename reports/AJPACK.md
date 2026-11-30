@@ -1,6 +1,6 @@
 # A J Packaging Limited (AJPACK)
 
-**NEUTRAL** · score **54/100** · confidence 36%
+**NEUTRAL** · score **52/100** · confidence 36%
 
 ## Issue
 
@@ -8,10 +8,10 @@
 |---|---|
 | Price band | ₹175 – ₹180 |
 | Lot size | — |
-| Issue size | ₹54 Cr |
+| Issue size | ₹39 Cr |
 | Dates | 2026-12-01 → 2026-12-03 |
 | Registrar | Mufg Intime India Private Limited |
-| Lead managers | D & A Financial Service Private Limited |
+| Lead managers | D, A Financial Service Private Limited |
 
 ## Valuation
 
@@ -27,7 +27,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹24** (+13.7%) via ipowatch
+Grey market premium: **₹20** (+11.4%) via ipowatch
 
 ## Demand — posterior view
 
@@ -45,9 +45,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+18.1%**
-- Likely range: -6.2% to +42.4%
-- Probability of a positive listing: **77%**
+- Central estimate: **+17.0%**
+- Likely range: -6.5% to +40.5%
+- Probability of a positive listing: **76%**
 
 ## Allotment odds
 
@@ -56,17 +56,18 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 87h 12m to the UPI mandate cut-off
+- Phase: **pre_open**, 67h 24m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-03T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 03 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 87h 12m
+  - time to cut-off: 67h 24m
 
 ## Why it scores where it does
 
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
+- GMP fading - late enthusiasm is cooling
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.4% on average
 
@@ -76,4 +77,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (17.8%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 30 Nov 2026 01:49 by IPO Radar. Analysis only — not investment advice.*
+*Generated 30 Nov 2026 21:36 by IPO Radar. Analysis only — not investment advice.*

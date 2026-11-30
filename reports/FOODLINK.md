@@ -35,7 +35,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹3** (+1.7%) via ipowatch
+Grey market premium: **₹1** (+0.6%) via ipowatch
 
 ## Demand — posterior view
 
@@ -49,32 +49,31 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
+_Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+12.3%**
-- Likely range: -7.9% to +32.4%
-- Probability of a positive listing: **73%**
+- Central estimate: **+11.7%**
+- Likely range: -8.1% to +31.5%
+- Probability of a positive listing: **72%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,898 | lottery | 19.4% | 15 |
-| RETAIL | 13 | ₹193,674 | lottery | 19.4% | 15 |
+| RETAIL | 1 | ₹14,898 | lottery | 18.9% | 15 |
+| RETAIL | 13 | ₹193,674 | lottery | 18.9% | 15 |
 | sNII | 14 | ₹208,572 | lottery | 72.2% | 56 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **final_day_morning**, 15h 12m to the UPI mandate cut-off
+- Phase: **closed**, closed to the UPI mandate cut-off
 - Mandate cut-off: **2026-11-30T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 30 Nov 17:00 IST.
-  - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 15h 12m
+- Bidding has closed.
+  - window shut - nothing to do
 
 ## Why it scores where it does
 
@@ -91,4 +90,4 @@ _Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — 
 - RoNW (17.4%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 30 Nov 2026 01:49 by IPO Radar. Analysis only — not investment advice.*
+*Generated 30 Nov 2026 21:36 by IPO Radar. Analysis only — not investment advice.*
