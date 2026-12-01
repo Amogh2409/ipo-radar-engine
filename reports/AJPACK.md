@@ -56,12 +56,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 67h 24m to the UPI mandate cut-off
+- Phase: **early**, 57h 51m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-03T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 03 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 67h 24m
+  - time to cut-off: 57h 51m
 
 ## Why it scores where it does
 
@@ -77,4 +77,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (17.8%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 30 Nov 2026 21:36 by IPO Radar. Analysis only — not investment advice.*
+*Generated 01 Dec 2026 07:10 by IPO Radar. Analysis only — not investment advice.*

@@ -1,7 +1,7 @@
 [
   {
     "symbol": "MATANGI",
-    "ts": "2026-11-30T21:35:44",
+    "ts": "2026-12-01T07:09:12",
     "score": 64.2,
     "grade": "APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -191,13 +191,13 @@
       "symbol": "MATANGI",
       "name": "Matangi Rubber Limited",
       "clock": {
-        "now_ist": "2026-11-30T21:35:44+05:30",
-        "phase": "pre_open",
+        "now_ist": "2026-12-01T07:09:12+05:30",
+        "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-03T17:00+05:30",
         "submit_by": "2026-12-03T16:00+05:30",
         "mandate_by": "2026-12-03T16:40+05:30",
-        "countdown": "67h 24m",
+        "countdown": "57h 50m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -213,7 +213,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 03 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 67h 24m"
+          "time to cut-off: 57h 50m"
         ]
       },
       "alerts": [],
@@ -282,7 +282,7 @@
   },
   {
     "symbol": "MONOMARK",
-    "ts": "2026-11-30T21:36:05",
+    "ts": "2026-12-01T07:09:39",
     "score": 60.3,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -473,13 +473,13 @@
       "symbol": "MONOMARK",
       "name": "Monomark Engineering (India) Limited",
       "clock": {
-        "now_ist": "2026-11-30T21:36:05+05:30",
+        "now_ist": "2026-12-01T07:09:39+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-04T17:00+05:30",
         "submit_by": "2026-12-04T16:00+05:30",
         "mandate_by": "2026-12-04T16:40+05:30",
-        "countdown": "91h 23m",
+        "countdown": "81h 50m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -495,7 +495,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 04 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 91h 23m"
+          "time to cut-off: 81h 50m"
         ]
       },
       "alerts": [],
@@ -557,294 +557,8 @@
     "veto": {}
   },
   {
-    "symbol": "FOODLINK",
-    "ts": "2026-11-30T21:35:03",
-    "score": 58.6,
-    "grade": "NEUTRAL",
-    "stance_listing": "apply for listing gains - moderate upside",
-    "stance_longterm": "average - no strong long-term case",
-    "confidence": 0.45,
-    "factors": {
-      "valuation": 46.0,
-      "financials": 80.0,
-      "demand": 68.0,
-      "gmp": 39.1,
-      "structure": 55.0,
-      "regime": 58.7,
-      "qualitative": 50.0
-    },
-    "reasons": [
-      "EPS CAGR +100%",
-      "institutional book strong at 12.9x projected QIB",
-      "demand still early (22% of the bid window elapsed) - projections are indicative only",
-      "GMP fading - late enthusiasm is cooling",
-      "anchor book could not be read from the RHP",
-      "recent IPOs listed +7.4% on average"
-    ],
-    "risks": [
-      "RoNW 17.4% - modest returns on capital",
-      "RoNW (17.4%) only just clears Cost of Equity (13.7%) - thin economic spread"
-    ],
-    "expected_listing_gain_pct": 11.7,
-    "listing_gain_range": [
-      -8.1,
-      31.5
-    ],
-    "p_positive_listing": 0.723,
-    "allotment": {
-      "RETAIL:1": {
-        "category": "RETAIL",
-        "subscription_x": 6.464297608771573,
-        "lots_applied": 1,
-        "ticket_value": 14898.0,
-        "p_single": 0.18851239513095305,
-        "expected_lots": 0.18851239513095305,
-        "p_any_multi": 0.18851239513095308,
-        "expected_lots_multi": 0.18851239513095305,
-        "mechanism": "lottery",
-        "max_allottees": null,
-        "est_applications": null,
-        "note": "lottery for 1 lot; ~1.22 mean lots/application against 6.46x"
-      },
-      "RETAIL:13": {
-        "category": "RETAIL",
-        "subscription_x": 6.464297608771573,
-        "lots_applied": 13,
-        "ticket_value": 193674.0,
-        "p_single": 0.18851239513095305,
-        "expected_lots": 0.18851239513095305,
-        "p_any_multi": 0.18851239513095308,
-        "expected_lots_multi": 0.18851239513095305,
-        "mechanism": "lottery",
-        "max_allottees": null,
-        "est_applications": null,
-        "note": "lottery for 1 lot; ~1.22 mean lots/application against 6.46x"
-      },
-      "sNII:14": {
-        "category": "sNII",
-        "subscription_x": 19.39289282631472,
-        "lots_applied": 14,
-        "ticket_value": 208572.0,
-        "p_single": 0.7219139571071643,
-        "expected_lots": 0.7219139571071643,
-        "p_any_multi": 0.7219139571071643,
-        "expected_lots_multi": 0.7219139571071643,
-        "mechanism": "lottery",
-        "max_allottees": null,
-        "est_applications": null,
-        "note": "lottery for 1 lot; ~14.00 mean lots/application against 19.39x"
-      }
-    },
-    "projected_subscription": {
-      "QIB": 12.93,
-      "NII": 16.16,
-      "sNII": 19.39,
-      "bNII": 14.54,
-      "RETAIL": 6.46
-    },
-    "llm": {},
-    "posteriors": {
-      "QIB": {
-        "category": "QIB",
-        "median": 12.93,
-        "mean": 36.99,
-        "p10": 2.02,
-        "p90": 82.9,
-        "ci80": [
-          2.02,
-          82.9
-        ],
-        "log_sd": 1.45,
-        "confidence": 0.192,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 12.93,
-        "drivers": {
-          "size_small": 0.48,
-          "prior_only": 1.0
-        }
-      },
-      "NII": {
-        "category": "NII",
-        "median": 16.16,
-        "mean": 49.78,
-        "p10": 2.36,
-        "p90": 110.49,
-        "ci80": [
-          2.36,
-          110.49
-        ],
-        "log_sd": 1.5,
-        "confidence": 0.182,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 16.16,
-        "drivers": {
-          "size_small": 0.48,
-          "prior_only": 1.0
-        }
-      },
-      "sNII": {
-        "category": "sNII",
-        "median": 19.39,
-        "mean": 59.73,
-        "p10": 2.84,
-        "p90": 132.59,
-        "ci80": [
-          2.84,
-          132.59
-        ],
-        "log_sd": 1.5,
-        "confidence": 0.182,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 19.39,
-        "drivers": {
-          "size_small": 0.48,
-          "prior_only": 1.0
-        }
-      },
-      "bNII": {
-        "category": "bNII",
-        "median": 14.54,
-        "mean": 48.35,
-        "p10": 2.0,
-        "p90": 106.02,
-        "ci80": [
-          2.0,
-          106.02
-        ],
-        "log_sd": 1.55,
-        "confidence": 0.172,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 14.54,
-        "drivers": {
-          "size_small": 0.48,
-          "prior_only": 1.0
-        }
-      },
-      "RETAIL": {
-        "category": "RETAIL",
-        "median": 6.46,
-        "mean": 11.22,
-        "p10": 1.68,
-        "p90": 24.83,
-        "ci80": [
-          1.68,
-          24.83
-        ],
-        "log_sd": 1.05,
-        "confidence": 0.312,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 6.46,
-        "drivers": {
-          "size_small": 0.48,
-          "prior_only": 1.0
-        }
-      }
-    },
-    "guardrails": {},
-    "tday": {
-      "symbol": "FOODLINK",
-      "name": "Foodlink F&B Holdings (India) Limited",
-      "clock": {
-        "now_ist": "2026-11-30T21:35:03+05:30",
-        "phase": "closed",
-        "is_final_day": true,
-        "cutoff_at": "2026-11-30T17:00+05:30",
-        "submit_by": "2026-11-30T16:00+05:30",
-        "mandate_by": "2026-11-30T16:40+05:30",
-        "countdown": "closed",
-        "source": "NSE issue circular"
-      },
-      "spikes": {},
-      "advice": {
-        "action": "WAIT",
-        "category": null,
-        "lots": null,
-        "shares": null,
-        "capital": null,
-        "bid_price_instruction": "",
-        "p_allot": null,
-        "expected_profit": null,
-        "deadline_text": "Bidding has closed.",
-        "rationale": [
-          "window shut - nothing to do"
-        ]
-      },
-      "alerts": [],
-      "max_level": "INFO"
-    },
-    "weights_used": {
-      "demand": 25.0,
-      "valuation": 15.6,
-      "financials": 17.4
-    },
-    "valuation": {
-      "sector_key": "unclassified",
-      "capital_intensity": 0.45,
-      "ev_status": "missing EPS or PAT",
-      "pe": 34.85,
-      "pb": 4.34,
-      "ronw_pct": 17.35,
-      "loss_making": false,
-      "eps_cagr_pct": 100.0,
-      "benchmark_pe": 24.0,
-      "benchmark_source": "sector heuristic",
-      "peer_note": "RHP states no comparable listed peers",
-      "pe_vs_benchmark": 1.45,
-      "peg": 0.35,
-      "pb_implied_pe": 25.0,
-      "pe_score": 46.0,
-      "ev_weight": 0.0,
-      "valuation_basis": "P/E only - EV/EBITDA unavailable (missing EPS or PAT)",
-      "valuation_score": 46.0,
-      "valuation_score_raw": 46.0,
-      "eps_trend": "rising every year",
-      "risk_free_pct": 6.75,
-      "beta": 1.07,
-      "risk_free_source": "fallback assumption",
-      "cfo_cr": 29.9,
-      "ebitda_cr": 16.2,
-      "cash_conversion": 1.85,
-      "cash_conversion_status": "healthy (185% of EBITDA)",
-      "cost_of_equity_pct": 13.74,
-      "eva_spread_pct": 3.61,
-      "eva_verdict": "marginal",
-      "eva_flag": "RoNW (17.4%) only just clears Cost of Equity (13.7%) - thin economic spread",
-      "eva_risk_flags": [
-        "RoNW (17.4%) only just clears Cost of Equity (13.7%) - thin economic spread"
-      ],
-      "quality_score": 80.0,
-      "quality_score_raw": 80.0,
-      "implied_pe_note": "34.9x FY2026 diluted EPS"
-    },
-    "regime": {
-      "recent_listing_avg_pct": 7.4,
-      "recent_listing_n": 23
-    },
-    "anchors": {
-      "total": 0,
-      "compounders": [],
-      "flippers": [],
-      "neutral": [],
-      "compounder_ratio": 0.0,
-      "flipper_ratio": 0.0,
-      "quality_score": 50.0,
-      "overhang_risk": "UNKNOWN",
-      "flags": [
-        "anchor book could not be read from the RHP"
-      ],
-      "dropped": 0,
-      "day30": {}
-    },
-    "veto": {}
-  },
-  {
     "symbol": "AIRPRO",
-    "ts": "2026-11-30T21:35:03",
+    "ts": "2026-12-01T07:08:18",
     "score": 54.2,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - moderate upside",
@@ -988,13 +702,13 @@
       "symbol": "AIRPRO",
       "name": "Airpro Technology India Limited",
       "clock": {
-        "now_ist": "2026-11-30T21:35:03+05:30",
-        "phase": "early",
-        "is_final_day": false,
+        "now_ist": "2026-12-01T07:08:18+05:30",
+        "phase": "final_day_morning",
+        "is_final_day": true,
         "cutoff_at": "2026-12-01T17:00+05:30",
         "submit_by": "2026-12-01T16:00+05:30",
         "mandate_by": "2026-12-01T16:40+05:30",
-        "countdown": "19h 24m",
+        "countdown": "9h 51m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1010,11 +724,17 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 01 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 19h 24m"
+          "time to cut-off: 9h 51m"
         ]
       },
-      "alerts": [],
-      "max_level": "INFO"
+      "alerts": [
+        {
+          "level": "WATCH",
+          "kind": "final_day",
+          "message": "AIRPRO: closes today, 9h 51m to cut-off"
+        }
+      ],
+      "max_level": "WATCH"
     },
     "weights_used": {
       "demand": 22.9,
@@ -1071,7 +791,7 @@
   },
   {
     "symbol": "AJPACK",
-    "ts": "2026-11-30T21:35:18",
+    "ts": "2026-12-01T07:08:38",
     "score": 52.0,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - moderate upside",
@@ -1219,13 +939,13 @@
       "symbol": "AJPACK",
       "name": "A J Packaging Limited",
       "clock": {
-        "now_ist": "2026-11-30T21:35:18+05:30",
-        "phase": "pre_open",
+        "now_ist": "2026-12-01T07:08:38+05:30",
+        "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-03T17:00+05:30",
         "submit_by": "2026-12-03T16:00+05:30",
         "mandate_by": "2026-12-03T16:40+05:30",
-        "countdown": "67h 24m",
+        "countdown": "57h 51m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1241,7 +961,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 03 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 67h 24m"
+          "time to cut-off: 57h 51m"
         ]
       },
       "alerts": [],
@@ -1307,7 +1027,7 @@
   },
   {
     "symbol": "SWARA",
-    "ts": "2026-11-30T21:36:38",
+    "ts": "2026-12-01T07:10:20",
     "score": 51.9,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - moderate upside",
@@ -1500,13 +1220,13 @@
       "symbol": "SWARA",
       "name": "Swara Baby Products Limited",
       "clock": {
-        "now_ist": "2026-11-30T21:36:38+05:30",
+        "now_ist": "2026-12-01T07:10:20+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-04T17:00+05:30",
         "submit_by": "2026-12-04T16:00+05:30",
         "mandate_by": "2026-12-04T16:40+05:30",
-        "countdown": "91h 23m",
+        "countdown": "81h 49m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1522,7 +1242,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 04 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 91h 23m"
+          "time to cut-off: 81h 49m"
         ]
       },
       "alerts": [],

@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_30 Nov 2026 21:36_
+_01 Dec 2026 07:10_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -10,7 +10,6 @@ _30 Nov 2026 21:36_
 |---|---|---|---|---|---|
 | [MATANGI](MATANGI.md) | 2026-12-03 | 64 | APPLY | +20.7% | 25% |
 | [MONOMARK](MONOMARK.md) | 2026-12-04 | 60 | NEUTRAL | +25.6% | 27% |
-| [FOODLINK](FOODLINK.md) | 2026-11-30 | 59 | NEUTRAL | +11.7% | 19% |
 | [AIRPRO](AIRPRO.md) | 2026-12-01 | 54 | NEUTRAL | +12.6% | — |
 | [AJPACK](AJPACK.md) | 2026-12-03 | 52 | NEUTRAL | +17.0% | — |
 | [SWARA](SWARA.md) | 2026-12-04 | 52 | NEUTRAL | +8.9% | 31% |
@@ -40,7 +39,6 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 ### Skipped
 
 - **MONOMARK** — score 60 below cutoff 61
-- **FOODLINK** — score 59 below cutoff 61
 - **AIRPRO** — score 54 below cutoff 61
 - **AJPACK** — score 52 below cutoff 61
 - **SWARA** — score 52 below cutoff 61
@@ -51,6 +49,7 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 
 | IPO | Closed | Issue price | Our call | Predicted | Listed | Listing price | Listing gain | Current price | Now vs issue |
 |---|---|---|---|---|---|---|---|---|---|
+| [FOODLINK](FOODLINK.md) | 2026-11-30 | ₹191.00 | NEUTRAL | +11.7% | awaiting | — | — | — | — |
 | [SHREESIDHI](SHREESIDHI.md) | 2026-11-27 | ₹142.00 | APPLY | +13.1% | awaiting | — | — | — | — |
 | [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹132.59 | -2.5% |
 | [WATRANA](WATRANA.md) | 2026-11-23 | ₹245.00 | NEUTRAL | +19.4% | awaiting | — | — | — | — |
@@ -80,4 +79,3 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | [AONESTEELS](AONESTEELS.md) | 2026-09-28 | ₹405.00 | NEUTRAL | +14.4% | 2026-10-01 | ₹455.00 | +12.3% | ₹463.80 | +14.5% |
 | [MONEYVIEW](MONEYVIEW.md) | 2026-09-28 | ₹34.00 | STRONG APPLY | +41.8% | 2026-10-01 | ₹55.00 | +61.8% | ₹56.10 | +65.0% |
 | [MANIKA](MANIKA.md) | 2026-09-16 | ₹43.00 | APPLY | +27.2% | 2026-09-21 | ₹43.00 | +0.0% | ₹45.15 | +5.0% |
-| [VEEGALAND](VEEGALAND.md) | 2026-09-15 | ₹140.00 | APPLY | +20.5% | 2026-09-18 | ₹154.00 | +10.0% | ₹144.23 | +3.0% |
