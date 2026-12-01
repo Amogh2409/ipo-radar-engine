@@ -1,6 +1,6 @@
 # Matangi Rubber Limited (MATANGI)
 
-**APPLY** · score **64/100** · confidence 45%
+**APPLY** · score **66/100** · confidence 45%
 
 ## Issue
 
@@ -30,7 +30,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (RoNW reconciliation failed (
 
 _No bidding data yet._
 
-Grey market premium: **₹28** (+17.2%) via ipowatch
+Grey market premium: **₹34** (+20.9%) via ipowatch
 
 ## Demand — posterior view
 
@@ -44,38 +44,39 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+20.7%**
-- Likely range: -5.4% to +46.7%
-- Probability of a positive listing: **79%**
+- Central estimate: **+22.5%**
+- Likely range: -4.8% to +49.9%
+- Probability of a positive listing: **80%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,964 | lottery | 24.9% | 22 |
-| RETAIL | 13 | ₹194,532 | lottery | 24.9% | 22 |
+| RETAIL | 1 | ₹14,964 | lottery | 25.7% | 22 |
+| RETAIL | 13 | ₹194,532 | lottery | 25.7% | 22 |
 | sNII | 14 | ₹209,496 | lottery | 72.2% | 63 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 57h 50m to the UPI mandate cut-off
+- Phase: **early**, 36h 25m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-03T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 03 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 57h 50m
+  - time to cut-off: 36h 25m
 
 ## Why it scores where it does
 
 - RoNW 21.0% - strong returns on capital
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
+- GMP firming into close
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.4% on average
 
@@ -84,4 +85,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (21.0%) only just clears Cost of Equity (15.2%) - thin economic spread
 
 ---
-*Generated 01 Dec 2026 07:10 by IPO Radar. Analysis only — not investment advice.*
+*Generated 02 Dec 2026 04:36 by IPO Radar. Analysis only — not investment advice.*

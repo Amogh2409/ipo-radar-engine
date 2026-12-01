@@ -1,6 +1,6 @@
 # A J Packaging Limited (AJPACK)
 
-**NEUTRAL** · score **52/100** · confidence 36%
+**NEUTRAL** · score **57/100** · confidence 36%
 
 ## Issue
 
@@ -27,7 +27,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹20** (+11.4%) via ipowatch
+Grey market premium: **₹26** (+14.9%) via ipowatch
 
 ## Demand — posterior view
 
@@ -41,13 +41,13 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+17.0%**
-- Likely range: -6.5% to +40.5%
-- Probability of a positive listing: **76%**
+- Central estimate: **+18.7%**
+- Likely range: -6.0% to +43.4%
+- Probability of a positive listing: **78%**
 
 ## Allotment odds
 
@@ -56,18 +56,18 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **early**, 57h 51m to the UPI mandate cut-off
+- Phase: **early**, 36h 25m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-03T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 03 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 57h 51m
+  - time to cut-off: 36h 25m
 
 ## Why it scores where it does
 
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- GMP fading - late enthusiasm is cooling
+- GMP firming into close
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.4% on average
 
@@ -77,4 +77,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (17.8%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 01 Dec 2026 07:10 by IPO Radar. Analysis only — not investment advice.*
+*Generated 02 Dec 2026 04:36 by IPO Radar. Analysis only — not investment advice.*

@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_01 Dec 2026 07:10_
+_02 Dec 2026 04:36_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,19 +8,20 @@ _01 Dec 2026 07:10_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [MATANGI](MATANGI.md) | 2026-12-03 | 64 | APPLY | +20.7% | 25% |
+| [MATANGI](MATANGI.md) | 2026-12-03 | 66 | APPLY | +22.5% | 26% |
 | [MONOMARK](MONOMARK.md) | 2026-12-04 | 60 | NEUTRAL | +25.6% | 27% |
-| [AIRPRO](AIRPRO.md) | 2026-12-01 | 54 | NEUTRAL | +12.6% | — |
-| [AJPACK](AJPACK.md) | 2026-12-03 | 52 | NEUTRAL | +17.0% | — |
-| [SWARA](SWARA.md) | 2026-12-04 | 52 | NEUTRAL | +8.9% | 31% |
+| [ENCUBE](ENCUBE.md) | 2026-12-07 | 57 | NEUTRAL | +19.2% | 66% |
+| [AJPACK](AJPACK.md) | 2026-12-03 | 57 | NEUTRAL | +18.7% | — |
+| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | 56 | NEUTRAL | +8.5% | 30% |
+| [SWARA](SWARA.md) | 2026-12-04 | 54 | NEUTRAL | +9.4% | 32% |
 
 ## Suggested applications
 
 | PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
 |---|---|---|---|---|---|---|
-| #1 | MATANGI | RETAIL | 1 | ₹14,964 | 25% | ₹770 |
+| #1 | MATANGI | RETAIL | 1 | ₹14,964 | 26% | ₹864 |
 
-Capital deployed **₹14,964** of ₹500,000, expected profit **₹770** (5.14% on blocked funds).
+Capital deployed **₹14,964** of ₹500,000, expected profit **₹864** (5.78% on blocked funds).
 
 ### Cash flow projection
 
@@ -39,9 +40,10 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 ### Skipped
 
 - **MONOMARK** — score 60 below cutoff 61
-- **AIRPRO** — score 54 below cutoff 61
-- **AJPACK** — score 52 below cutoff 61
-- **SWARA** — score 52 below cutoff 61
+- **ENCUBE** — score 57 below cutoff 61
+- **AJPACK** — score 57 below cutoff 61
+- **TRAVELPLUS** — score 56 below cutoff 61
+- **SWARA** — score 54 below cutoff 61
 
 ## Closed and listed
 
@@ -49,11 +51,12 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 
 | IPO | Closed | Issue price | Our call | Predicted | Listed | Listing price | Listing gain | Current price | Now vs issue |
 |---|---|---|---|---|---|---|---|---|---|
+| [AIRPRO](AIRPRO.md) | 2026-12-01 | ₹99.00 | NEUTRAL | +12.6% | awaiting | — | — | — | — |
 | [FOODLINK](FOODLINK.md) | 2026-11-30 | ₹191.00 | NEUTRAL | +11.7% | awaiting | — | — | — | — |
 | [SHREESIDHI](SHREESIDHI.md) | 2026-11-27 | ₹142.00 | APPLY | +13.1% | awaiting | — | — | — | — |
-| [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹132.59 | -2.5% |
+| [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹133.81 | -1.6% |
 | [WATRANA](WATRANA.md) | 2026-11-23 | ₹245.00 | NEUTRAL | +19.4% | awaiting | — | — | — | — |
-| [CRYSTALCP](CRYSTALCP.md) | 2026-11-20 | ₹272.00 | NEUTRAL | +14.5% | 2026-11-26 | ₹278.00 | +2.2% | ₹247.50 | -9.0% |
+| [CRYSTALCP](CRYSTALCP.md) | 2026-11-20 | ₹272.00 | NEUTRAL | +14.5% | 2026-11-26 | ₹278.00 | +2.2% | ₹251.74 | -7.4% |
 | BOMBAYCOATEDSPECIALS | 2026-11-02 | ₹82.00 | — | — | awaiting | — | — | — | — |
 | MKSONSFINEJEWELS | 2026-10-30 | ₹162.00 | — | — | awaiting | — | — | — | — |
 | BLSPOLYMERS | 2026-10-29 | ₹150.00 | — | — | awaiting | — | — | — | — |
@@ -68,14 +71,13 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | [GCFZCZP](GCFZCZP.md) | 2026-10-09 | ₹10.00 | NEUTRAL | +31.5% | awaiting | — | — | — | — |
 | [RKFAL](RKFAL.md) | 2026-10-07 | ₹82.00 | NEUTRAL | +11.9% | awaiting | — | — | — | — |
 | [EVENTIONS](EVENTIONS.md) | 2026-10-05 | ₹118.00 | NEUTRAL | +11.0% | awaiting | — | — | — | — |
-| [NITYAS](NITYAS.md) | 2026-10-05 | ₹75.00 | NEUTRAL | +6.4% | 2026-11-05 | ₹68.41 | -8.8% | ₹62.07 | -17.2% |
-| [VNL](VNL.md) | 2026-10-05 | ₹220.00 | NEUTRAL | +7.0% | 2026-11-05 | ₹104.79 | -52.4% | ₹112.54 | -48.8% |
-| [SHAHINVEST](SHAHINVEST.md) | 2026-09-30 | ₹167.00 | NEUTRAL | +19.3% | 2026-10-06 | ₹171.00 | +2.4% | ₹137.04 | -17.9% |
-| [SRIT](SRIT.md) | 2026-09-30 | ₹130.00 | STRONG APPLY | +35.2% | 2026-10-06 | ₹148.00 | +13.8% | ₹125.19 | -3.7% |
-| [ACEVECTOR](ACEVECTOR.md) | 2026-09-29 | ₹32.00 | AVOID | +7.6% | 2026-10-05 | ₹28.32 | -11.5% | ₹18.78 | -41.3% |
-| [GERMAN](GERMAN.md) | 2026-09-29 | ₹139.00 | APPLY | +18.2% | 2026-10-05 | ₹142.00 | +2.2% | ₹108.76 | -21.8% |
-| [ORIENTCABL](ORIENTCABL.md) | 2026-09-29 | ₹272.00 | STRONG APPLY | +36.2% | 2026-10-05 | ₹450.00 | +65.4% | ₹374.80 | +37.8% |
-| [RUNWALENTR](RUNWALENTR.md) | 2026-09-29 | ₹302.00 | NEUTRAL | +7.4% | 2026-10-05 | ₹305.00 | +1.0% | ₹249.75 | -17.3% |
-| [AONESTEELS](AONESTEELS.md) | 2026-09-28 | ₹405.00 | NEUTRAL | +14.4% | 2026-10-01 | ₹455.00 | +12.3% | ₹463.80 | +14.5% |
-| [MONEYVIEW](MONEYVIEW.md) | 2026-09-28 | ₹34.00 | STRONG APPLY | +41.8% | 2026-10-01 | ₹55.00 | +61.8% | ₹56.10 | +65.0% |
-| [MANIKA](MANIKA.md) | 2026-09-16 | ₹43.00 | APPLY | +27.2% | 2026-09-21 | ₹43.00 | +0.0% | ₹45.15 | +5.0% |
+| [NITYAS](NITYAS.md) | 2026-10-05 | ₹75.00 | NEUTRAL | +6.4% | 2026-11-05 | ₹68.41 | -8.8% | ₹61.13 | -18.5% |
+| [VNL](VNL.md) | 2026-10-05 | ₹220.00 | NEUTRAL | +7.0% | 2026-11-05 | ₹104.79 | -52.4% | ₹113.22 | -48.5% |
+| [SHAHINVEST](SHAHINVEST.md) | 2026-09-30 | ₹167.00 | NEUTRAL | +19.3% | 2026-10-06 | ₹171.00 | +2.4% | ₹139.04 | -16.7% |
+| [SRIT](SRIT.md) | 2026-09-30 | ₹130.00 | STRONG APPLY | +35.2% | 2026-10-06 | ₹148.00 | +13.8% | ₹119.32 | -8.2% |
+| [ACEVECTOR](ACEVECTOR.md) | 2026-09-29 | ₹32.00 | AVOID | +7.6% | 2026-10-05 | ₹28.32 | -11.5% | ₹18.96 | -40.8% |
+| [GERMAN](GERMAN.md) | 2026-09-29 | ₹139.00 | APPLY | +18.2% | 2026-10-05 | ₹142.00 | +2.2% | ₹109.26 | -21.4% |
+| [ORIENTCABL](ORIENTCABL.md) | 2026-09-29 | ₹272.00 | STRONG APPLY | +36.2% | 2026-10-05 | ₹450.00 | +65.4% | ₹370.60 | +36.3% |
+| [RUNWALENTR](RUNWALENTR.md) | 2026-09-29 | ₹302.00 | NEUTRAL | +7.4% | 2026-10-05 | ₹305.00 | +1.0% | ₹251.01 | -16.9% |
+| [AONESTEELS](AONESTEELS.md) | 2026-09-28 | ₹405.00 | NEUTRAL | +14.4% | 2026-10-01 | ₹455.00 | +12.3% | ₹467.15 | +15.3% |
+| [MONEYVIEW](MONEYVIEW.md) | 2026-09-28 | ₹34.00 | STRONG APPLY | +41.8% | 2026-10-01 | ₹55.00 | +61.8% | ₹55.92 | +64.5% |
