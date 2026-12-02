@@ -1,6 +1,6 @@
 # Swara Baby Products Limited (SWARA)
 
-**NEUTRAL** · score **54/100** · confidence 45%
+**NEUTRAL** · score **52/100** · confidence 45%
 
 ## Issue
 
@@ -34,7 +34,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹2** (+1.9%) via ipowatch
+Grey market premium: **₹1** (+1.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -48,37 +48,38 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
 | RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 10.9%, valuation 22.3%, financials 24.8% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+9.4%**
-- Likely range: -8.8% to +27.6%
-- Probability of a positive listing: **70%**
+- Central estimate: **+8.9%**
+- Likely range: -8.9% to +26.8%
+- Probability of a positive listing: **69%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,985 | lottery | 31.6% | 43 |
-| RETAIL | 13 | ₹194,805 | lottery | 31.6% | 43 |
+| RETAIL | 1 | ₹14,985 | lottery | 30.8% | 42 |
+| RETAIL | 13 | ₹194,805 | lottery | 30.8% | 42 |
 | sNII | 14 | ₹209,790 | proportionate | 100.0% | 135 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 60h 24m to the UPI mandate cut-off
+- Phase: **early**, 48h 53m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-04T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 04 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 60h 24m
+  - time to cut-off: 48h 53m
 
 ## Why it scores where it does
 
 - priced at 26.2x vs 45x benchmark - a discount
 - demand still early (22% of the bid window elapsed) - projections are indicative only
+- GMP fading - late enthusiasm is cooling
 - anchor book could not be read from the RHP
 - selling holders exiting at 7.7x their cost
 - recent IPOs listed +7.4% on average
@@ -90,4 +91,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (17.3%) only just clears Cost of Equity (15.8%) - thin economic spread
 
 ---
-*Generated 02 Dec 2026 04:36 by IPO Radar. Analysis only — not investment advice.*
+*Generated 02 Dec 2026 16:08 by IPO Radar. Analysis only — not investment advice.*

@@ -1,6 +1,6 @@
 # Monomark Engineering (India) Limited (MONOMARK)
 
-**NEUTRAL** · score **60/100** · confidence 36%
+**NEUTRAL** · score **61/100** · confidence 36%
 
 ## Issue
 
@@ -27,7 +27,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹17** (+28.3%) via ipowatch
+Grey market premium: **₹18** (+30.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -41,32 +41,32 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 10.9%, valuation 22.3%, financials 24.8% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+25.6%**
-- Likely range: -3.9% to +55.0%
+- Central estimate: **+26.4%**
+- Likely range: -3.7% to +56.5%
 - Probability of a positive listing: **81%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,625 | lottery | 27.0% | 61 |
-| RETAIL | 13 | ₹190,125 | lottery | 27.0% | 61 |
+| RETAIL | 1 | ₹14,625 | lottery | 27.2% | 61 |
+| RETAIL | 13 | ₹190,125 | lottery | 27.2% | 61 |
 | sNII | 14 | ₹204,750 | lottery | 72.2% | 162 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 60h 25m to the UPI mandate cut-off
+- Phase: **early**, 48h 54m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-04T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 04 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 60h 25m
+  - time to cut-off: 48h 54m
 
 ## Why it scores where it does
 
@@ -74,10 +74,10 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - High-Spread Compounder: RoNW (22.2%) exceeds Cost of Equity (13.9%) by 8.3pp
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- strong grey market premium (+28.3%)
+- strong grey market premium (+30.0%)
 - GMP fading - late enthusiasm is cooling
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.4% on average
 
 ---
-*Generated 02 Dec 2026 04:36 by IPO Radar. Analysis only — not investment advice.*
+*Generated 02 Dec 2026 16:08 by IPO Radar. Analysis only — not investment advice.*
