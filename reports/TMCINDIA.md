@@ -69,12 +69,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 144h 51m to the UPI mandate cut-off
+- Phase: **pre_open**, 127h 11m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-08T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 08 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 144h 51m
+  - time to cut-off: 127h 11m
 
 ## Why it scores where it does
 
@@ -85,11 +85,11 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - no GMP observed
 - anchor book could not be read from the RHP
 - selling holders exiting at 148.6x their cost
-- recent IPOs listed +7.4% on average
+- recent IPOs listed +7.1% on average
 
 ## Risks
 
 - priced at 45.7x vs 24x benchmark - demanding
 
 ---
-*Generated 02 Dec 2026 16:08 by IPO Radar. Analysis only — not investment advice.*
+*Generated 03 Dec 2026 09:49 by IPO Radar. Analysis only — not investment advice.*

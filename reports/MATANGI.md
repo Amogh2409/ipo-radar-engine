@@ -44,7 +44,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 18.9%, valuation 18.5%, financials 20.6% — demand earns influence as the book fills._
+_Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -64,12 +64,12 @@ _Score weighting right now: demand 18.9%, valuation 18.5%, financials 20.6% — 
 
 ## Execution
 
-- Phase: **early**, 24h 54m to the UPI mandate cut-off
+- Phase: **final_day_morning**, 7h 14m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-03T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 03 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 24h 54m
+  - time to cut-off: 7h 14m
 
 ## Why it scores where it does
 
@@ -78,11 +78,11 @@ _Score weighting right now: demand 18.9%, valuation 18.5%, financials 20.6% — 
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - GMP firming into close
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.4% on average
+- recent IPOs listed +7.1% on average
 
 ## Risks
 
 - RoNW (21.0%) only just clears Cost of Equity (15.2%) - thin economic spread
 
 ---
-*Generated 02 Dec 2026 16:08 by IPO Radar. Analysis only — not investment advice.*
+*Generated 03 Dec 2026 09:49 by IPO Radar. Analysis only — not investment advice.*

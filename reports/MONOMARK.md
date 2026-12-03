@@ -1,6 +1,6 @@
 # Monomark Engineering (India) Limited (MONOMARK)
 
-**NEUTRAL** · score **61/100** · confidence 36%
+**APPLY** · score **61/100** · confidence 36%
 
 ## Issue
 
@@ -41,7 +41,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 10.9%, valuation 22.3%, financials 24.8% — demand earns influence as the book fills._
+_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -61,12 +61,12 @@ _Score weighting right now: demand 10.9%, valuation 22.3%, financials 24.8% — 
 
 ## Execution
 
-- Phase: **early**, 48h 54m to the UPI mandate cut-off
+- Phase: **early**, 31h 14m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-04T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 04 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 48h 54m
+  - time to cut-off: 31h 14m
 
 ## Why it scores where it does
 
@@ -77,7 +77,7 @@ _Score weighting right now: demand 10.9%, valuation 22.3%, financials 24.8% — 
 - strong grey market premium (+30.0%)
 - GMP fading - late enthusiasm is cooling
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.4% on average
+- recent IPOs listed +7.1% on average
 
 ---
-*Generated 02 Dec 2026 16:08 by IPO Radar. Analysis only — not investment advice.*
+*Generated 03 Dec 2026 09:49 by IPO Radar. Analysis only — not investment advice.*
