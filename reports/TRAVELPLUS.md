@@ -1,6 +1,6 @@
 # Travelstack Tech Ltd. (TRAVELPLUS)
 
-**NEUTRAL** · score **59/100** · confidence 46%
+**NEUTRAL** · score **57/100** · confidence 53%
 
 ## Issue
 
@@ -36,11 +36,11 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer i
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| NII | 5,987,816 | 0 | 0.00x | 4.90x |
-| QIB | 11,975,633 | 0 | 0.00x | 3.92x |
-| RETAIL | 3,991,878 | 113,597 | 0.03x | 1.55x |
-| bNII | 3,991,878 | 0 | 0.00x | 4.41x |
-| sNII | 1,995,938 | 0 | 0.00x | 5.88x |
+| NII | 5,679,871 | 29,835 | 0.01x | 0.74x |
+| QIB | 11,359,743 | 2,771,085 | 0.24x | 13.88x |
+| RETAIL | 3,786,580 | 344,080 | 0.09x | 0.70x |
+| bNII | 3,786,581 | 17,510 | 0.00x | 1.08x |
+| sNII | 1,893,290 | 12,325 | 0.01x | 0.49x |
 
 Grey market premium: **₹2** (+1.2%) via ipowatch
 
@@ -50,49 +50,44 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| NII | 0.00x | **4.90x** | 0.87x – 27.67x | 22% |
-| QIB | 0.00x | **3.92x** | 0.74x – 20.89x | 23% |
-| RETAIL | 0.03x | **1.55x** | 0.46x – 5.19x | 36% |
-| bNII | 0.00x | **4.41x** | 0.74x – 26.38x | 20% |
-| sNII | 0.00x | **5.88x** | 1.04x – 33.20x | 22% |
+| NII | 0.01x | **0.74x** | 0.26x – 2.10x | 43% |
+| QIB | 0.24x | **13.88x** | 4.10x – 46.95x | 36% |
+| RETAIL | 0.09x | **0.70x** | 0.41x – 1.18x | 75% |
+| bNII | 0.00x | **1.08x** | 0.35x – 3.35x | 39% |
+| sNII | 0.01x | **0.49x** | 0.19x – 1.28x | 47% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 8.4%, valuation 23.5%, financials 26.1% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+6.3%**
-- Likely range: -9.4% to +22.0%
-- Probability of a positive listing: **66%**
+- Central estimate: **+7.5%**
+- Likely range: -7.1% to +22.0%
+- Probability of a positive listing: **70%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,875 | lottery | 80.2% | 68 |
-| RETAIL | 13 | ₹193,375 | lottery | 80.2% | 68 |
-| sNII | 14 | ₹208,250 | proportionate | 100.0% | 170 |
-
-> Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
-
-## Macro regime
-
-- Regime score **88.0/100**, stress 0.00
+| RETAIL | 1 | ₹14,875 | full | 100.0% | 85 |
+| RETAIL | 13 | ₹193,375 | full | 100.0% | 1,105 |
+| sNII | 14 | ₹208,250 | full | 100.0% | 1,190 |
 
 ## Execution
 
-- Phase: **early**, 101h 49m to the UPI mandate cut-off
+- Phase: **early**, 86h 48m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-08T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 08 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 101h 49m
+  - time to cut-off: 86h 48m
 
 ## Why it scores where it does
 
 - RoNW 26.6% - strong returns on capital
 - EPS CAGR +100%
 - High-Spread Compounder: RoNW (26.6%) exceeds Cost of Equity (15.2%) by 11.4pp
-- demand still early (26% of the bid window elapsed) - projections are indicative only
+- institutional book strong at 13.9x projected QIB
+- demand still early (49% of the bid window elapsed) - projections are indicative only
 - GMP firming into close
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.1% on average
@@ -103,4 +98,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - Aggressive Accruals Warning: Negative/weak operating cash flow (CFO) despite reported accounting profit.
 
 ---
-*Generated 04 Dec 2026 11:11 by IPO Radar. Analysis only — not investment advice.*
+*Generated 05 Dec 2026 02:13 by IPO Radar. Analysis only — not investment advice.*

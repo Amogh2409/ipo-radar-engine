@@ -1,6 +1,6 @@
 # InCred Holdings Ltd. (INCREDHOLDINGS)
 
-**NEUTRAL** · score **51/100** · confidence 28%
+**AVOID** · score **49/100** · confidence 28%
 
 ## Issue
 
@@ -53,18 +53,14 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
-## Macro regime
-
-- Regime score **88.0/100**, stress 0.00
-
 ## Execution
 
-- Phase: **pre_open**, 173h 48m to the UPI mandate cut-off
+- Phase: **pre_open**, 158h 46m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-11T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 11 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 173h 48m
+  - time to cut-off: 158h 46m
 
 ## Why it scores where it does
 
@@ -74,4 +70,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.1% on average
 
 ---
-*Generated 04 Dec 2026 11:11 by IPO Radar. Analysis only — not investment advice.*
+*Generated 05 Dec 2026 02:13 by IPO Radar. Analysis only — not investment advice.*

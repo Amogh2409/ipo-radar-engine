@@ -1,0 +1,91 @@
+# Milestone Gears Limited (MILEGEARS)
+
+**NEUTRAL** · score **54/100** · confidence 36%
+
+## Issue
+
+| | |
+|---|---|
+| Price band | ₹211 – ₹222 |
+| Lot size | 67 shares (₹14,874) |
+| Issue size | ₹1,026 Cr |
+| Dates | 2026-12-08 → 2026-12-10 |
+| Registrar | KFin Technologies Limited |
+| Lead managers | JM Financial Limited, AXIS Capital Limited, Motilal Oswal Investment Advisors Limited |
+
+## Valuation
+
+| Metric | Value |
+|---|---|
+| P/E at cap price | 59.68x |
+| P/B at cap price | 12.47x |
+| EBITDA (latest FY) | ₹50 Cr |
+| Cash flow from operations | ₹39 Cr |
+| Cash conversion (CFO/EBITDA) | 0.77x |
+| RoNW (latest FY) | 20.91% |
+| NAV per share | ₹17.80 |
+
+EPS trajectory: FY24 ₹0.75 → FY25 ₹2.45 → FY26 ₹3.72
+
+_Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer is 104% of implied market cap)._
+
+## Demand
+
+_No bidding data yet._
+
+## Demand — posterior view
+
+_Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
+
+| Category | Now | Posterior median | 80% interval | Confidence |
+|---|---|---|---|---|
+| QIB | 0.00x | **8.00x** | 1.25x – 51.30x | 19% |
+| NII | 0.00x | **10.00x** | 1.46x – 68.37x | 18% |
+| sNII | 0.00x | **12.00x** | 1.76x – 82.04x | 18% |
+| bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
+| RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
+
+_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+
+## Listing expectation
+
+- Central estimate: **+22.8%**
+- Likely range: -4.7% to +50.4%
+- Probability of a positive listing: **80%**
+
+## Allotment odds
+
+| Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
+|---|---|---|---|---|---|
+| RETAIL | 1 | ₹14,874 | lottery | 30.0% | 20 |
+| RETAIL | 13 | ₹193,362 | lottery | 30.0% | 20 |
+| sNII | 14 | ₹208,236 | proportionate | 100.0% | 67 |
+
+> Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
+
+## Execution
+
+- Phase: **pre_open**, 134h 46m to the UPI mandate cut-off
+- Mandate cut-off: **2026-12-10T17:00+05:30 IST** (NSE issue circular)
+- Call: **WAIT**
+- Decide from 14:00 IST on the closing day; mandate cut-off 10 Dec 17:00 IST.
+  - QIB demand lands late - the book is not yet informative enough to commit against
+  - time to cut-off: 134h 46m
+
+## Why it scores where it does
+
+- RoNW 20.9% - strong returns on capital
+- EPS CAGR +123%
+- High-Spread Compounder: RoNW (20.9%) exceeds Cost of Equity (13.7%) by 7.2pp
+- demand still early (22% of the bid window elapsed) - projections are indicative only
+- no GMP observed
+- mostly fresh capital (78%) into the business
+- anchor book could not be read from the RHP
+- recent IPOs listed +7.1% on average
+
+## Risks
+
+- priced at 59.7x vs 10x benchmark - demanding
+
+---
+*Generated 05 Dec 2026 02:13 by IPO Radar. Analysis only — not investment advice.*
