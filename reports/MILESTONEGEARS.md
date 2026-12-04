@@ -1,0 +1,77 @@
+# Milestone Gears Ltd. (MILESTONEGEARS)
+
+**NEUTRAL** · score **51/100** · confidence 28%
+
+## Issue
+
+| | |
+|---|---|
+| Price band | ₹211 – ₹222 |
+| Lot size | 67 shares (₹14,874) |
+| Issue size | ₹975 Cr |
+| Dates | 2026-12-08 → 2026-12-10 |
+| Registrar | — |
+
+## Valuation
+
+| Metric | Value |
+|---|---|
+
+_Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
+
+## Demand
+
+_No bidding data yet._
+
+## Demand — posterior view
+
+_Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
+
+| Category | Now | Posterior median | 80% interval | Confidence |
+|---|---|---|---|---|
+| QIB | 0.00x | **8.00x** | 1.25x – 51.30x | 19% |
+| NII | 0.00x | **10.00x** | 1.46x – 68.37x | 18% |
+| sNII | 0.00x | **12.00x** | 1.76x – 82.04x | 18% |
+| bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
+| RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
+
+_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+
+## Listing expectation
+
+- Central estimate: **+22.0%**
+- Likely range: -5.0% to +49.0%
+- Probability of a positive listing: **79%**
+
+## Allotment odds
+
+| Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
+|---|---|---|---|---|---|
+| RETAIL | 1 | ₹14,874 | lottery | 30.0% | 20 |
+| RETAIL | 13 | ₹193,362 | lottery | 30.0% | 20 |
+| sNII | 14 | ₹208,236 | proportionate | 100.0% | 67 |
+
+> Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
+
+## Macro regime
+
+- Regime score **88.0/100**, stress 0.00
+
+## Execution
+
+- Phase: **pre_open**, 149h 48m to the UPI mandate cut-off
+- Mandate cut-off: **2026-12-10T17:00+05:30 IST** (close date + 17:00 IST)
+- Call: **WAIT**
+- Decide from 14:00 IST on the closing day; mandate cut-off 10 Dec 17:00 IST.
+  - QIB demand lands late - the book is not yet informative enough to commit against
+  - time to cut-off: 149h 48m
+
+## Why it scores where it does
+
+- demand still early (22% of the bid window elapsed) - projections are indicative only
+- no GMP observed
+- anchor book could not be read from the RHP
+- recent IPOs listed +7.1% on average
+
+---
+*Generated 04 Dec 2026 11:11 by IPO Radar. Analysis only — not investment advice.*

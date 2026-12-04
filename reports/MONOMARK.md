@@ -1,6 +1,6 @@
-# Monomark Engineering (India) Limited (MONOMARK)
+# Monomark Engineering (India) Ltd. (MONOMARK)
 
-**APPLY** · score **61/100** · confidence 36%
+**APPLY** · score **66/100** · confidence 52%
 
 ## Issue
 
@@ -25,7 +25,13 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 ## Demand
 
-_No bidding data yet._
+| Category | Offered | Bid | Current | Projected final |
+|---|---|---|---|---|
+| NII | 4,399,200 | 406,851,552 | 92.48x | 187.26x |
+| QIB | 5,844,150 | 5,016,978 | 0.86x | 2.94x |
+| RETAIL | 10,242,375 | 395,103,555 | 38.58x | 51.17x |
+| bNII | 2,932,800 | 259,295,616 | 88.41x | 202.04x |
+| sNII | 1,466,400 | 147,555,936 | 100.62x | 181.53x |
 
 Grey market premium: **₹18** (+30.0%) via ipowatch
 
@@ -35,49 +41,52 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| QIB | 0.00x | **12.93x** | 2.02x – 82.90x | 19% |
-| NII | 0.00x | **16.16x** | 2.36x – 110.49x | 18% |
-| sNII | 0.00x | **19.39x** | 2.84x – 132.59x | 18% |
-| bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
-| RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
+| NII | 92.48x | **187.26x** | 128.14x – 273.65x | 85% |
+| QIB | 0.86x | **2.94x** | 1.88x – 4.60x | 80% |
+| RETAIL | 38.58x | **51.17x** | 38.58x – 68.60x | 90% |
+| bNII | 88.41x | **202.04x** | 135.15x – 302.03x | 84% |
+| sNII | 100.62x | **181.53x** | 126.85x – 259.80x | 86% |
 
-_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
+_Score weighting right now: demand 21.1%, valuation 17.5%, financials 19.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+26.4%**
-- Likely range: -3.7% to +56.5%
-- Probability of a positive listing: **81%**
+- Central estimate: **+27.5%**
+- Likely range: +6.5% to +48.5%
+- Probability of a positive listing: **90%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,625 | lottery | 27.2% | 61 |
-| RETAIL | 13 | ₹190,125 | lottery | 27.2% | 61 |
-| sNII | 14 | ₹204,750 | lottery | 72.2% | 162 |
+| RETAIL | 1 | ₹14,625 | lottery | 3.8% | 9 |
+| RETAIL | 13 | ₹190,125 | lottery | 3.8% | 9 |
+| sNII | 14 | ₹204,750 | lottery | 7.7% | 17 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
+## Macro regime
+
+- Regime score **88.0/100**, stress 0.00
+
 ## Execution
 
-- Phase: **early**, 31h 14m to the UPI mandate cut-off
+- Phase: **final_day_morning**, 5h 54m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-04T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 04 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 31h 14m
+  - time to cut-off: 5h 54m
 
 ## Why it scores where it does
 
 - RoNW 22.2% - strong returns on capital
 - High-Spread Compounder: RoNW (22.2%) exceeds Cost of Equity (13.9%) by 8.3pp
-- institutional book strong at 12.9x projected QIB
-- demand still early (22% of the bid window elapsed) - projections are indicative only
+- heavy retail demand (51.2x) - allotment will be a lottery
 - strong grey market premium (+30.0%)
 - GMP fading - late enthusiasm is cooling
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.1% on average
 
 ---
-*Generated 03 Dec 2026 09:49 by IPO Radar. Analysis only — not investment advice.*
+*Generated 04 Dec 2026 11:11 by IPO Radar. Analysis only — not investment advice.*

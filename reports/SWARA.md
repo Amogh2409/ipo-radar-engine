@@ -1,6 +1,6 @@
-# Swara Baby Products Limited (SWARA)
+# Swara Baby Products Ltd. (SWARA)
 
-**NEUTRAL** · score **52/100** · confidence 45%
+**AVOID** · score **48/100** · confidence 64%
 
 ## Issue
 
@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹105 – ₹111 |
 | Lot size | 135 shares (₹14,985) |
-| Issue size | ₹846 Cr |
+| Issue size | ₹800 Cr |
 | Dates | 2026-12-02 → 2026-12-04 |
 | Registrar | MUFG Intime India Private Limited |
 | Lead managers | JM Financial Limited, Avendus Capital Private Limited |
@@ -32,9 +32,16 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 ## Demand
 
-_No bidding data yet._
+| Category | Offered | Bid | Current | Projected final |
+|---|---|---|---|---|
+| EMPLOYEE | 130,834 | 163,366 | 1.25x | 1.76x |
+| NII | 11,410,714 | 1,079,392 | 0.09x | 0.25x |
+| QIB | 15,214,286 | 6,332,432 | 0.42x | 1.44x |
+| RETAIL | 26,625,000 | 5,037,162 | 0.19x | 0.32x |
+| bNII | 7,607,143 | 503,716 | 0.07x | 0.20x |
+| sNII | 3,803,571 | 539,696 | 0.14x | 0.32x |
 
-Grey market premium: **₹1** (+1.0%) via ipowatch
+Grey market premium: **₹0** (+0.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -42,43 +49,46 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| QIB | 0.00x | **8.00x** | 1.25x – 51.30x | 19% |
-| NII | 0.00x | **10.00x** | 1.46x – 68.37x | 18% |
-| sNII | 0.00x | **12.00x** | 1.76x – 82.04x | 18% |
-| bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
-| RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
+| EMPLOYEE | 1.25x | **1.76x** | 1.31x – 2.38x | 90% |
+| NII | 0.09x | **0.25x** | 0.17x – 0.36x | 85% |
+| QIB | 0.42x | **1.44x** | 0.92x – 2.26x | 80% |
+| RETAIL | 0.19x | **0.32x** | 0.24x – 0.42x | 90% |
+| bNII | 0.07x | **0.20x** | 0.13x – 0.30x | 84% |
+| sNII | 0.14x | **0.32x** | 0.22x – 0.45x | 86% |
 
-_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
+_Score weighting right now: demand 21.1%, valuation 17.5%, financials 19.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+8.9%**
-- Likely range: -8.9% to +26.8%
-- Probability of a positive listing: **69%**
+- Central estimate: **+1.5%**
+- Likely range: -7.1% to +10.1%
+- Probability of a positive listing: **57%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,985 | lottery | 30.8% | 42 |
-| RETAIL | 13 | ₹194,805 | lottery | 30.8% | 42 |
-| sNII | 14 | ₹209,790 | proportionate | 100.0% | 135 |
+| RETAIL | 1 | ₹14,985 | full | 100.0% | 135 |
+| RETAIL | 13 | ₹194,805 | full | 100.0% | 1,755 |
+| sNII | 14 | ₹209,790 | full | 100.0% | 1,890 |
 
-> Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
+## Macro regime
+
+- Regime score **88.0/100**, stress 0.00
 
 ## Execution
 
-- Phase: **early**, 31h 13m to the UPI mandate cut-off
+- Phase: **final_day_morning**, 5h 53m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-04T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 04 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 31h 13m
+  - time to cut-off: 5h 53m
 
 ## Why it scores where it does
 
 - priced at 26.2x vs 45x benchmark - a discount
-- demand still early (22% of the bid window elapsed) - projections are indicative only
+- grey market flat or negative
 - GMP fading - late enthusiasm is cooling
 - anchor book could not be read from the RHP
 - selling holders exiting at 7.7x their cost
@@ -91,4 +101,4 @@ _Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — 
 - RoNW (17.3%) only just clears Cost of Equity (15.8%) - thin economic spread
 
 ---
-*Generated 03 Dec 2026 09:49 by IPO Radar. Analysis only — not investment advice.*
+*Generated 04 Dec 2026 11:11 by IPO Radar. Analysis only — not investment advice.*
