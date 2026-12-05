@@ -1,6 +1,6 @@
 # Encube Ethicals Ltd. (ENCUBE)
 
-**APPLY** · score **63/100** · confidence 49%
+**APPLY** · score **63/100** · confidence 52%
 
 ## Issue
 
@@ -28,14 +28,14 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 141,341 | 199,474 | 1.41x | 3.29x |
-| NII | 6,772,800 | 36,559,424 | 5.40x | 44.89x |
-| QIB | 9,030,401 | 12,682,758 | 1.40x | 22.95x |
-| RETAIL | 15,803,200 | 21,252,000 | 1.34x | 3.90x |
-| bNII | 4,515,200 | 23,998,766 | 5.32x | 60.79x |
-| sNII | 2,257,600 | 12,560,658 | 5.56x | 33.69x |
+| EMPLOYEE | 141,341 | 199,474 | 1.41x | 2.65x |
+| NII | 6,772,800 | 36,559,424 | 5.40x | 22.28x |
+| QIB | 9,030,401 | 12,682,758 | 1.40x | 8.93x |
+| RETAIL | 15,803,200 | 21,252,000 | 1.34x | 2.92x |
+| bNII | 4,515,200 | 23,998,766 | 5.32x | 26.54x |
+| sNII | 2,257,600 | 12,560,658 | 5.56x | 18.80x |
 
-Grey market premium: **₹227** (+36.3%) via ipowatch
+Grey market premium: **₹225** (+36.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -43,46 +43,45 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 1.41x | **3.29x** | 2.30x – 4.70x | 86% |
-| NII | 5.40x | **44.89x** | 24.27x – 83.02x | 68% |
-| QIB | 1.40x | **22.95x** | 10.53x – 50.03x | 57% |
-| RETAIL | 1.34x | **3.90x** | 2.83x – 5.37x | 89% |
-| bNII | 5.32x | **60.79x** | 30.90x – 119.61x | 64% |
-| sNII | 5.56x | **33.69x** | 19.35x – 58.66x | 73% |
+| EMPLOYEE | 1.41x | **2.65x** | 2.06x – 3.42x | 93% |
+| NII | 5.40x | **22.28x** | 15.42x – 32.21x | 86% |
+| QIB | 1.40x | **8.93x** | 5.69x – 14.00x | 80% |
+| RETAIL | 1.34x | **2.92x** | 2.31x – 3.69x | 94% |
+| bNII | 5.32x | **26.54x** | 17.84x – 39.49x | 84% |
+| sNII | 5.56x | **18.80x** | 13.39x – 26.41x | 88% |
 
-_Score weighting right now: demand 13.7%, valuation 21.0%, financials 23.3% — demand earns influence as the book fills._
+_Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+30.0%**
-- Likely range: +5.4% to +54.5%
-- Probability of a positive listing: **89%**
+- Central estimate: **+26.6%**
+- Likely range: +6.3% to +46.9%
+- Probability of a positive listing: **90%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,454 | lottery | 46.3% | 10 |
-| RETAIL | 13 | ₹187,902 | lottery | 46.3% | 10 |
-| sNII | 14 | ₹202,356 | lottery | 41.6% | 9 |
+| RETAIL | 1 | ₹14,454 | lottery | 61.8% | 14 |
+| RETAIL | 13 | ₹187,902 | lottery | 61.8% | 14 |
+| sNII | 14 | ₹202,356 | lottery | 74.5% | 16 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 62h 50m to the UPI mandate cut-off
+- Phase: **early**, 45h 46m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-07T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 07 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 62h 50m
+  - time to cut-off: 45h 46m
 
 ## Why it scores where it does
 
 - RoNW 25.2% - strong returns on capital
 - High-Spread Compounder: RoNW (25.2%) exceeds Cost of Equity (13.7%) by 11.5pp
-- institutional book strong at 22.9x projected QIB
-- strong grey market premium (+36.3%)
+- strong grey market premium (+36.0%)
 - GMP firming into close
 - mostly fresh capital (95%) into the business
 - anchor book could not be read from the RHP
@@ -90,4 +89,4 @@ _Score weighting right now: demand 13.7%, valuation 21.0%, financials 23.3% — 
 - recent IPOs listed +7.1% on average
 
 ---
-*Generated 05 Dec 2026 02:13 by IPO Radar. Analysis only — not investment advice.*
+*Generated 05 Dec 2026 19:17 by IPO Radar. Analysis only — not investment advice.*

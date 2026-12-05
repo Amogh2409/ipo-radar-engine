@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_05 Dec 2026 02:13_
+_05 Dec 2026 19:17_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,25 +8,25 @@ _05 Dec 2026 02:13_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [ENCUBE](ENCUBE.md) | 2026-12-07 | 63 | APPLY | +30.0% | 46% |
+| [ENCUBE](ENCUBE.md) | 2026-12-07 | 63 | APPLY | +26.6% | 62% |
 | [GUJVICTORY](GUJVICTORY.md) | 2026-12-09 | 59 | NEUTRAL | +29.0% | 21% |
 | [SFABTECH](SFABTECH.md) | 2026-12-09 | 58 | NEUTRAL | +34.1% | — |
-| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | 57 | NEUTRAL | +7.5% | 100% |
+| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | 55 | NEUTRAL | +4.0% | 100% |
 | [MILEGEARS](MILEGEARS.md) | 2026-12-10 | 54 | NEUTRAL | +22.8% | 30% |
 | [MEHTAHITEC](MEHTAHITEC.md) | 2026-12-10 | 53 | NEUTRAL | +31.0% | 19% |
-| [TMCINDIA](TMCINDIA.md) | 2026-12-08 | 53 | NEUTRAL | +9.4% | 39% |
+| [TMCINDIA](TMCINDIA.md) | 2026-12-08 | 51 | NEUTRAL | +8.0% | 66% |
 | [YOGIRAJ](YOGIRAJ.md) | 2026-12-09 | 49 | AVOID | +31.5% | — |
 | [INCREDHOLDINGS](INCREDHOLDINGS.md) | 2026-12-11 | 49 | AVOID | +21.5% | 30% |
 | [VERITASFINANCE](VERITASFINANCE.md) | 2026-12-11 | 49 | AVOID | +21.8% | 30% |
-| [INTEGRIS](INTEGRIS.md) | 2026-12-08 | 27 | STRONG AVOID | +0.8% | 67% |
+| [INTEGRIS](INTEGRIS.md) | 2026-12-08 | 27 | STRONG AVOID | -1.4% | 100% |
 
 ## Suggested applications
 
 | PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
 |---|---|---|---|---|---|---|
-| #1 | ENCUBE | RETAIL | 1 | ₹14,454 | 46% | ₹2,007 |
+| #1 | ENCUBE | RETAIL | 1 | ₹14,454 | 62% | ₹2,377 |
 
-Capital deployed **₹14,454** of ₹500,000, expected profit **₹2,007** (13.89% on blocked funds).
+Capital deployed **₹14,454** of ₹500,000, expected profit **₹2,377** (16.44% on blocked funds).
 
 ### Cash flow projection
 
@@ -44,10 +44,10 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 
 - **GUJVICTORY** — score 59 below cutoff 61
 - **SFABTECH** — score 58 below cutoff 61
-- **TRAVELPLUS** — score 57 below cutoff 61
+- **TRAVELPLUS** — score 55 below cutoff 61
 - **MILEGEARS** — score 54 below cutoff 61
 - **MEHTAHITEC** — score 53 below cutoff 61
-- **TMCINDIA** — score 53 below cutoff 61
+- **TMCINDIA** — score 51 below cutoff 61
 - **YOGIRAJ** — score 49 below cutoff 61
 - **INCREDHOLDINGS** — score 49 below cutoff 61
 - **VERITASFINANCE** — score 49 below cutoff 61
@@ -64,11 +64,11 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | [AJPACK](AJPACK.md) | 2026-12-03 | ₹180.00 | NEUTRAL | +18.4% | awaiting | — | — | — | — |
 | [MATANGI](MATANGI.md) | 2026-12-03 | ₹172.00 | APPLY | +22.5% | awaiting | — | — | — | — |
 | [AIRPRO](AIRPRO.md) | 2026-12-01 | ₹99.00 | NEUTRAL | +12.6% | awaiting | — | — | — | — |
-| [FOODLINK](FOODLINK.md) | 2026-11-30 | ₹191.00 | NEUTRAL | +11.7% | 2026-12-03 | ₹192.00 | +0.5% | ₹191.86 | +0.5% |
+| [FOODLINK](FOODLINK.md) | 2026-11-30 | ₹191.00 | NEUTRAL | +11.7% | 2026-12-03 | ₹192.00 | +0.5% | ₹191.43 | +0.2% |
 | [SHREESIDHI](SHREESIDHI.md) | 2026-11-27 | ₹142.00 | APPLY | +13.1% | awaiting | — | — | — | — |
-| [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹135.10 | -0.7% |
+| [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹134.69 | -1.0% |
 | [WATRANA](WATRANA.md) | 2026-11-23 | ₹245.00 | NEUTRAL | +19.4% | awaiting | — | — | — | — |
-| [CRYSTALCP](CRYSTALCP.md) | 2026-11-20 | ₹272.00 | NEUTRAL | +14.5% | 2026-11-26 | ₹278.00 | +2.2% | ₹255.23 | -6.2% |
+| [CRYSTALCP](CRYSTALCP.md) | 2026-11-20 | ₹272.00 | NEUTRAL | +14.5% | 2026-11-26 | ₹278.00 | +2.2% | ₹255.30 | -6.1% |
 | BOMBAYCOATEDSPECIALS | 2026-11-02 | ₹82.00 | — | — | awaiting | — | — | — | — |
 | MKSONSFINEJEWELS | 2026-10-30 | ₹162.00 | — | — | awaiting | — | — | — | — |
 | BLSPOLYMERS | 2026-10-29 | ₹150.00 | — | — | awaiting | — | — | — | — |
@@ -83,9 +83,9 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | [GCFZCZP](GCFZCZP.md) | 2026-10-09 | ₹10.00 | NEUTRAL | +31.5% | awaiting | — | — | — | — |
 | [RKFAL](RKFAL.md) | 2026-10-07 | ₹82.00 | NEUTRAL | +11.9% | awaiting | — | — | — | — |
 | [EVENTIONS](EVENTIONS.md) | 2026-10-05 | ₹118.00 | NEUTRAL | +11.0% | awaiting | — | — | — | — |
-| [NITYAS](NITYAS.md) | 2026-10-05 | ₹75.00 | NEUTRAL | +6.4% | 2026-11-05 | ₹68.41 | -8.8% | ₹62.95 | -16.1% |
-| [VNL](VNL.md) | 2026-10-05 | ₹220.00 | NEUTRAL | +7.0% | 2026-11-05 | ₹104.79 | -52.4% | ₹118.89 | -46.0% |
-| [SHAHINVEST](SHAHINVEST.md) | 2026-09-30 | ₹167.00 | NEUTRAL | +19.3% | 2026-10-06 | ₹171.00 | +2.4% | ₹137.75 | -17.5% |
-| [SRIT](SRIT.md) | 2026-09-30 | ₹130.00 | STRONG APPLY | +35.2% | 2026-10-06 | ₹148.00 | +13.8% | ₹113.19 | -12.9% |
-| [ACEVECTOR](ACEVECTOR.md) | 2026-09-29 | ₹32.00 | AVOID | +7.6% | 2026-10-05 | ₹28.32 | -11.5% | ₹18.85 | -41.1% |
-| [GERMAN](GERMAN.md) | 2026-09-29 | ₹139.00 | APPLY | +18.2% | 2026-10-05 | ₹142.00 | +2.2% | ₹109.46 | -21.3% |
+| [NITYAS](NITYAS.md) | 2026-10-05 | ₹75.00 | NEUTRAL | +6.4% | 2026-11-05 | ₹68.41 | -8.8% | ₹63.04 | -15.9% |
+| [VNL](VNL.md) | 2026-10-05 | ₹220.00 | NEUTRAL | +7.0% | 2026-11-05 | ₹104.79 | -52.4% | ₹119.40 | -45.7% |
+| [SHAHINVEST](SHAHINVEST.md) | 2026-09-30 | ₹167.00 | NEUTRAL | +19.3% | 2026-10-06 | ₹171.00 | +2.4% | ₹136.58 | -18.2% |
+| [SRIT](SRIT.md) | 2026-09-30 | ₹130.00 | STRONG APPLY | +35.2% | 2026-10-06 | ₹148.00 | +13.8% | ₹112.20 | -13.7% |
+| [ACEVECTOR](ACEVECTOR.md) | 2026-09-29 | ₹32.00 | AVOID | +7.6% | 2026-10-05 | ₹28.32 | -11.5% | ₹18.80 | -41.2% |
+| [GERMAN](GERMAN.md) | 2026-09-29 | ₹139.00 | APPLY | +18.2% | 2026-10-05 | ₹142.00 | +2.2% | ₹108.95 | -21.6% |
