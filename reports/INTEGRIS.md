@@ -1,6 +1,6 @@
 # Integris Medtech Ltd. (INTEGRIS)
 
-**STRONG AVOID** · score **27/100** · confidence 61%
+**STRONG AVOID** · score **26/100** · confidence 63%
 
 ## Issue
 
@@ -31,11 +31,11 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (RoNW reconciliation failed (
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| NII | 3,625,589 | 253,270 | 0.07x | 0.82x |
+| NII | 3,625,589 | 253,270 | 0.07x | 0.74x |
 | QIB | 7,001,924 | 434 | 0.00x | 0.00x |
-| RETAIL | 2,417,059 | 754,168 | 0.31x | 1.12x |
-| bNII | 2,417,060 | 119,877 | 0.05x | 0.77x |
-| sNII | 1,208,529 | 133,393 | 0.11x | 0.93x |
+| RETAIL | 2,417,059 | 754,168 | 0.31x | 1.03x |
+| bNII | 2,417,060 | 119,877 | 0.05x | 0.72x |
+| sNII | 1,208,529 | 133,393 | 0.11x | 0.83x |
 
 Grey market premium: **₹15** (+3.3%) via ipowatch
 
@@ -45,36 +45,36 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| NII | 0.07x | **0.82x** | 0.46x – 1.46x | 71% |
-| QIB | 0.00x | **0.00x** | 0.00x – 0.01x | 63% |
-| RETAIL | 0.31x | **1.12x** | 0.82x – 1.54x | 89% |
-| bNII | 0.05x | **0.77x** | 0.41x – 1.44x | 68% |
-| sNII | 0.11x | **0.93x** | 0.55x – 1.58x | 75% |
+| NII | 0.07x | **0.74x** | 0.47x – 1.18x | 79% |
+| QIB | 0.00x | **0.00x** | 0.00x – 0.01x | 71% |
+| RETAIL | 0.31x | **1.03x** | 0.80x – 1.32x | 93% |
+| bNII | 0.05x | **0.72x** | 0.44x – 1.20x | 76% |
+| sNII | 0.11x | **0.83x** | 0.55x – 1.26x | 82% |
 
 _Score weighting right now: demand 13.7%, valuation 21.0%, financials 23.3% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **-1.4%**
-- Likely range: -10.8% to +7.9%
-- Probability of a positive listing: **44%**
+- Central estimate: **-1.5%**
+- Likely range: -10.5% to +7.4%
+- Probability of a positive listing: **43%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
 | RETAIL | 1 | ₹14,663 | proportionate | 100.0% | 31 |
-| RETAIL | 13 | ₹190,619 | proportionate | 100.0% | 341 |
+| RETAIL | 13 | ₹190,619 | proportionate | 100.0% | 372 |
 | sNII | 14 | ₹205,282 | full | 100.0% | 434 |
 
 ## Execution
 
-- Phase: **early**, 69h 45m to the UPI mandate cut-off
+- Phase: **early**, 63h 13m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-08T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 08 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 69h 45m
+  - time to cut-off: 63h 13m
 
 ## Why it scores where it does
 
@@ -93,4 +93,4 @@ _Score weighting right now: demand 13.7%, valuation 21.0%, financials 23.3% — 
 - Value Trap: RoNW (7.5%) is below estimated Cost of Equity (14.2%)
 
 ---
-*Generated 05 Dec 2026 19:17 by IPO Radar. Analysis only — not investment advice.*
+*Generated 06 Dec 2026 01:49 by IPO Radar. Analysis only — not investment advice.*

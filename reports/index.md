@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_05 Dec 2026 19:17_
+_06 Dec 2026 01:49_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,25 +8,25 @@ _05 Dec 2026 19:17_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [ENCUBE](ENCUBE.md) | 2026-12-07 | 63 | APPLY | +26.6% | 62% |
+| [ENCUBE](ENCUBE.md) | 2026-12-07 | 63 | APPLY | +26.4% | 66% |
 | [GUJVICTORY](GUJVICTORY.md) | 2026-12-09 | 59 | NEUTRAL | +29.0% | 21% |
 | [SFABTECH](SFABTECH.md) | 2026-12-09 | 58 | NEUTRAL | +34.1% | — |
-| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | 55 | NEUTRAL | +4.0% | 100% |
+| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | 55 | NEUTRAL | +4.1% | 100% |
 | [MILEGEARS](MILEGEARS.md) | 2026-12-10 | 54 | NEUTRAL | +22.8% | 30% |
 | [MEHTAHITEC](MEHTAHITEC.md) | 2026-12-10 | 53 | NEUTRAL | +31.0% | 19% |
-| [TMCINDIA](TMCINDIA.md) | 2026-12-08 | 51 | NEUTRAL | +8.0% | 66% |
+| [TMCINDIA](TMCINDIA.md) | 2026-12-08 | 51 | NEUTRAL | +7.9% | 72% |
 | [YOGIRAJ](YOGIRAJ.md) | 2026-12-09 | 49 | AVOID | +31.5% | — |
 | [INCREDHOLDINGS](INCREDHOLDINGS.md) | 2026-12-11 | 49 | AVOID | +21.5% | 30% |
 | [VERITASFINANCE](VERITASFINANCE.md) | 2026-12-11 | 49 | AVOID | +21.8% | 30% |
-| [INTEGRIS](INTEGRIS.md) | 2026-12-08 | 27 | STRONG AVOID | -1.4% | 100% |
+| [INTEGRIS](INTEGRIS.md) | 2026-12-08 | 26 | STRONG AVOID | -1.5% | 100% |
 
 ## Suggested applications
 
 | PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
 |---|---|---|---|---|---|---|
-| #1 | ENCUBE | RETAIL | 1 | ₹14,454 | 62% | ₹2,377 |
+| #1 | ENCUBE | RETAIL | 1 | ₹14,454 | 66% | ₹2,519 |
 
-Capital deployed **₹14,454** of ₹500,000, expected profit **₹2,377** (16.44% on blocked funds).
+Capital deployed **₹14,454** of ₹500,000, expected profit **₹2,519** (17.43% on blocked funds).
 
 ### Cash flow projection
 
