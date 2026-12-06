@@ -1,6 +1,6 @@
 # TMC Transformers (India) Ltd. (TMCINDIA)
 
-**NEUTRAL** · score **51/100** · confidence 58%
+**NEUTRAL** · score **50/100** · confidence 58%
 
 ## Issue
 
@@ -37,12 +37,12 @@ _EV/EBITDA is 2.55x the 13.0x sector anchor._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 36,363 | 33,281 | 0.92x | 1.91x |
-| NII | 1,345,335 | 143,060 | 0.11x | 0.59x |
+| EMPLOYEE | 36,363 | 33,281 | 0.92x | 1.81x |
+| NII | 1,345,335 | 143,060 | 0.11x | 0.56x |
 | QIB | 2,690,670 | 0 | 0.00x | 6.15x |
-| RETAIL | 896,890 | 514,717 | 0.57x | 1.40x |
-| bNII | 896,890 | 77,510 | 0.09x | 0.61x |
-| sNII | 448,445 | 65,550 | 0.15x | 0.64x |
+| RETAIL | 896,890 | 514,717 | 0.57x | 1.30x |
+| bNII | 896,890 | 77,510 | 0.09x | 0.59x |
+| sNII | 448,445 | 65,550 | 0.15x | 0.58x |
 
 Grey market premium: **₹31** (+5.1%) via ipowatch
 
@@ -52,39 +52,37 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 0.92x | **1.91x** | 1.51x – 2.42x | 94% |
-| NII | 0.11x | **0.59x** | 0.42x – 0.83x | 88% |
+| EMPLOYEE | 0.92x | **1.81x** | 1.49x – 2.21x | 96% |
+| NII | 0.11x | **0.56x** | 0.42x – 0.74x | 91% |
 | QIB | 0.00x | **6.15x** | 1.15x – 32.73x | 23% |
-| RETAIL | 0.57x | **1.40x** | 1.13x – 1.74x | 95% |
-| bNII | 0.09x | **0.61x** | 0.42x – 0.88x | 86% |
-| sNII | 0.15x | **0.64x** | 0.46x – 0.87x | 89% |
+| RETAIL | 0.57x | **1.30x** | 1.08x – 1.56x | 96% |
+| bNII | 0.09x | **0.59x** | 0.43x – 0.80x | 89% |
+| sNII | 0.15x | **0.58x** | 0.45x – 0.76x | 92% |
 
 _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+7.4%**
-- Likely range: -5.8% to +20.5%
+- Central estimate: **+7.3%**
+- Likely range: -5.7% to +20.3%
 - Probability of a positive listing: **71%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,766 | lottery | 96.7% | 22 |
-| RETAIL | 13 | ₹191,958 | lottery | 96.7% | 22 |
+| RETAIL | 1 | ₹14,766 | proportionate | 100.0% | 23 |
+| RETAIL | 13 | ₹191,958 | proportionate | 100.0% | 230 |
 | sNII | 14 | ₹206,724 | full | 100.0% | 322 |
-
-> Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 45h 31m to the UPI mandate cut-off
+- Phase: **early**, 39h 12m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-08T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 08 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 45h 31m
+  - time to cut-off: 39h 12m
 
 ## Why it scores where it does
 
@@ -101,4 +99,4 @@ _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — 
 - priced at 45.7x vs 24x benchmark - demanding
 
 ---
-*Generated 06 Dec 2026 19:31 by IPO Radar. Analysis only — not investment advice.*
+*Generated 07 Dec 2026 01:49 by IPO Radar. Analysis only — not investment advice.*

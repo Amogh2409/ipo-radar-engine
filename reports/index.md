@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_06 Dec 2026 19:31_
+_07 Dec 2026 01:49_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,13 +8,13 @@ _06 Dec 2026 19:31_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [ENCUBE](ENCUBE.md) | 2026-12-07 | 63 | APPLY | +24.4% | 81% |
+| [ENCUBE](ENCUBE.md) | 2026-12-07 | 63 | APPLY | +24.1% | 86% |
 | [GUJVICTORY](GUJVICTORY.md) | 2026-12-09 | 59 | NEUTRAL | +29.0% | 21% |
 | [SFABTECH](SFABTECH.md) | 2026-12-09 | 58 | NEUTRAL | +34.1% | — |
 | [MILEGEARS](MILEGEARS.md) | 2026-12-10 | 54 | NEUTRAL | +22.8% | 30% |
 | [MEHTAHITEC](MEHTAHITEC.md) | 2026-12-10 | 53 | NEUTRAL | +31.0% | 19% |
-| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | 53 | NEUTRAL | +2.6% | 100% |
-| [TMCINDIA](TMCINDIA.md) | 2026-12-08 | 51 | NEUTRAL | +7.4% | 97% |
+| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | 53 | NEUTRAL | +2.7% | 100% |
+| [TMCINDIA](TMCINDIA.md) | 2026-12-08 | 50 | NEUTRAL | +7.3% | 100% |
 | [YOGIRAJ](YOGIRAJ.md) | 2026-12-09 | 49 | AVOID | +31.5% | — |
 | [INCREDHOLDINGS](INCREDHOLDINGS.md) | 2026-12-11 | 49 | AVOID | +21.5% | 30% |
 | [VERITASFINANCE](VERITASFINANCE.md) | 2026-12-11 | 49 | AVOID | +21.8% | 30% |
@@ -24,9 +24,9 @@ _06 Dec 2026 19:31_
 
 | PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
 |---|---|---|---|---|---|---|
-| #1 | ENCUBE | RETAIL | 1 | ₹14,454 | 81% | ₹2,869 |
+| #1 | ENCUBE | RETAIL | 1 | ₹14,454 | 86% | ₹3,008 |
 
-Capital deployed **₹14,454** of ₹500,000, expected profit **₹2,869** (19.85% on blocked funds).
+Capital deployed **₹14,454** of ₹500,000, expected profit **₹3,008** (20.81% on blocked funds).
 
 ### Cash flow projection
 
@@ -47,7 +47,7 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 - **MILEGEARS** — score 54 below cutoff 61
 - **MEHTAHITEC** — score 53 below cutoff 61
 - **TRAVELPLUS** — score 53 below cutoff 61
-- **TMCINDIA** — score 51 below cutoff 61
+- **TMCINDIA** — score 50 below cutoff 61
 - **YOGIRAJ** — score 49 below cutoff 61
 - **INCREDHOLDINGS** — score 49 below cutoff 61
 - **VERITASFINANCE** — score 49 below cutoff 61

@@ -1,6 +1,6 @@
 # Travelstack Tech Ltd. (TRAVELPLUS)
 
-**NEUTRAL** · score **53/100** · confidence 65%
+**NEUTRAL** · score **53/100** · confidence 66%
 
 ## Issue
 
@@ -37,9 +37,9 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer i
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
 | NII | 5,679,871 | 29,835 | 0.01x | 0.03x |
-| QIB | 11,359,743 | 2,771,085 | 0.24x | 2.19x |
-| RETAIL | 3,786,580 | 344,080 | 0.09x | 0.23x |
-| bNII | 3,786,581 | 17,510 | 0.00x | 0.04x |
+| QIB | 11,359,743 | 2,771,085 | 0.24x | 2.31x |
+| RETAIL | 3,786,580 | 344,080 | 0.09x | 0.21x |
+| bNII | 3,786,581 | 17,510 | 0.00x | 0.03x |
 | sNII | 1,893,290 | 12,325 | 0.01x | 0.03x |
 
 Grey market premium: **₹2** (+1.2%) via ipowatch
@@ -50,18 +50,18 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| NII | 0.01x | **0.03x** | 0.02x – 0.05x | 88% |
-| QIB | 0.24x | **2.19x** | 1.44x – 3.33x | 82% |
-| RETAIL | 0.09x | **0.23x** | 0.18x – 0.28x | 95% |
-| bNII | 0.00x | **0.04x** | 0.02x – 0.05x | 86% |
-| sNII | 0.01x | **0.03x** | 0.02x – 0.04x | 89% |
+| NII | 0.01x | **0.03x** | 0.02x – 0.04x | 91% |
+| QIB | 0.24x | **2.31x** | 1.60x – 3.32x | 86% |
+| RETAIL | 0.09x | **0.21x** | 0.17x – 0.25x | 96% |
+| bNII | 0.00x | **0.03x** | 0.02x – 0.05x | 89% |
+| sNII | 0.01x | **0.03x** | 0.02x – 0.04x | 92% |
 
 _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+2.6%**
-- Likely range: -6.3% to +11.6%
+- Central estimate: **+2.7%**
+- Likely range: -6.1% to +11.5%
 - Probability of a positive listing: **62%**
 
 ## Allotment odds
@@ -74,12 +74,12 @@ _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — 
 
 ## Execution
 
-- Phase: **early**, 45h 31m to the UPI mandate cut-off
+- Phase: **early**, 39h 12m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-08T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 08 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 45h 31m
+  - time to cut-off: 39h 12m
 
 ## Why it scores where it does
 
@@ -96,4 +96,4 @@ _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — 
 - Aggressive Accruals Warning: Negative/weak operating cash flow (CFO) despite reported accounting profit.
 
 ---
-*Generated 06 Dec 2026 19:31 by IPO Radar. Analysis only — not investment advice.*
+*Generated 07 Dec 2026 01:49 by IPO Radar. Analysis only — not investment advice.*
