@@ -5,6 +5,7 @@ import argparse
 import asyncio
 import json
 import sys
+from datetime import datetime
 from pathlib import Path
 
 from .brain.calibration import calibrate_all, record_allotment_outcome
@@ -14,7 +15,7 @@ from .daemon import Daemon
 from .engine import Engine
 from .report import console, detail, print_dashboard, write_reports
 from .store import Store
-from .util import setup_logging
+from .util import IST, setup_logging
 
 
 def _parser() -> argparse.ArgumentParser:
@@ -93,9 +94,10 @@ async def _once(engine: Engine, no_docs: bool = False) -> None:
     await engine.poll_news()
     await engine.poll_listings()
     verdicts = await engine.analyse_all(use_llm=engine.s.llm.enabled)
-    allocation = engine.allocate(verdicts)
+    now = datetime.now(IST)
+    allocation = engine.allocate(verdicts, now=now)
     print_dashboard(engine.store, verdicts, allocation, regime)
-    paths = write_reports(engine.store, verdicts, allocation)
+    paths = write_reports(engine.store, verdicts, allocation, now=now)
     console.print(f"\n[dim]wrote {len(paths)} files to reports/[/dim]")
 
 

@@ -278,6 +278,72 @@ def test_optimizer_still_funds_a_strong_issue() -> None:
     assert alloc.applications, "a 76-score issue must still be funded"
 
 
+def test_cutoff_and_missing_prices() -> None:
+    """Exercise allocator and Pages markdown using the Dec 7 failure shape."""
+    from datetime import timezone
+    from pathlib import Path
+    from tempfile import TemporaryDirectory
+    from unittest.mock import patch
+
+    from ipo_radar.models import Verdict
+    from ipo_radar.report import write_reports
+    from ipo_radar.store import Store
+    from ipo_radar.util import IST
+
+    def issue(symbol: str, close: str = "2026-12-07", **kwargs) -> IPO:
+        return IPO(symbol, symbol, open_date="2026-12-04", close_date=close,
+                   price_low=470, price_high=482, lot_size=30, **kwargs)
+
+    encube = issue("ENCUBE")
+    tomorrow = issue("NEXT", "2026-12-08")
+    override = issue("OVERRIDE", meta={"raw_info": {
+        "Cut-off time for UPI Mandate Confirmation": "07-Dec-2026 (upto 6:00 PM)"}})
+    unpriced = IPO("UNPRICED", "Unpriced", close_date="2026-12-08", lot_size=30)
+    partial = IPO("PARTIAL", "Partial", close_date="2026-12-08",
+                  lot_size=30, price_high=482)
+    issues = (encube, tomorrow, override, unpriced, partial)
+    verdicts = [Verdict(ipo.symbol, "2026-12-07", 90, "APPLY", "", "", .8)
+                for ipo in issues]
+    candidates = [{"ipo": ipo, "score": 90, "expected_gain_pct": 10,
+                   "allotment": odds(ipo, 2.0, .7)} for ipo in issues[:3]]
+
+    def plan(now: datetime):
+        return PortfolioOptimizer(500_000, now=now).optimise(candidates)
+
+    before = datetime(2026, 12, 7, 16, 59, 59, tzinfo=IST)
+    cutoff = datetime(2026, 12, 7, 11, 30, tzinfo=timezone.utc)
+    after = datetime(2026, 12, 7, 21, 41, tzinfo=IST)
+    assert {a.symbol for a in plan(before).applications} == {
+        "ENCUBE", "NEXT", "OVERRIDE"}
+    assert {a.symbol for a in plan(cutoff).applications} == {"NEXT", "OVERRIDE"}
+    assert {a.symbol for a in plan(after).applications} == {"NEXT"}
+
+    with TemporaryDirectory() as d:
+        root = Path(d)
+        store = Store(root / "test.sqlite")
+        for ipo in issues:
+            store.upsert_ipo(ipo)
+        with patch("ipo_radar.report.REPORT_DIR", root / "reports"):
+            for now, encube_live in ((before, True), (cutoff, False), (after, False)):
+                write_reports(store, verdicts, plan(now), now=now)
+                board = (root / "reports" / "index.md").read_text()
+                live, history = board.split("## Closed and listed") if not encube_live else (board, "")
+                assert ("[ENCUBE]" in live) is encube_live
+                assert ("| ENCUBE | RETAIL |" in live) is encube_live
+                assert "[NEXT]" in live and "| NEXT | RETAIL |" in live
+                if not encube_live:
+                    assert "[ENCUBE]" in history  # historical grade is preserved
+            write_reports(store, verdicts, plan(before), now=after)
+            board = (root / "reports" / "index.md").read_text()
+            assert "## Suggested applications" not in board
+        full = (root / "reports" / "UNPRICED.md").read_text()
+        assert "| Price band | Unavailable |" in full
+        assert "| Lot size | 30 shares |" in full
+        partial_report = (root / "reports" / "PARTIAL.md").read_text()
+        assert "| Price band | Unavailable |" in partial_report
+        assert "| Lot size | 30 shares (₹14,460) |" in partial_report
+
+
 def main() -> int:
     print("\n  The 'Prasol' Winner's Curse regression\n  " + "-" * 60)
     results: list[tuple[str, bool, str]] = []
@@ -317,6 +383,7 @@ def main() -> int:
     run("alert floor matches plan floor",
         test_alert_floor_matches_execution_floor)
     run("strong issue still funded", test_optimizer_still_funds_a_strong_issue)
+    run("IST mandate cutoffs and missing prices", test_cutoff_and_missing_prices)
 
     for label, ok, err in results:
         print(f"  [{'PASS' if ok else 'FAIL'}] {label}")

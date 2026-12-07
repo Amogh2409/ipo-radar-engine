@@ -27,13 +27,14 @@ from __future__ import annotations
 import logging
 from collections import defaultdict
 from dataclasses import dataclass, field
-from datetime import date, timedelta
+from datetime import date, datetime, time, timedelta
 from enum import Enum
 from typing import Any, Iterable
 
 from ..config import PortfolioConfig
 from ..models import AllotmentOdds, IPO, RETAIL
-from ..util import today_ist
+from ..util import IST
+from .tday_signals import Phase, TDaySignalEngine, to_ist
 from .calendar_in import add_clearing_days, is_clearing_day, next_clearing_day
 
 log = logging.getLogger("ipo_radar.portfolio")
@@ -256,7 +257,8 @@ class PortfolioOptimizer:
                  lookahead_days: int = 14,
                  settlement_days: int = 3,
                  reserve_min_score: float | None = None,
-                 today: date | None = None) -> None:
+                 today: date | None = None, *,
+                 now: datetime | None = None) -> None:
         defaults = PortfolioConfig()
         self.capital = total_capital
         self.pans = max(1, num_pans)
@@ -270,11 +272,15 @@ class PortfolioOptimizer:
         self.reserve_min_score = (defaults.reserve_min_score
                                   if reserve_min_score is None
                                   else reserve_min_score)
-        # IST, never the host clock. A UTC server rolls over at 05:30 IST, so
-        # between 18:30 and 23:59 UTC `date.today()` still reports yesterday in
-        # Indian terms - which would shift every block window by a full day and
-        # let the optimiser fund an issue whose bidding had already closed.
-        self.today = today or today_ist()
+        # Date-only callers model the start of that IST day; live callers use
+        # an actual timestamp so a same-day issue expires at its mandate cutoff.
+        if today is not None and now is not None:
+            raise ValueError("provide today or now, not both")
+        self.now = (to_ist(now) if now is not None else
+                    datetime.combine(today, time.min, tzinfo=IST)
+                    if today is not None else datetime.now(IST))
+        self.today = self.now.date()
+        self.clock = TDaySignalEngine()
 
     # ----------------------------------------------------- plan building
     def _plans_for(self, c: dict[str, Any]) -> list[Application]:
@@ -326,8 +332,8 @@ class PortfolioOptimizer:
         if close is None:
             alloc.skipped.append({"symbol": ipo.symbol, "why": "no close date"})
             return False
-        if close < self.today:
-            return False                       # already shut, nothing to do
+        if self.clock.clock(ipo, self.now).phase is Phase.CLOSED:
+            return False  # already shut, nothing to do
         if (close - self.today).days > self.lookahead_days:
             alloc.skipped.append({
                 "symbol": ipo.symbol,
