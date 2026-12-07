@@ -14,9 +14,11 @@ from rich.table import Table
 from rich.text import Text
 
 from .analytics.portfolio import Allocation
+from .analytics.tday_signals import Phase, TDaySignalEngine, to_ist
 from .config import REPORT_DIR
 from .models import BNII, IPO, QIB, RETAIL, SNII, Verdict
 from .store import Store
+from .util import IST
 
 # When output is piped, rich falls back to 80 columns and shreds the table.
 _TERM_W = shutil.get_terminal_size((132, 40)).columns
@@ -248,9 +250,15 @@ def detail(store: Store, verdict: Verdict) -> str:
     A("")
     A("| | |")
     A("|---|---|")
-    A(f"| Price band | ₹{ipo.price_low:.0f} – ₹{ipo.price_high:.0f} |")
-    A(f"| Lot size | {ipo.lot_size} shares (₹{ipo.lot_value:,.0f}) |"
-      if ipo.lot_size else "| Lot size | — |")
+    band = (f"₹{ipo.price_low:.0f} – ₹{ipo.price_high:.0f}"
+            if ipo.price_low is not None and ipo.price_high is not None
+            else "Unavailable")
+    A(f"| Price band | {band} |")
+    lot = f"{ipo.lot_size} shares" if ipo.lot_size else "—"
+    lot_value = ipo.lot_value
+    if lot_value is not None:
+        lot += f" (₹{lot_value:,.0f})"
+    A(f"| Lot size | {lot} |")
     A(f"| Issue size | ₹{ipo.issue_size_cr:,.0f} Cr |"
       if ipo.issue_size_cr else "| Issue size | — |")
     A(f"| Dates | {ipo.open_date} → {ipo.close_date} |")
@@ -525,12 +533,13 @@ def detail(store: Store, verdict: Verdict) -> str:
     return "\n".join(L)
 
 
-def _track_record(store: Store, today: str, limit: int = 30) -> list[str]:
+def _track_record(store: Store, now: datetime, limit: int = 30) -> list[str]:
     """Closed issues: what the engine said, what they listed at, where they
     trade now. Prices come from Engine.poll_listings (Yahoo)."""
+    clock = TDaySignalEngine()
     past = sorted((i for i in store.get_ipos()
-                   if i.close_date and i.close_date < today
-                   and i.status != "Superseded"),
+                   if i.status != "Superseded"
+                   and clock.clock(i, now).phase is Phase.CLOSED),
                   key=lambda i: i.close_date, reverse=True)[:limit]
     if not past:
         return []
@@ -561,7 +570,8 @@ def _track_record(store: Store, today: str, limit: int = 30) -> list[str]:
 
 def write_reports(store: Store, verdicts: list[Verdict],
                   allocation: Allocation | None = None,
-                  signals: dict[str, Any] | None = None) -> list[Path]:
+                  signals: dict[str, Any] | None = None, *,
+                  now: datetime | None = None) -> list[Path]:
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
     written: list[Path] = []
     for v in verdicts:
@@ -569,15 +579,21 @@ def write_reports(store: Store, verdicts: list[Verdict],
         p.write_text(detail(store, v), encoding="utf-8")
         written.append(p)
 
-    # The board is for issues you can still apply to; anything past its
-    # close date moves to the track record below, whatever its status says.
-    today = date.today().isoformat()
+    # Match the execution clock, including any exchange-published override.
+    now = datetime.now(IST) if now is None else to_ist(now)
+    clock = TDaySignalEngine()
     live = [v for v in verdicts
-            if not ((ipo := store.get_ipo(v.symbol)) and ipo.close_date
-                    and ipo.close_date < today)]
+            if not ((ipo := store.get_ipo(v.symbol))
+                    and clock.clock(ipo, now).phase is Phase.CLOSED)]
+    live_symbols = {v.symbol for v in live}
+    # Don't render a stale allocation's totals or timeline if a caller
+    # passes a plan made before the cutoff.
+    if allocation and any(a.symbol not in live_symbols
+                          for a in allocation.applications):
+        allocation = None
 
     idx: list[str] = ["# IPO Radar — live board", "",
-                      f"_{datetime.now():%d %b %Y %H:%M}_", "",
+                      f"_{now:%d %b %Y %H:%M} IST_", "",
                       "> Personal research output, not investment advice. "
                       "Verdicts come from a scoring model on public data; "
                       "see the README disclaimer.", "",
@@ -629,7 +645,7 @@ def write_reports(store: Store, verdicts: list[Verdict],
             for s in allocation.skipped:
                 idx.append(f"- **{s['symbol']}** — {s['why']}")
 
-    idx += _track_record(store, today)
+    idx += _track_record(store, now)
 
     p = REPORT_DIR / "index.md"
     p.write_text("\n".join(idx), encoding="utf-8")

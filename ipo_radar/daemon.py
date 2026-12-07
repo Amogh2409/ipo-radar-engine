@@ -187,7 +187,9 @@ class Daemon:
     async def _job_report(self) -> str:
         if not self.verdicts:
             return "nothing to write"
-        paths = write_reports(self.engine.store, self.verdicts, self.allocation)
+        now = datetime.now(IST)
+        self.allocation = self.engine.allocate(self.verdicts, now=now)
+        paths = write_reports(self.engine.store, self.verdicts, self.allocation, now=now)
         return f"{len(paths)} files"
 
     # --------------------------------------------------------------- loop

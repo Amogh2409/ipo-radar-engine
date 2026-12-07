@@ -567,7 +567,7 @@ class Engine:
         return out
 
     # --------------------------------------------------------- portfolio
-    def allocate(self, verdicts: list[Verdict]) -> Any:
+    def allocate(self, verdicts: list[Verdict], *, now: datetime | None = None) -> Any:
         # Date filtering (already-closed, and the forward lookahead horizon)
         # now lives in the optimiser, which needs the calendar anyway.
         candidates = []
@@ -586,5 +586,5 @@ class Engine:
             objective=pf.objective,
             lookahead_days=pf.lookahead_days,
             settlement_days=pf.asba_settlement_days,
-            reserve_min_score=pf.reserve_min_score)
+            reserve_min_score=pf.reserve_min_score, now=now)
         return opt.optimise(candidates)
