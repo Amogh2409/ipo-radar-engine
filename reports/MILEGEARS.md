@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹211 – ₹222 |
 | Lot size | 67 shares (₹14,874) |
-| Issue size | ₹1,026 Cr |
+| Issue size | ₹718 Cr |
 | Dates | 2026-12-08 → 2026-12-10 |
 | Registrar | KFin Technologies Limited |
 | Lead managers | JM Financial Limited, AXIS Capital Limited, Motilal Oswal Investment Advisors Limited |
@@ -27,7 +27,7 @@
 
 EPS trajectory: FY24 ₹0.75 → FY25 ₹2.45 → FY26 ₹3.72
 
-_Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer is 104% of implied market cap)._
+_Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer is 72% of implied market cap)._
 
 ## Demand
 
@@ -49,8 +49,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+22.8%**
-- Likely range: -4.7% to +50.4%
+- Central estimate: **+23.3%**
+- Likely range: -4.6% to +51.2%
 - Probability of a positive listing: **80%**
 
 ## Allotment odds
@@ -65,12 +65,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 87h 10m to the UPI mandate cut-off
+- Phase: **pre_open**, 67h 20m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-10T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 10 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 87h 10m
+  - time to cut-off: 67h 20m
 
 ## Why it scores where it does
 
@@ -88,4 +88,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - priced at 59.7x vs 10x benchmark - demanding
 
 ---
-*Generated 07 Dec 2026 01:49 by IPO Radar. Analysis only — not investment advice.*
+*Generated 07 Dec 2026 21:41 by IPO Radar. Analysis only — not investment advice.*

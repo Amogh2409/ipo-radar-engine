@@ -1,6 +1,6 @@
 # Travelstack Tech Ltd. (TRAVELPLUS)
 
-**NEUTRAL** · score **53/100** · confidence 66%
+**AVOID** · score **45/100** · confidence 67%
 
 ## Issue
 
@@ -36,13 +36,13 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer i
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| NII | 5,679,871 | 29,835 | 0.01x | 0.03x |
-| QIB | 11,359,743 | 2,771,085 | 0.24x | 2.31x |
-| RETAIL | 3,786,580 | 344,080 | 0.09x | 0.21x |
-| bNII | 3,786,581 | 17,510 | 0.00x | 0.03x |
-| sNII | 1,893,290 | 12,325 | 0.01x | 0.03x |
+| NII | 5,679,871 | 109,905 | 0.02x | 0.03x |
+| QIB | 11,359,743 | 4,485,365 | 0.39x | 1.21x |
+| RETAIL | 3,786,580 | 914,430 | 0.24x | 0.25x |
+| bNII | 3,786,581 | 29,240 | 0.01x | 0.02x |
+| sNII | 1,893,290 | 80,665 | 0.04x | 0.04x |
 
-Grey market premium: **₹2** (+1.2%) via ipowatch
+Grey market premium: **₹1** (+0.6%) via ipowatch
 
 ## Demand — posterior view
 
@@ -50,19 +50,19 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| NII | 0.01x | **0.03x** | 0.02x – 0.04x | 91% |
-| QIB | 0.24x | **2.31x** | 1.60x – 3.32x | 86% |
-| RETAIL | 0.09x | **0.21x** | 0.17x – 0.25x | 96% |
-| bNII | 0.00x | **0.03x** | 0.02x – 0.05x | 89% |
-| sNII | 0.01x | **0.03x** | 0.02x – 0.04x | 92% |
+| NII | 0.02x | **0.03x** | 0.02x – 0.04x | 94% |
+| QIB | 0.39x | **1.21x** | 0.93x – 1.57x | 92% |
+| RETAIL | 0.24x | **0.25x** | 0.24x – 0.30x | 96% |
+| bNII | 0.01x | **0.02x** | 0.02x – 0.03x | 94% |
+| sNII | 0.04x | **0.04x** | 0.04x – 0.05x | 95% |
 
-_Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — demand earns influence as the book fills._
+_Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+2.7%**
-- Likely range: -6.1% to +11.5%
-- Probability of a positive listing: **62%**
+- Central estimate: **+0.0%**
+- Likely range: -8.0% to +0.0%
+- Probability of a positive listing: **0%**
 
 ## Allotment odds
 
@@ -74,19 +74,18 @@ _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — 
 
 ## Execution
 
-- Phase: **early**, 39h 12m to the UPI mandate cut-off
+- Phase: **early**, 19h 22m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-08T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 08 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 39h 12m
+  - time to cut-off: 19h 22m
 
 ## Why it scores where it does
 
 - RoNW 26.6% - strong returns on capital
 - EPS CAGR +100%
 - High-Spread Compounder: RoNW (26.6%) exceeds Cost of Equity (15.2%) by 11.4pp
-- GMP firming into close
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.1% on average
 
@@ -94,6 +93,7 @@ _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — 
 
 - priced at 61.2x vs 34x benchmark - demanding
 - Aggressive Accruals Warning: Negative/weak operating cash flow (CFO) despite reported accounting profit.
+- DEMAND COLLAPSE - total book 0.26x with 80% of the window gone; the market has declined this issue
 
 ---
-*Generated 07 Dec 2026 01:49 by IPO Radar. Analysis only — not investment advice.*
+*Generated 07 Dec 2026 21:41 by IPO Radar. Analysis only — not investment advice.*

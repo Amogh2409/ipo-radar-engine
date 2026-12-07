@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹225 – ₹240 |
 | Lot size | 60 shares (₹14,400) |
-| Issue size | ₹154 Cr |
+| Issue size | ₹108 Cr |
 | Dates | 2026-12-08 → 2026-12-10 |
 | Registrar | KFIN Technologies Limited |
 | Lead managers | Beeline Capital Advisors Private Limited |
@@ -44,8 +44,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+31.0%**
-- Likely range: -2.3% to +64.2%
+- Central estimate: **+31.4%**
+- Likely range: -2.2% to +65.0%
 - Probability of a positive listing: **82%**
 
 ## Allotment odds
@@ -60,12 +60,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 87h 10m to the UPI mandate cut-off
+- Phase: **pre_open**, 67h 21m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-10T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 10 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 87h 10m
+  - time to cut-off: 67h 21m
 
 ## Why it scores where it does
 
@@ -82,4 +82,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (17.4%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 07 Dec 2026 01:49 by IPO Radar. Analysis only — not investment advice.*
+*Generated 07 Dec 2026 21:41 by IPO Radar. Analysis only — not investment advice.*
