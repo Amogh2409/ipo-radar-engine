@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹101 – ₹106 |
 | Lot size | — |
-| Issue size | ₹55 Cr |
+| Issue size | ₹49 Cr |
 | Dates | 2026-12-09 → 2026-12-11 |
 | Registrar | Integrated Registry Management Services Private Limited |
 | Lead managers | SVK Finvalue Advisors Private Limited |
@@ -43,8 +43,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+34.0%**
-- Likely range: -1.4% to +69.3%
+- Central estimate: **+34.1%**
+- Likely range: -1.3% to +69.5%
 - Probability of a positive listing: **83%**
 
 ## Allotment odds
@@ -54,12 +54,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 81h 42m to the UPI mandate cut-off
+- Phase: **pre_open**, 67h 33m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-11T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 11 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 81h 42m
+  - time to cut-off: 67h 33m
 
 ## Why it scores where it does
 
@@ -69,7 +69,7 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.1% on average
+- recent IPOs listed +6.9% on average
 
 ---
-*Generated 08 Dec 2026 07:18 by IPO Radar. Analysis only — not investment advice.*
+*Generated 08 Dec 2026 21:28 by IPO Radar. Analysis only — not investment advice.*

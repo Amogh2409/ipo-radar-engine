@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹333 – ₹351 |
 | Lot size | 42 shares (₹14,742) |
-| Issue size | ₹1,232 Cr |
+| Issue size | ₹858 Cr |
 | Dates | 2026-12-09 → 2026-12-11 |
 | Registrar | KFin Technologies Limited |
 | Lead managers | ICICI Securities Limited, IIFL Capital Services Limited, JM Financial Limited, SBI Capital Markets Limited |
@@ -47,8 +47,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+23.3%**
-- Likely range: -4.6% to +51.2%
+- Central estimate: **+23.8%**
+- Likely range: -4.5% to +52.0%
 - Probability of a positive listing: **80%**
 
 ## Allotment odds
@@ -63,12 +63,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 81h 41m to the UPI mandate cut-off
+- Phase: **pre_open**, 67h 32m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-11T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 11 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 81h 41m
+  - time to cut-off: 67h 32m
 
 ## Why it scores where it does
 
@@ -77,7 +77,7 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - no GMP observed
 - mostly fresh capital (73%) into the business
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.1% on average
+- recent IPOs listed +6.9% on average
 
 ## Risks
 
@@ -88,4 +88,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - Value Trap: RoNW (11.2%) is below estimated Cost of Equity (15.5%)
 
 ---
-*Generated 08 Dec 2026 07:18 by IPO Radar. Analysis only — not investment advice.*
+*Generated 08 Dec 2026 21:28 by IPO Radar. Analysis only — not investment advice.*

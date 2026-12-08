@@ -1,6 +1,6 @@
 # Gujarat Victory Forgings Limited (GUJVICTORY)
 
-**APPLY** · score **62/100** · confidence 46%
+**NEUTRAL** · score **61/100** · confidence 46%
 
 ## Issue
 
@@ -27,7 +27,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹13** (+9.2%) via ipowatch
+Grey market premium: **₹7** (+4.9%) via ipowatch
 
 ## Demand — posterior view
 
@@ -41,32 +41,32 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **10.61x** | 1.71x – 66.00x | 20% |
 | RETAIL | 0.00x | **5.65x** | 1.64x – 19.48x | 35% |
 
-_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
+_Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+14.8%**
-- Likely range: -6.8% to +36.4%
-- Probability of a positive listing: **75%**
+- Central estimate: **+12.6%**
+- Likely range: -7.5% to +32.8%
+- Probability of a positive listing: **74%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,896 | lottery | 25.8% | 25 |
-| RETAIL | 13 | ₹193,648 | lottery | 25.8% | 25 |
+| RETAIL | 1 | ₹14,896 | lottery | 23.9% | 23 |
+| RETAIL | 13 | ₹193,648 | lottery | 23.9% | 23 |
 | sNII | 14 | ₹208,544 | lottery | 82.6% | 81 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 33h 43m to the UPI mandate cut-off
+- Phase: **early**, 19h 35m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-09T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 09 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 33h 43m
+  - time to cut-off: 19h 35m
 
 ## Why it scores where it does
 
@@ -75,7 +75,7 @@ _Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — 
 - demand still early (25% of the bid window elapsed) - projections are indicative only
 - only 1 anchor name(s) parsed - too few to judge the book
 - anchors came in at the full cap price
-- recent IPOs listed +7.1% on average
+- recent IPOs listed +6.9% on average
 
 ---
-*Generated 08 Dec 2026 07:18 by IPO Radar. Analysis only — not investment advice.*
+*Generated 08 Dec 2026 21:28 by IPO Radar. Analysis only — not investment advice.*

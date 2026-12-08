@@ -1,6 +1,6 @@
 # TMC Transformers (India) Ltd. (TMCINDIA)
 
-**AVOID** · score **40/100** · confidence 67%
+**NEUTRAL** · score **53/100** · confidence 69%
 
 ## Issue
 
@@ -37,14 +37,14 @@ _EV/EBITDA is 2.55x the 13.0x sector anchor._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 36,363 | 57,684 | 1.59x | 1.91x |
-| NII | 1,345,335 | 888,007 | 0.66x | 0.89x |
-| QIB | 2,690,670 | 1,610 | 0.00x | 0.00x |
-| RETAIL | 896,890 | 1,633,207 | 1.82x | 1.85x |
-| bNII | 896,890 | 511,658 | 0.57x | 0.87x |
-| sNII | 448,445 | 376,349 | 0.84x | 0.99x |
+| EMPLOYEE | 36,363 | 86,158 | 2.37x | 2.37x |
+| NII | 1,345,335 | 6,825,434 | 5.07x | 5.07x |
+| QIB | 2,690,670 | 5,061,587 | 1.88x | 1.88x |
+| RETAIL | 896,890 | 4,529,988 | 5.05x | 5.05x |
+| bNII | 896,890 | 4,748,534 | 5.29x | 5.29x |
+| sNII | 448,445 | 2,076,900 | 4.63x | 4.63x |
 
-Grey market premium: **₹31** (+5.1%) via ipowatch
+Grey market premium: **₹15** (+2.5%) via ipowatch
 
 ## Demand — posterior view
 
@@ -52,55 +52,52 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 1.59x | **1.91x** | 1.63x – 2.24x | 97% |
-| NII | 0.66x | **0.89x** | 0.73x – 1.07x | 96% |
-| QIB | 0.00x | **0.00x** | 0.00x – 0.00x | 93% |
-| RETAIL | 1.82x | **1.85x** | 1.82x – 2.16x | 97% |
-| bNII | 0.57x | **0.87x** | 0.71x – 1.06x | 96% |
-| sNII | 0.84x | **0.99x** | 0.84x – 1.19x | 96% |
+| EMPLOYEE | 2.37x | **2.37x** | 2.37x – 2.53x | 100% |
+| NII | 5.07x | **5.07x** | 5.07x – 5.41x | 100% |
+| QIB | 1.88x | **1.88x** | 1.88x – 2.01x | 100% |
+| RETAIL | 5.05x | **5.05x** | 5.05x – 5.39x | 100% |
+| bNII | 5.29x | **5.29x** | 5.29x – 5.64x | 100% |
+| sNII | 4.63x | **4.63x** | 4.63x – 4.94x | 100% |
 
-_Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
+_Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+0.0%**
-- Likely range: -8.4% to +0.0%
-- Probability of a positive listing: **0%**
+- Central estimate: **+6.0%**
+- Likely range: -3.6% to +15.6%
+- Probability of a positive listing: **74%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,766 | lottery | 74.0% | 17 |
-| RETAIL | 13 | ₹191,958 | lottery | 74.0% | 17 |
-| sNII | 14 | ₹206,724 | full | 100.0% | 322 |
+| RETAIL | 1 | ₹14,766 | lottery | 31.4% | 7 |
+| RETAIL | 13 | ₹191,958 | lottery | 31.4% | 7 |
+| sNII | 14 | ₹206,724 | proportionate | 100.0% | 69 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **final_day_morning**, 9h 44m to the UPI mandate cut-off
+- Phase: **closed**, closed to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-08T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 08 Dec 17:00 IST.
-  - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 9h 44m
+- Bidding has closed.
+  - window shut - nothing to do
 
 ## Why it scores where it does
 
 - RoNW 62.3% - strong returns on capital
 - EPS CAGR +152%
 - High-Spread Compounder: RoNW (62.3%) exceeds Cost of Equity (13.7%) by 48.5pp
-- QIB book weak (0.00x) - institutions are passing
 - GMP fading - late enthusiasm is cooling
 - anchor book could not be read from the RHP
 - selling holders exiting at 148.6x their cost
-- recent IPOs listed +7.1% on average
+- recent IPOs listed +6.9% on average
 
 ## Risks
 
 - priced at 45.7x vs 24x benchmark - demanding
-- DEMAND COLLAPSE - total book 0.52x and QIB 0.00x with 80% of the window gone; the market has declined this issue
 
 ---
-*Generated 08 Dec 2026 07:18 by IPO Radar. Analysis only — not investment advice.*
+*Generated 08 Dec 2026 21:28 by IPO Radar. Analysis only — not investment advice.*

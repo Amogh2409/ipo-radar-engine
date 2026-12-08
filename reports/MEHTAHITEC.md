@@ -1,6 +1,6 @@
 # Mehta Hitech Industries Limited (MEHTAHITEC)
 
-**NEUTRAL** · score **53/100** · confidence 28%
+**NEUTRAL** · score **54/100** · confidence 28%
 
 ## Issue
 
@@ -40,7 +40,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -60,12 +60,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **early**, 57h 42m to the UPI mandate cut-off
+- Phase: **early**, 43h 34m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-10T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 10 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 57h 42m
+  - time to cut-off: 43h 34m
 
 ## Why it scores where it does
 
@@ -74,7 +74,7 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - no GMP observed
 - anchor book could not be read from the RHP
 - offer priced close to recent insider cost (1.26x)
-- recent IPOs listed +7.1% on average
+- recent IPOs listed +6.9% on average
 
 ## Risks
 
@@ -82,4 +82,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (17.4%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 08 Dec 2026 07:18 by IPO Radar. Analysis only — not investment advice.*
+*Generated 08 Dec 2026 21:28 by IPO Radar. Analysis only — not investment advice.*

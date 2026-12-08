@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_08 Dec 2026 07:18 IST_
+_08 Dec 2026 21:28 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,25 +8,26 @@ _08 Dec 2026 07:18 IST_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [GUJVICTORY](GUJVICTORY.md) | 2026-12-09 | 62 | APPLY | +14.8% | 26% |
+| [FIBE](FIBE.md) | 2026-12-14 | 67 | APPLY | +26.8% | 30% |
+| [GUJVICTORY](GUJVICTORY.md) | 2026-12-09 | 61 | NEUTRAL | +12.6% | 24% |
 | [SFABTECH](SFABTECH.md) | 2026-12-09 | 59 | NEUTRAL | +34.1% | — |
-| [ACOL](ACOL.md) | 2026-12-11 | 58 | NEUTRAL | +34.0% | — |
-| [VERITASFIN](VERITASFIN.md) | 2026-12-11 | 55 | NEUTRAL | +23.3% | 30% |
-| [MILEGEARS](MILEGEARS.md) | 2026-12-10 | 54 | NEUTRAL | +23.3% | 30% |
-| [INCRDFIN](INCRDFIN.md) | 2026-12-11 | 54 | NEUTRAL | +18.3% | 46% |
-| [MEHTAHITEC](MEHTAHITEC.md) | 2026-12-10 | 53 | NEUTRAL | +31.4% | 19% |
-| [YOGIRAJ](YOGIRAJ.md) | 2026-12-09 | 51 | NEUTRAL | +31.5% | — |
-| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | 45 | AVOID | +0.0% | 100% |
-| [TMCINDIA](TMCINDIA.md) | 2026-12-08 | 40 | AVOID | +0.0% | 74% |
-| [INTEGRIS](INTEGRIS.md) | 2026-12-08 | 25 | STRONG AVOID | -2.1% | 100% |
+| [ACOL](ACOL.md) | 2026-12-11 | 58 | NEUTRAL | +34.1% | — |
+| [MILEGEARS](MILEGEARS.md) | 2026-12-10 | 55 | NEUTRAL | +23.3% | 30% |
+| [VERITASFIN](VERITASFIN.md) | 2026-12-11 | 55 | NEUTRAL | +23.8% | 30% |
+| [MEHTAHITEC](MEHTAHITEC.md) | 2026-12-10 | 54 | NEUTRAL | +31.4% | 19% |
+| [INCRDFIN](INCRDFIN.md) | 2026-12-11 | 54 | NEUTRAL | +23.5% | 30% |
+| [YOGIRAJ](YOGIRAJ.md) | 2026-12-09 | 53 | NEUTRAL | +31.5% | — |
+| [LALBABA](LALBABA.md) | 2026-12-14 | 50 | NEUTRAL | +21.7% | 30% |
+| [PRISMOYO](PRISMOYO.md) | 2026-12-15 | 50 | NEUTRAL | +16.0% | 46% |
+| [AELNCD4](AELNCD4.md) | 2026-12-22 | 49 | AVOID | +22.9% | — |
 
 ## Suggested applications
 
 | PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
 |---|---|---|---|---|---|---|
-| #1 | GUJVICTORY | RETAIL | 1 | ₹14,896 | 26% | ₹568 |
+| #1 | FIBE | RETAIL | 1 | ₹14,857 | 30% | ₹1,195 |
 
-Capital deployed **₹14,896** of ₹500,000, expected profit **₹568** (3.81% on blocked funds).
+Capital deployed **₹14,857** of ₹500,000, expected profit **₹1,195** (8.04% on blocked funds).
 
 ### Cash flow projection
 
@@ -34,26 +35,25 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 
 | Date | Blocked | Released | Outstanding | Free to deploy | Movements |
 |---|---|---|---|---|---|
-| Wed 09 Dec | ₹14,896 | — | ₹14,896 | ₹485,104 | +GUJVICTORY |
-| Thu 10 Dec | — | — | ₹14,896 | ₹485,104 | — |
-| Fri 11 Dec | — | — | ₹14,896 | ₹485,104 | — |
-| Sat 12 Dec | — | — | ₹14,896 | ₹485,104 | — |
-| Sun 13 Dec | — | — | ₹14,896 | ₹485,104 | — |
-| Mon 14 Dec | — | — | ₹14,896 | ₹485,104 | — |
-| Tue 15 Dec | — | ₹14,896 | ₹0 | ₹500,000 | -GUJVICTORY |
+| Mon 14 Dec | ₹14,857 | — | ₹14,857 | ₹485,143 | +FIBE |
+| Tue 15 Dec | — | — | ₹14,857 | ₹485,143 | — |
+| Wed 16 Dec | — | — | ₹14,857 | ₹485,143 | — |
+| Thu 17 Dec | — | — | ₹14,857 | ₹485,143 | — |
+| Fri 18 Dec | — | ₹14,857 | ₹0 | ₹500,000 | -FIBE |
 
 ### Skipped
 
+- **GUJVICTORY** — score 61 below cutoff 61
 - **SFABTECH** — score 59 below cutoff 61
 - **ACOL** — score 58 below cutoff 61
+- **MILEGEARS** — score 55 below cutoff 61
 - **VERITASFIN** — Value Trap: RoNW 11.2% is below cost of equity 15.5%; composite capped at 59
-- **MILEGEARS** — score 54 below cutoff 61
+- **MEHTAHITEC** — score 54 below cutoff 61
 - **INCRDFIN** — Value Trap: RoNW 10.2% is below cost of equity 13.7%; composite capped at 59
-- **MEHTAHITEC** — score 53 below cutoff 61
-- **YOGIRAJ** — score 51 below cutoff 61
-- **TRAVELPLUS** — score 45 below cutoff 61
-- **TMCINDIA** — score 40 below cutoff 61
-- **INTEGRIS** — Value Trap: RoNW 7.5% is below cost of equity 14.2%; composite capped at 59
+- **YOGIRAJ** — score 53 below cutoff 61
+- **LALBABA** — score 50 below cutoff 61
+- **PRISMOYO** — score 50 below cutoff 61
+- **AELNCD4** — score 49 below cutoff 61
 
 ## Closed and listed
 
@@ -61,17 +61,20 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 
 | IPO | Closed | Issue price | Our call | Predicted | Listed | Listing price | Listing gain | Current price | Now vs issue |
 |---|---|---|---|---|---|---|---|---|---|
+| [INTEGRIS](INTEGRIS.md) | 2026-12-08 | ₹473.00 | STRONG AVOID | +1.0% | awaiting | — | — | — | — |
+| [TMCINDIA](TMCINDIA.md) | 2026-12-08 | ₹642.00 | NEUTRAL | +6.0% | awaiting | — | — | — | — |
+| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | ₹175.00 | AVOID | +0.0% | awaiting | — | — | — | — |
 | [ENCUBE](ENCUBE.md) | 2026-12-07 | ₹657.00 | APPLY | +36.8% | awaiting | — | — | — | — |
 | [MONOMARK](MONOMARK.md) | 2026-12-04 | ₹65.00 | APPLY | +27.5% | awaiting | — | — | — | — |
 | [SWARA](SWARA.md) | 2026-12-04 | ₹111.00 | AVOID | +1.5% | awaiting | — | — | — | — |
 | [AJPACK](AJPACK.md) | 2026-12-03 | ₹180.00 | NEUTRAL | +18.4% | awaiting | — | — | — | — |
-| [MATANGI](MATANGI.md) | 2026-12-03 | ₹172.00 | APPLY | +22.5% | awaiting | — | — | — | — |
+| [MATANGI](MATANGI.md) | 2026-12-03 | ₹172.00 | APPLY | +22.5% | 2026-12-08 | ₹172.00 | +0.0% | ₹180.60 | +5.0% |
 | [AIRPRO](AIRPRO.md) | 2026-12-01 | ₹99.00 | NEUTRAL | +12.6% | awaiting | — | — | — | — |
-| [FOODLINK](FOODLINK.md) | 2026-11-30 | ₹191.00 | NEUTRAL | +11.7% | 2026-12-03 | ₹192.00 | +0.5% | ₹191.12 | +0.1% |
+| [FOODLINK](FOODLINK.md) | 2026-11-30 | ₹191.00 | NEUTRAL | +11.7% | 2026-12-03 | ₹192.00 | +0.5% | ₹189.27 | -0.9% |
 | [SHREESIDHI](SHREESIDHI.md) | 2026-11-27 | ₹142.00 | APPLY | +13.1% | awaiting | — | — | — | — |
-| [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹136.04 | +0.0% |
+| [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹135.95 | -0.0% |
 | [WATRANA](WATRANA.md) | 2026-11-23 | ₹245.00 | NEUTRAL | +19.4% | awaiting | — | — | — | — |
-| [CRYSTALCP](CRYSTALCP.md) | 2026-11-20 | ₹272.00 | NEUTRAL | +14.5% | 2026-11-26 | ₹278.00 | +2.2% | ₹255.58 | -6.0% |
+| [CRYSTALCP](CRYSTALCP.md) | 2026-11-20 | ₹272.00 | NEUTRAL | +14.5% | 2026-11-26 | ₹278.00 | +2.2% | ₹257.03 | -5.5% |
 | BOMBAYCOATEDSPECIALS | 2026-11-02 | ₹82.00 | — | — | awaiting | — | — | — | — |
 | MKSONSFINEJEWELS | 2026-10-30 | ₹162.00 | — | — | awaiting | — | — | — | — |
 | BLSPOLYMERS | 2026-10-29 | ₹150.00 | — | — | awaiting | — | — | — | — |
@@ -86,8 +89,5 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | [GCFZCZP](GCFZCZP.md) | 2026-10-09 | ₹10.00 | NEUTRAL | +31.5% | awaiting | — | — | — | — |
 | [RKFAL](RKFAL.md) | 2026-10-07 | ₹82.00 | NEUTRAL | +11.9% | awaiting | — | — | — | — |
 | [EVENTIONS](EVENTIONS.md) | 2026-10-05 | ₹118.00 | NEUTRAL | +11.0% | awaiting | — | — | — | — |
-| [NITYAS](NITYAS.md) | 2026-10-05 | ₹75.00 | NEUTRAL | +6.4% | 2026-11-05 | ₹68.41 | -8.8% | ₹62.74 | -16.3% |
-| [VNL](VNL.md) | 2026-10-05 | ₹220.00 | NEUTRAL | +7.0% | 2026-11-05 | ₹104.79 | -52.4% | ₹118.97 | -45.9% |
-| [SHAHINVEST](SHAHINVEST.md) | 2026-09-30 | ₹167.00 | NEUTRAL | +19.3% | 2026-10-06 | ₹171.00 | +2.4% | ₹135.08 | -19.1% |
-| [SRIT](SRIT.md) | 2026-09-30 | ₹130.00 | STRONG APPLY | +35.2% | 2026-10-06 | ₹148.00 | +13.8% | ₹109.92 | -15.4% |
-| [ACEVECTOR](ACEVECTOR.md) | 2026-09-29 | ₹32.00 | AVOID | +7.6% | 2026-10-05 | ₹28.32 | -11.5% | ₹18.71 | -41.5% |
+| [NITYAS](NITYAS.md) | 2026-10-05 | ₹75.00 | NEUTRAL | +6.4% | 2026-11-05 | ₹68.41 | -8.8% | ₹63.31 | -15.6% |
+| [VNL](VNL.md) | 2026-10-05 | ₹220.00 | NEUTRAL | +7.0% | 2026-11-05 | ₹104.79 | -52.4% | ₹112.43 | -48.9% |

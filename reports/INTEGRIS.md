@@ -1,6 +1,6 @@
 # Integris Medtech Ltd. (INTEGRIS)
 
-**STRONG AVOID** · score **25/100** · confidence 68%
+**STRONG AVOID** · score **37/100** · confidence 69%
 
 ## Issue
 
@@ -31,13 +31,13 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (RoNW reconciliation failed (
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| NII | 3,625,589 | 1,039,771 | 0.29x | 0.44x |
-| QIB | 7,001,924 | 44,795 | 0.01x | 0.01x |
-| RETAIL | 2,417,059 | 1,836,533 | 0.76x | 0.86x |
-| bNII | 2,417,060 | 600,470 | 0.25x | 0.41x |
-| sNII | 1,208,529 | 439,301 | 0.36x | 0.52x |
+| NII | 3,625,589 | 10,073,140 | 2.78x | 2.78x |
+| QIB | 7,001,924 | 10,702,068 | 1.53x | 1.53x |
+| RETAIL | 2,417,059 | 4,716,061 | 1.95x | 1.95x |
+| bNII | 2,417,060 | 6,398,958 | 2.65x | 2.65x |
+| sNII | 1,208,529 | 3,674,182 | 3.04x | 3.04x |
 
-Grey market premium: **₹12** (+2.7%) via ipowatch
+Grey market premium: **₹6** (+1.3%) via ipowatch
 
 ## Demand — posterior view
 
@@ -45,45 +45,44 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| NII | 0.29x | **0.44x** | 0.36x – 0.53x | 96% |
-| QIB | 0.01x | **0.01x** | 0.01x – 0.01x | 95% |
-| RETAIL | 0.76x | **0.86x** | 0.76x – 1.00x | 97% |
-| bNII | 0.25x | **0.41x** | 0.34x – 0.50x | 96% |
-| sNII | 0.36x | **0.52x** | 0.43x – 0.62x | 96% |
+| NII | 2.78x | **2.78x** | 2.78x – 2.96x | 100% |
+| QIB | 1.53x | **1.53x** | 1.53x – 1.63x | 100% |
+| RETAIL | 1.95x | **1.95x** | 1.95x – 2.08x | 100% |
+| bNII | 2.65x | **2.65x** | 2.65x – 2.82x | 100% |
+| sNII | 3.04x | **3.04x** | 3.04x – 3.24x | 100% |
 
-_Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
+_Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **-2.1%**
-- Likely range: -12.4% to +0.0%
-- Probability of a positive listing: **0%**
+- Central estimate: **+1.0%**
+- Likely range: -6.4% to +8.5%
+- Probability of a positive listing: **56%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,663 | full | 100.0% | 31 |
-| RETAIL | 13 | ₹190,619 | full | 100.0% | 403 |
-| sNII | 14 | ₹205,282 | full | 100.0% | 434 |
+| RETAIL | 1 | ₹14,663 | lottery | 70.9% | 22 |
+| RETAIL | 13 | ₹190,619 | lottery | 70.9% | 22 |
+| sNII | 14 | ₹205,282 | proportionate | 100.0% | 124 |
+
+> Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **final_day_morning**, 9h 44m to the UPI mandate cut-off
+- Phase: **closed**, closed to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-08T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 08 Dec 17:00 IST.
-  - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 9h 44m
+- Bidding has closed.
+  - window shut - nothing to do
 
 ## Why it scores where it does
 
-- QIB book weak (0.01x) - institutions are passing
-- issue may not reach full subscription
 - GMP fading - late enthusiasm is cooling
 - anchor book could not be read from the RHP
 - offer priced close to recent insider cost (1.43x)
-- recent IPOs listed +7.1% on average
+- recent IPOs listed +6.9% on average
 
 ## Risks
 
@@ -92,7 +91,6 @@ _Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — 
 - RoNW 7.5% - modest returns on capital
 - EPS CAGR -16%
 - Value Trap: RoNW (7.5%) is below estimated Cost of Equity (14.2%)
-- DEMAND COLLAPSE - total book 0.22x and QIB 0.01x with 80% of the window gone; the market has declined this issue
 
 ---
-*Generated 08 Dec 2026 07:18 by IPO Radar. Analysis only — not investment advice.*
+*Generated 08 Dec 2026 21:28 by IPO Radar. Analysis only — not investment advice.*
