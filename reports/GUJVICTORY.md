@@ -1,6 +1,6 @@
 # Gujarat Victory Forgings Limited (GUJVICTORY)
 
-**NEUTRAL** · score **61/100** · confidence 46%
+**NEUTRAL** · score **59/100** · confidence 46%
 
 ## Issue
 
@@ -61,21 +61,22 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 
 ## Execution
 
-- Phase: **early**, 19h 35m to the UPI mandate cut-off
+- Phase: **final_day_morning**, 12h 02m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-09T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 09 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 19h 35m
+  - time to cut-off: 12h 02m
 
 ## Why it scores where it does
 
 - RoNW 37.2% - strong returns on capital
 - High-Spread Compounder: RoNW (37.2%) exceeds Cost of Equity (13.7%) by 23.5pp
 - demand still early (25% of the bid window elapsed) - projections are indicative only
+- GMP fading - late enthusiasm is cooling
 - only 1 anchor name(s) parsed - too few to judge the book
 - anchors came in at the full cap price
 - recent IPOs listed +6.9% on average
 
 ---
-*Generated 08 Dec 2026 21:28 by IPO Radar. Analysis only — not investment advice.*
+*Generated 09 Dec 2026 05:00 by IPO Radar. Analysis only — not investment advice.*

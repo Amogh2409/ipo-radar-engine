@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_08 Dec 2026 21:28 IST_
+_09 Dec 2026 05:00 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -9,14 +9,14 @@ _08 Dec 2026 21:28 IST_
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
 | [FIBE](FIBE.md) | 2026-12-14 | 67 | APPLY | +26.8% | 30% |
-| [GUJVICTORY](GUJVICTORY.md) | 2026-12-09 | 61 | NEUTRAL | +12.6% | 24% |
-| [SFABTECH](SFABTECH.md) | 2026-12-09 | 59 | NEUTRAL | +34.1% | — |
+| [SFABTECH](SFABTECH.md) | 2026-12-09 | 60 | NEUTRAL | +14.2% | — |
+| [GUJVICTORY](GUJVICTORY.md) | 2026-12-09 | 59 | NEUTRAL | +12.6% | 24% |
 | [ACOL](ACOL.md) | 2026-12-11 | 58 | NEUTRAL | +34.1% | — |
+| [YOGIRAJ](YOGIRAJ.md) | 2026-12-09 | 57 | NEUTRAL | +20.4% | — |
 | [MILEGEARS](MILEGEARS.md) | 2026-12-10 | 55 | NEUTRAL | +23.3% | 30% |
 | [VERITASFIN](VERITASFIN.md) | 2026-12-11 | 55 | NEUTRAL | +23.8% | 30% |
 | [MEHTAHITEC](MEHTAHITEC.md) | 2026-12-10 | 54 | NEUTRAL | +31.4% | 19% |
 | [INCRDFIN](INCRDFIN.md) | 2026-12-11 | 54 | NEUTRAL | +23.5% | 30% |
-| [YOGIRAJ](YOGIRAJ.md) | 2026-12-09 | 53 | NEUTRAL | +31.5% | — |
 | [LALBABA](LALBABA.md) | 2026-12-14 | 50 | NEUTRAL | +21.7% | 30% |
 | [PRISMOYO](PRISMOYO.md) | 2026-12-15 | 50 | NEUTRAL | +16.0% | 46% |
 | [AELNCD4](AELNCD4.md) | 2026-12-22 | 49 | AVOID | +22.9% | — |
@@ -43,14 +43,14 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 
 ### Skipped
 
-- **GUJVICTORY** — score 61 below cutoff 61
-- **SFABTECH** — score 59 below cutoff 61
+- **SFABTECH** — score 60 below cutoff 61
+- **GUJVICTORY** — score 59 below cutoff 61
 - **ACOL** — score 58 below cutoff 61
+- **YOGIRAJ** — score 57 below cutoff 61
 - **MILEGEARS** — score 55 below cutoff 61
 - **VERITASFIN** — Value Trap: RoNW 11.2% is below cost of equity 15.5%; composite capped at 59
 - **MEHTAHITEC** — score 54 below cutoff 61
 - **INCRDFIN** — Value Trap: RoNW 10.2% is below cost of equity 13.7%; composite capped at 59
-- **YOGIRAJ** — score 53 below cutoff 61
 - **LALBABA** — score 50 below cutoff 61
 - **PRISMOYO** — score 50 below cutoff 61
 - **AELNCD4** — score 49 below cutoff 61

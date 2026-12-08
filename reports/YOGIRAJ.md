@@ -1,6 +1,6 @@
 # Yogiraj Powertech Limited (YOGIRAJ)
 
-**NEUTRAL** · score **53/100** · confidence 28%
+**NEUTRAL** · score **57/100** · confidence 36%
 
 ## Issue
 
@@ -24,6 +24,8 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
+Grey market premium: **₹15** (+18.5%) via ipowatch
+
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -40,9 +42,9 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 
 ## Listing expectation
 
-- Central estimate: **+31.5%**
-- Likely range: -2.1% to +65.1%
-- Probability of a positive listing: **82%**
+- Central estimate: **+20.4%**
+- Likely range: -5.5% to +46.3%
+- Probability of a positive listing: **78%**
 
 ## Allotment odds
 
@@ -51,20 +53,19 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 
 ## Execution
 
-- Phase: **early**, 19h 34m to the UPI mandate cut-off
+- Phase: **final_day_morning**, 12h 02m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-09T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 09 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 19h 34m
+  - time to cut-off: 12h 02m
 
 ## Why it scores where it does
 
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +6.9% on average
 
 ---
-*Generated 08 Dec 2026 21:28 by IPO Radar. Analysis only — not investment advice.*
+*Generated 09 Dec 2026 05:00 by IPO Radar. Analysis only — not investment advice.*
