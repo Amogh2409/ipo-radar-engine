@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_07 Dec 2026 21:41_
+_08 Dec 2026 07:18 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,8 +8,7 @@ _07 Dec 2026 21:41_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [ENCUBE](ENCUBE.md) | 2026-12-07 | 69 | APPLY | +36.8% | 23% |
-| [GUJVICTORY](GUJVICTORY.md) | 2026-12-09 | 59 | NEUTRAL | +29.0% | 21% |
+| [GUJVICTORY](GUJVICTORY.md) | 2026-12-09 | 62 | APPLY | +14.8% | 26% |
 | [SFABTECH](SFABTECH.md) | 2026-12-09 | 59 | NEUTRAL | +34.1% | — |
 | [ACOL](ACOL.md) | 2026-12-11 | 58 | NEUTRAL | +34.0% | — |
 | [VERITASFIN](VERITASFIN.md) | 2026-12-11 | 55 | NEUTRAL | +23.3% | 30% |
@@ -18,16 +17,16 @@ _07 Dec 2026 21:41_
 | [MEHTAHITEC](MEHTAHITEC.md) | 2026-12-10 | 53 | NEUTRAL | +31.4% | 19% |
 | [YOGIRAJ](YOGIRAJ.md) | 2026-12-09 | 51 | NEUTRAL | +31.5% | — |
 | [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | 45 | AVOID | +0.0% | 100% |
-| [TMCINDIA](TMCINDIA.md) | 2026-12-08 | 40 | AVOID | +0.0% | 75% |
-| [INTEGRIS](INTEGRIS.md) | 2026-12-08 | 25 | STRONG AVOID | -2.2% | 100% |
+| [TMCINDIA](TMCINDIA.md) | 2026-12-08 | 40 | AVOID | +0.0% | 74% |
+| [INTEGRIS](INTEGRIS.md) | 2026-12-08 | 25 | STRONG AVOID | -2.1% | 100% |
 
 ## Suggested applications
 
 | PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
 |---|---|---|---|---|---|---|
-| #1 | ENCUBE | RETAIL | 1 | ₹14,454 | 23% | ₹1,204 |
+| #1 | GUJVICTORY | RETAIL | 1 | ₹14,896 | 26% | ₹568 |
 
-Capital deployed **₹14,454** of ₹500,000, expected profit **₹1,204** (8.33% on blocked funds).
+Capital deployed **₹14,896** of ₹500,000, expected profit **₹568** (3.81% on blocked funds).
 
 ### Cash flow projection
 
@@ -35,15 +34,16 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 
 | Date | Blocked | Released | Outstanding | Free to deploy | Movements |
 |---|---|---|---|---|---|
-| Mon 07 Dec | ₹14,454 | — | ₹14,454 | ₹485,546 | +ENCUBE |
-| Tue 08 Dec | — | — | ₹14,454 | ₹485,546 | — |
-| Wed 09 Dec | — | — | ₹14,454 | ₹485,546 | — |
-| Thu 10 Dec | — | — | ₹14,454 | ₹485,546 | — |
-| Fri 11 Dec | — | ₹14,454 | ₹0 | ₹500,000 | -ENCUBE |
+| Wed 09 Dec | ₹14,896 | — | ₹14,896 | ₹485,104 | +GUJVICTORY |
+| Thu 10 Dec | — | — | ₹14,896 | ₹485,104 | — |
+| Fri 11 Dec | — | — | ₹14,896 | ₹485,104 | — |
+| Sat 12 Dec | — | — | ₹14,896 | ₹485,104 | — |
+| Sun 13 Dec | — | — | ₹14,896 | ₹485,104 | — |
+| Mon 14 Dec | — | — | ₹14,896 | ₹485,104 | — |
+| Tue 15 Dec | — | ₹14,896 | ₹0 | ₹500,000 | -GUJVICTORY |
 
 ### Skipped
 
-- **GUJVICTORY** — score 59 below cutoff 61
 - **SFABTECH** — score 59 below cutoff 61
 - **ACOL** — score 58 below cutoff 61
 - **VERITASFIN** — Value Trap: RoNW 11.2% is below cost of equity 15.5%; composite capped at 59
@@ -61,6 +61,7 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 
 | IPO | Closed | Issue price | Our call | Predicted | Listed | Listing price | Listing gain | Current price | Now vs issue |
 |---|---|---|---|---|---|---|---|---|---|
+| [ENCUBE](ENCUBE.md) | 2026-12-07 | ₹657.00 | APPLY | +36.8% | awaiting | — | — | — | — |
 | [MONOMARK](MONOMARK.md) | 2026-12-04 | ₹65.00 | APPLY | +27.5% | awaiting | — | — | — | — |
 | [SWARA](SWARA.md) | 2026-12-04 | ₹111.00 | AVOID | +1.5% | awaiting | — | — | — | — |
 | [AJPACK](AJPACK.md) | 2026-12-03 | ₹180.00 | NEUTRAL | +18.4% | awaiting | — | — | — | — |
@@ -90,4 +91,3 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | [SHAHINVEST](SHAHINVEST.md) | 2026-09-30 | ₹167.00 | NEUTRAL | +19.3% | 2026-10-06 | ₹171.00 | +2.4% | ₹135.08 | -19.1% |
 | [SRIT](SRIT.md) | 2026-09-30 | ₹130.00 | STRONG APPLY | +35.2% | 2026-10-06 | ₹148.00 | +13.8% | ₹109.92 | -15.4% |
 | [ACEVECTOR](ACEVECTOR.md) | 2026-09-29 | ₹32.00 | AVOID | +7.6% | 2026-10-05 | ₹28.32 | -11.5% | ₹18.71 | -41.5% |
-| [GERMAN](GERMAN.md) | 2026-09-29 | ₹139.00 | APPLY | +18.2% | 2026-10-05 | ₹142.00 | +2.2% | ₹109.66 | -21.1% |
