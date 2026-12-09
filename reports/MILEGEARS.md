@@ -1,6 +1,6 @@
 # Milestone Gears Limited (MILEGEARS)
 
-**NEUTRAL** · score **55/100** · confidence 36%
+**NEUTRAL** · score **56/100** · confidence 36%
 
 ## Issue
 
@@ -45,7 +45,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
 | RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
 
-_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
+_Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -65,12 +65,12 @@ _Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — 
 
 ## Execution
 
-- Phase: **early**, 36h 01m to the UPI mandate cut-off
+- Phase: **early**, 17h 06m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-10T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 10 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 36h 01m
+  - time to cut-off: 17h 06m
 
 ## Why it scores where it does
 
@@ -81,11 +81,11 @@ _Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — 
 - no GMP observed
 - mostly fresh capital (78%) into the business
 - anchor book could not be read from the RHP
-- recent IPOs listed +6.9% on average
+- recent IPOs listed +7.1% on average
 
 ## Risks
 
 - priced at 59.7x vs 10x benchmark - demanding
 
 ---
-*Generated 09 Dec 2026 05:00 by IPO Radar. Analysis only — not investment advice.*
+*Generated 09 Dec 2026 23:57 by IPO Radar. Analysis only — not investment advice.*

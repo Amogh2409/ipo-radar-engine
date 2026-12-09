@@ -1,6 +1,6 @@
 # Shreyas Fabtech Limited (SFABTECH)
 
-**NEUTRAL** · score **60/100** · confidence 36%
+**NEUTRAL** · score **61/100** · confidence 36%
 
 ## Issue
 
@@ -41,7 +41,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — demand earns influence as the book fills._
+_Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -56,12 +56,11 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 
 ## Execution
 
-- Phase: **final_day_morning**, 12h 02m to the UPI mandate cut-off
+- Phase: **closed**, closed to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-09T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 09 Dec 17:00 IST.
-  - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 12h 02m
+- Bidding has closed.
+  - window shut - nothing to do
 
 ## Why it scores where it does
 
@@ -70,7 +69,7 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - anchor book could not be read from the RHP
-- recent IPOs listed +6.9% on average
+- recent IPOs listed +7.1% on average
 
 ---
-*Generated 09 Dec 2026 05:00 by IPO Radar. Analysis only — not investment advice.*
+*Generated 09 Dec 2026 23:57 by IPO Radar. Analysis only — not investment advice.*

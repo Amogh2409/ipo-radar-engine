@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹170 – ₹179 |
 | Lot size | 83 shares (₹14,857) |
-| Issue size | ₹1,459 Cr |
+| Issue size | ₹1,012 Cr |
 | Dates | 2026-12-10 → 2026-12-14 |
 | Registrar | MUFG Intime India Private Limited |
 | Lead managers | Kotak Mahindra Capital Company Limited, Axis Capital Limited, DAM Capital Advisors Limited, JM Financial Limited |
@@ -47,8 +47,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+26.8%**
-- Likely range: -3.5% to +57.2%
+- Central estimate: **+27.3%**
+- Likely range: -3.4% to +58.0%
 - Probability of a positive listing: **81%**
 
 ## Allotment odds
@@ -63,12 +63,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 132h 00m to the UPI mandate cut-off
+- Phase: **pre_open**, 113h 04m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-14T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 14 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 132h 00m
+  - time to cut-off: 113h 04m
 
 ## Why it scores where it does
 
@@ -77,7 +77,7 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - no GMP observed
 - anchor book could not be read from the RHP
 - offer priced close to recent insider cost (1.50x)
-- recent IPOs listed +6.9% on average
+- recent IPOs listed +7.1% on average
 
 ## Risks
 
@@ -85,4 +85,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (14.9%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 09 Dec 2026 05:00 by IPO Radar. Analysis only — not investment advice.*
+*Generated 09 Dec 2026 23:57 by IPO Radar. Analysis only — not investment advice.*

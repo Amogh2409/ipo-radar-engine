@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹400 – ₹422 |
 | Lot size | 35 shares (₹14,770) |
-| Issue size | ₹1,020 Cr |
+| Issue size | ₹714 Cr |
 | Dates | 2026-12-10 → 2026-12-14 |
 | Registrar | MUFG Intime India Private Limited |
 | Lead managers | IIFL Capital Services Limited, Motilal Oswal Investment Advisors Limited, Nuvama Wealth Management Limited |
@@ -24,7 +24,7 @@
 
 EPS trajectory: FY24 ₹2.90 → FY25 ₹4.35 → FY26 ₹5.80
 
-_Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer is 95% of implied market cap)._
+_Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer is 67% of implied market cap)._
 
 ## Demand
 
@@ -46,8 +46,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+21.7%**
-- Likely range: -5.1% to +48.5%
+- Central estimate: **+22.2%**
+- Likely range: -4.9% to +49.3%
 - Probability of a positive listing: **79%**
 
 ## Allotment odds
@@ -62,12 +62,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 131h 59m to the UPI mandate cut-off
+- Phase: **pre_open**, 113h 04m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-14T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 14 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 131h 59m
+  - time to cut-off: 113h 04m
 
 ## Why it scores where it does
 
@@ -78,11 +78,11 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - no GMP observed
 - mostly fresh capital (67%) into the business
 - anchor book could not be read from the RHP
-- recent IPOs listed +6.9% on average
+- recent IPOs listed +7.1% on average
 
 ## Risks
 
 - priced at 72.8x vs 28x benchmark - demanding
 
 ---
-*Generated 09 Dec 2026 05:00 by IPO Radar. Analysis only — not investment advice.*
+*Generated 09 Dec 2026 23:57 by IPO Radar. Analysis only — not investment advice.*
