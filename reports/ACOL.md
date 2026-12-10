@@ -1,6 +1,6 @@
 # Aditya Creative Ornaments Limited (ACOL)
 
-**NEUTRAL** · score **59/100** · confidence 28%
+**NEUTRAL** · score **60/100** · confidence 36%
 
 ## Issue
 
@@ -27,6 +27,8 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
+Grey market premium: **₹2** (+2.0%) via ipowatch
+
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -39,13 +41,13 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
+_Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+34.1%**
-- Likely range: -1.3% to +69.5%
-- Probability of a positive listing: **83%**
+- Central estimate: **+12.9%**
+- Likely range: -7.7% to +33.6%
+- Probability of a positive listing: **73%**
 
 ## Allotment odds
 
@@ -54,12 +56,12 @@ _Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — 
 
 ## Execution
 
-- Phase: **early**, 32h 40m to the UPI mandate cut-off
+- Phase: **final_day_morning**, 15h 22m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-11T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 11 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 32h 40m
+  - time to cut-off: 15h 22m
 
 ## Why it scores where it does
 
@@ -67,9 +69,8 @@ _Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — 
 - High-Spread Compounder: RoNW (41.9%) exceeds Cost of Equity (12.9%) by 29.0pp
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.1% on average
+- recent IPOs listed +8.4% on average
 
 ---
-*Generated 10 Dec 2026 08:23 by IPO Radar. Analysis only — not investment advice.*
+*Generated 11 Dec 2026 01:41 by IPO Radar. Analysis only — not investment advice.*
