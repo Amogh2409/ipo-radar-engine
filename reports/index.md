@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_09 Dec 2026 23:57 IST_
+_10 Dec 2026 08:23 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -10,8 +10,8 @@ _09 Dec 2026 23:57 IST_
 |---|---|---|---|---|---|
 | [FIBE](FIBE.md) | 2026-12-14 | 67 | APPLY | +27.3% | 30% |
 | [ACOL](ACOL.md) | 2026-12-11 | 59 | NEUTRAL | +34.1% | — |
-| [MILEGEARS](MILEGEARS.md) | 2026-12-10 | 56 | NEUTRAL | +23.3% | 30% |
-| [MEHTAHITEC](MEHTAHITEC.md) | 2026-12-10 | 56 | NEUTRAL | +31.4% | 19% |
+| [MEHTAHITEC](MEHTAHITEC.md) | 2026-12-10 | 58 | NEUTRAL | +16.6% | 23% |
+| [MILEGEARS](MILEGEARS.md) | 2026-12-10 | 57 | NEUTRAL | +9.4% | 32% |
 | [VERITASFIN](VERITASFIN.md) | 2026-12-11 | 55 | NEUTRAL | +23.8% | 30% |
 | [INCRDFIN](INCRDFIN.md) | 2026-12-11 | 55 | NEUTRAL | +23.5% | 30% |
 | [LALBABA](LALBABA.md) | 2026-12-14 | 50 | NEUTRAL | +22.2% | 30% |
@@ -42,8 +42,8 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 ### Skipped
 
 - **ACOL** — score 59 below cutoff 61
-- **MILEGEARS** — score 56 below cutoff 61
-- **MEHTAHITEC** — score 56 below cutoff 61
+- **MEHTAHITEC** — score 58 below cutoff 61
+- **MILEGEARS** — score 57 below cutoff 61
 - **VERITASFIN** — Value Trap: RoNW 11.2% is below cost of equity 15.5%; composite capped at 59
 - **INCRDFIN** — Value Trap: RoNW 10.2% is below cost of equity 13.7%; composite capped at 59
 - **LALBABA** — score 50 below cutoff 61
