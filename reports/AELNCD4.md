@@ -35,7 +35,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
 | RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
 
-_Score weighting right now: demand 6.7%, valuation 24.3%, financials 27.0% — demand earns influence as the book fills._
+_Score weighting right now: demand 7.1%, valuation 24.1%, financials 26.8% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -50,19 +50,19 @@ _Score weighting right now: demand 6.7%, valuation 24.3%, financials 27.0% — d
 
 ## Execution
 
-- Phase: **early**, 279h 18m to the UPI mandate cut-off
+- Phase: **early**, 269h 42m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-22T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 279h 18m
+  - time to cut-off: 269h 42m
 
 ## Why it scores where it does
 
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
-- recent IPOs listed +8.4% on average
+- recent IPOs listed +7.9% on average
 
 ---
-*Generated 11 Dec 2026 01:41 by IPO Radar. Analysis only — not investment advice.*
+*Generated 11 Dec 2026 11:17 by IPO Radar. Analysis only — not investment advice.*

@@ -1,67 +1,66 @@
 [
   {
     "symbol": "FIBE",
-    "ts": "2026-12-11T01:39:32",
-    "score": 67.0,
+    "ts": "2026-12-11T11:14:43",
+    "score": 67.2,
     "grade": "APPLY",
-    "stance_listing": "apply for listing gains - attractive risk/reward",
+    "stance_listing": "apply for listing gains - moderate upside",
     "stance_longterm": "worth holding - good business at a defensible price",
-    "confidence": 0.36,
+    "confidence": 0.45,
     "factors": {
       "valuation": 82.5,
       "financials": 74.0,
       "demand": 64.7,
-      "gmp": 50.0,
+      "gmp": 52.3,
       "structure": 63.0,
-      "regime": 59.2,
+      "regime": 59.0,
       "qualitative": 50.0
     },
     "reasons": [
       "EPS CAGR +49%",
       "demand still early (22% of the bid window elapsed) - projections are indicative only",
-      "no GMP observed",
       "anchor book could not be read from the RHP",
       "offer priced close to recent insider cost (1.50x)",
-      "recent IPOs listed +8.4% on average"
+      "recent IPOs listed +7.9% on average"
     ],
     "risks": [
       "RoNW 14.9% - modest returns on capital",
       "RoNW (14.9%) only just clears Cost of Equity (13.7%) - thin economic spread"
     ],
-    "expected_listing_gain_pct": 27.3,
+    "expected_listing_gain_pct": 10.1,
     "listing_gain_range": [
-      -3.4,
-      58.0
+      -8.6,
+      28.8
     ],
-    "p_positive_listing": 0.813,
+    "p_positive_listing": 0.706,
     "allotment": {
       "RETAIL:1": {
         "category": "RETAIL",
         "subscription_x": 4.0,
         "lots_applied": 1,
         "ticket_value": 14857.0,
-        "p_single": 0.3,
-        "expected_lots": 0.3,
-        "p_any_multi": 0.30000000000000004,
-        "expected_lots_multi": 0.3,
+        "p_single": 0.3093065506069939,
+        "expected_lots": 0.3093065506069939,
+        "p_any_multi": 0.30930655060699386,
+        "expected_lots_multi": 0.3093065506069939,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.20 mean lots/application against 4.00x"
+        "note": "lottery for 1 lot; ~1.24 mean lots/application against 4.00x"
       },
       "RETAIL:13": {
         "category": "RETAIL",
         "subscription_x": 4.0,
         "lots_applied": 13,
         "ticket_value": 193141.0,
-        "p_single": 0.3,
-        "expected_lots": 0.3,
-        "p_any_multi": 0.30000000000000004,
-        "expected_lots_multi": 0.3,
+        "p_single": 0.3093065506069939,
+        "expected_lots": 0.3093065506069939,
+        "p_any_multi": 0.30930655060699386,
+        "expected_lots_multi": 0.3093065506069939,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.20 mean lots/application against 4.00x"
+        "note": "lottery for 1 lot; ~1.24 mean lots/application against 4.00x"
       },
       "sNII:14": {
         "category": "sNII",
@@ -193,13 +192,13 @@
       "symbol": "FIBE",
       "name": "Social Worth Technologies Limited",
       "clock": {
-        "now_ist": "2026-12-11T01:39:32+05:30",
+        "now_ist": "2026-12-11T11:14:43+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-14T17:00+05:30",
         "submit_by": "2026-12-14T16:00+05:30",
         "mandate_by": "2026-12-14T16:40+05:30",
-        "countdown": "87h 20m",
+        "countdown": "77h 45m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -215,16 +214,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 14 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 87h 20m"
+          "time to cut-off: 77h 45m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 8.4,
-      "valuation": 23.5,
-      "financials": 26.1
+      "demand": 9.4,
+      "valuation": 23.0,
+      "financials": 25.6
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -263,8 +262,8 @@
       "implied_pe_note": "22.2x FY2026 diluted EPS"
     },
     "regime": {
-      "recent_listing_avg_pct": 8.4,
-      "recent_listing_n": 28
+      "recent_listing_avg_pct": 7.9,
+      "recent_listing_n": 31
     },
     "anchors": {
       "total": 0,
@@ -285,8 +284,8 @@
   },
   {
     "symbol": "ACOL",
-    "ts": "2026-12-11T01:37:56",
-    "score": 59.7,
+    "ts": "2026-12-11T11:12:42",
+    "score": 59.8,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - moderate upside",
     "stance_longterm": "average - no strong long-term case",
@@ -295,9 +294,9 @@
       "valuation": 45.0,
       "financials": 77.0,
       "demand": 68.0,
-      "gmp": 54.0,
+      "gmp": 53.9,
       "structure": 55.0,
-      "regime": 59.2,
+      "regime": 59.0,
       "qualitative": 50.0
     },
     "reasons": [
@@ -306,13 +305,13 @@
       "institutional book strong at 12.9x projected QIB",
       "demand still early (22% of the bid window elapsed) - projections are indicative only",
       "anchor book could not be read from the RHP",
-      "recent IPOs listed +8.4% on average"
+      "recent IPOs listed +7.9% on average"
     ],
     "risks": [],
     "expected_listing_gain_pct": 12.9,
     "listing_gain_range": [
       -7.7,
-      33.6
+      33.5
     ],
     "p_positive_listing": 0.734,
     "allotment": {},
@@ -431,13 +430,13 @@
       "symbol": "ACOL",
       "name": "Aditya Creative Ornaments Limited",
       "clock": {
-        "now_ist": "2026-12-11T01:37:56+05:30",
+        "now_ist": "2026-12-11T11:12:42+05:30",
         "phase": "final_day_morning",
         "is_final_day": true,
         "cutoff_at": "2026-12-11T17:00+05:30",
         "submit_by": "2026-12-11T16:00+05:30",
         "mandate_by": "2026-12-11T16:40+05:30",
-        "countdown": "15h 22m",
+        "countdown": "5h 47m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -453,22 +452,22 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 11 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 15h 22m"
+          "time to cut-off: 5h 47m"
         ]
       },
       "alerts": [
         {
           "level": "WATCH",
           "kind": "final_day",
-          "message": "ACOL: closes today, 15h 22m to cut-off"
+          "message": "ACOL: closes today, 5h 47m to cut-off"
         }
       ],
       "max_level": "WATCH"
     },
     "weights_used": {
-      "demand": 19.9,
-      "valuation": 18.0,
-      "financials": 20.0
+      "demand": 21.2,
+      "valuation": 17.4,
+      "financials": 19.4
     },
     "valuation": {
       "sector_key": "infra",
@@ -500,8 +499,8 @@
       "quality_score_raw": 77.0
     },
     "regime": {
-      "recent_listing_avg_pct": 8.4,
-      "recent_listing_n": 28
+      "recent_listing_avg_pct": 7.9,
+      "recent_listing_n": 31
     },
     "anchors": {
       "total": 0,
@@ -522,7 +521,7 @@
   },
   {
     "symbol": "DASRA",
-    "ts": "2026-12-11T01:41:37",
+    "ts": "2026-12-11T11:17:07",
     "score": 58.2,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -534,7 +533,7 @@
       "demand": 68.0,
       "gmp": 50.0,
       "structure": 55.0,
-      "regime": 59.2,
+      "regime": 59.0,
       "qualitative": 50.0
     },
     "reasons": [
@@ -544,7 +543,7 @@
       "demand still early (22% of the bid window elapsed) - projections are indicative only",
       "no GMP observed",
       "anchor book could not be read from the RHP",
-      "recent IPOs listed +8.4% on average"
+      "recent IPOs listed +7.9% on average"
     ],
     "risks": [],
     "expected_listing_gain_pct": 33.6,
@@ -669,13 +668,13 @@
       "symbol": "DASRA",
       "name": "Dasra Healthcare Limited",
       "clock": {
-        "now_ist": "2026-12-11T01:41:37+05:30",
+        "now_ist": "2026-12-11T11:17:07+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-17T17:00+05:30",
         "submit_by": "2026-12-17T16:00+05:30",
         "mandate_by": "2026-12-17T16:40+05:30",
-        "countdown": "159h 18m",
+        "countdown": "149h 42m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -691,7 +690,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 17 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 159h 18m"
+          "time to cut-off: 149h 42m"
         ]
       },
       "alerts": [],
@@ -732,8 +731,8 @@
       "quality_score_raw": 77.0
     },
     "regime": {
-      "recent_listing_avg_pct": 8.4,
-      "recent_listing_n": 28
+      "recent_listing_avg_pct": 7.9,
+      "recent_listing_n": 31
     },
     "anchors": {
       "total": 0,
@@ -754,8 +753,8 @@
   },
   {
     "symbol": "VERITASFIN",
-    "ts": "2026-12-11T01:39:05",
-    "score": 56.6,
+    "ts": "2026-12-11T11:14:08",
+    "score": 56.7,
     "grade": "NEUTRAL",
     "stance_listing": "not worth the blocked capital - fails its cost of capital and the flip bar was not met",
     "stance_longterm": "AVOID - Value Trap: Fails to earn its Cost of Capital. Do not hold post-listing.",
@@ -764,9 +763,9 @@
       "valuation": 82.5,
       "financials": 27.3,
       "demand": 64.7,
-      "gmp": 51.8,
+      "gmp": 51.7,
       "structure": 65.0,
-      "regime": 59.2,
+      "regime": 59.0,
       "qualitative": 50.0
     },
     "reasons": [
@@ -774,7 +773,7 @@
       "demand still early (22% of the bid window elapsed) - projections are indicative only",
       "mostly fresh capital (73%) into the business",
       "anchor book could not be read from the RHP",
-      "recent IPOs listed +8.4% on average"
+      "recent IPOs listed +7.9% on average"
     ],
     "risks": [
       "Score capped at 59 - a business earning below its cost of capital cannot be an APPLY for long-term capital",
@@ -783,7 +782,7 @@
       "Aggressive Accruals Warning: Negative/weak operating cash flow (CFO) despite reported accounting profit.",
       "Value Trap: RoNW (11.2%) is below estimated Cost of Equity (15.5%)"
     ],
-    "expected_listing_gain_pct": 8.8,
+    "expected_listing_gain_pct": 8.7,
     "listing_gain_range": [
       -9.0,
       26.5
@@ -795,10 +794,10 @@
         "subscription_x": 4.0,
         "lots_applied": 1,
         "ticket_value": 14742.0,
-        "p_single": 0.3075230468817945,
-        "expected_lots": 0.3075230468817945,
-        "p_any_multi": 0.30752304688179444,
-        "expected_lots_multi": 0.3075230468817945,
+        "p_single": 0.30710615619909426,
+        "expected_lots": 0.30710615619909426,
+        "p_any_multi": 0.3071061561990942,
+        "expected_lots_multi": 0.30710615619909426,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
@@ -809,10 +808,10 @@
         "subscription_x": 4.0,
         "lots_applied": 13,
         "ticket_value": 191646.0,
-        "p_single": 0.3075230468817945,
-        "expected_lots": 0.3075230468817945,
-        "p_any_multi": 0.30752304688179444,
-        "expected_lots_multi": 0.3075230468817945,
+        "p_single": 0.30710615619909426,
+        "expected_lots": 0.30710615619909426,
+        "p_any_multi": 0.3071061561990942,
+        "expected_lots_multi": 0.30710615619909426,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
@@ -948,13 +947,13 @@
       "symbol": "VERITASFIN",
       "name": "Veritas Finance Limited",
       "clock": {
-        "now_ist": "2026-12-11T01:39:05+05:30",
+        "now_ist": "2026-12-11T11:14:08+05:30",
         "phase": "final_day_morning",
         "is_final_day": true,
         "cutoff_at": "2026-12-11T17:00+05:30",
         "submit_by": "2026-12-11T16:00+05:30",
         "mandate_by": "2026-12-11T16:40+05:30",
-        "countdown": "15h 20m",
+        "countdown": "5h 45m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -970,22 +969,22 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 11 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 15h 20m"
+          "time to cut-off: 5h 45m"
         ]
       },
       "alerts": [
         {
           "level": "WATCH",
           "kind": "final_day",
-          "message": "VERITASFIN: closes today, 15h 20m to cut-off"
+          "message": "VERITASFIN: closes today, 5h 45m to cut-off"
         }
       ],
       "max_level": "WATCH"
     },
     "weights_used": {
-      "demand": 19.9,
-      "valuation": 18.0,
-      "financials": 20.0
+      "demand": 21.2,
+      "valuation": 17.4,
+      "financials": 19.4
     },
     "valuation": {
       "sector_key": "finance",
@@ -1027,8 +1026,8 @@
       "implied_pe_note": "14.1x FY2026 diluted EPS"
     },
     "regime": {
-      "recent_listing_avg_pct": 8.4,
-      "recent_listing_n": 28
+      "recent_listing_avg_pct": 7.9,
+      "recent_listing_n": 31
     },
     "anchors": {
       "total": 0,
@@ -1053,19 +1052,19 @@
       "ronw_pct": 11.25,
       "eva_spread_pct": -4.28,
       "projection_confidence": 0.221,
-      "expected_gain_pct": 8.8,
+      "expected_gain_pct": 8.7,
       "projected_qib_x": 7.999999999999998,
       "min_gain_pct": 20.0,
       "min_qib_x": 5.0,
       "min_composite": 61.0,
-      "composite_before_veto": 56.6,
+      "composite_before_veto": 56.7,
       "reason": "Value Trap: RoNW 11.2% is below cost of equity 15.5%; composite capped at 59"
     }
   },
   {
     "symbol": "INCRDFIN",
-    "ts": "2026-12-11T01:38:33",
-    "score": 56.1,
+    "ts": "2026-12-11T11:13:28",
+    "score": 56.0,
     "grade": "NEUTRAL",
     "stance_listing": "not worth the blocked capital - fails its cost of capital and the flip bar was not met",
     "stance_longterm": "AVOID - Value Trap: Fails to earn its Cost of Capital. Do not hold post-listing.",
@@ -1074,15 +1073,15 @@
       "valuation": 69.5,
       "financials": 40.6,
       "demand": 64.7,
-      "gmp": 53.3,
+      "gmp": 52.0,
       "structure": 55.0,
-      "regime": 59.2,
+      "regime": 59.0,
       "qualitative": 50.0
     },
     "reasons": [
       "demand still early (22% of the bid window elapsed) - projections are indicative only",
       "anchor book could not be read from the RHP",
-      "recent IPOs listed +8.4% on average"
+      "recent IPOs listed +7.9% on average"
     ],
     "risks": [
       "Score capped at 59 - a business earning below its cost of capital cannot be an APPLY for long-term capital",
@@ -1090,40 +1089,40 @@
       "EPS CAGR +12%",
       "Value Trap: RoNW (10.2%) is below estimated Cost of Equity (13.7%)"
     ],
-    "expected_listing_gain_pct": 9.1,
+    "expected_listing_gain_pct": 8.7,
     "listing_gain_range": [
-      -8.9,
-      27.0
+      -9.0,
+      26.4
     ],
-    "p_positive_listing": 0.693,
+    "p_positive_listing": 0.689,
     "allotment": {
       "RETAIL:1": {
         "category": "RETAIL",
         "subscription_x": 4.0,
         "lots_applied": 1,
         "ticket_value": 14950.0,
-        "p_single": 0.3133583557619039,
-        "expected_lots": 0.3133583557619039,
-        "p_any_multi": 0.31335835576190396,
-        "expected_lots_multi": 0.3133583557619039,
+        "p_single": 0.3080058742485633,
+        "expected_lots": 0.3080058742485633,
+        "p_any_multi": 0.3080058742485633,
+        "expected_lots_multi": 0.3080058742485633,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.25 mean lots/application against 4.00x"
+        "note": "lottery for 1 lot; ~1.23 mean lots/application against 4.00x"
       },
       "RETAIL:13": {
         "category": "RETAIL",
         "subscription_x": 4.0,
         "lots_applied": 13,
         "ticket_value": 194350.0,
-        "p_single": 0.3133583557619039,
-        "expected_lots": 0.3133583557619039,
-        "p_any_multi": 0.31335835576190396,
-        "expected_lots_multi": 0.3133583557619039,
+        "p_single": 0.3080058742485633,
+        "expected_lots": 0.3080058742485633,
+        "p_any_multi": 0.3080058742485633,
+        "expected_lots_multi": 0.3080058742485633,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.25 mean lots/application against 4.00x"
+        "note": "lottery for 1 lot; ~1.23 mean lots/application against 4.00x"
       },
       "sNII:14": {
         "category": "sNII",
@@ -1255,13 +1254,13 @@
       "symbol": "INCRDFIN",
       "name": "InCred Holdings Limited",
       "clock": {
-        "now_ist": "2026-12-11T01:38:33+05:30",
+        "now_ist": "2026-12-11T11:13:28+05:30",
         "phase": "final_day_morning",
         "is_final_day": true,
         "cutoff_at": "2026-12-11T17:00+05:30",
         "submit_by": "2026-12-11T16:00+05:30",
         "mandate_by": "2026-12-11T16:40+05:30",
-        "countdown": "15h 21m",
+        "countdown": "5h 46m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1277,22 +1276,22 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 11 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 15h 21m"
+          "time to cut-off: 5h 46m"
         ]
       },
       "alerts": [
         {
           "level": "WATCH",
           "kind": "final_day",
-          "message": "INCRDFIN: closes today, 15h 21m to cut-off"
+          "message": "INCRDFIN: closes today, 5h 46m to cut-off"
         }
       ],
       "max_level": "WATCH"
     },
     "weights_used": {
-      "demand": 19.9,
-      "valuation": 18.0,
-      "financials": 20.0
+      "demand": 21.2,
+      "valuation": 17.4,
+      "financials": 19.4
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -1330,8 +1329,8 @@
       "implied_pe_note": "20.9x FY2026 diluted EPS"
     },
     "regime": {
-      "recent_listing_avg_pct": 8.4,
-      "recent_listing_n": 28
+      "recent_listing_avg_pct": 7.9,
+      "recent_listing_n": 31
     },
     "anchors": {
       "total": 0,
@@ -1356,30 +1355,30 @@
       "ronw_pct": 10.2,
       "eva_spread_pct": -3.54,
       "projection_confidence": 0.221,
-      "expected_gain_pct": 9.1,
+      "expected_gain_pct": 8.7,
       "projected_qib_x": 7.999999999999998,
       "min_gain_pct": 20.0,
       "min_qib_x": 5.0,
       "min_composite": 61.0,
-      "composite_before_veto": 56.1,
+      "composite_before_veto": 56.0,
       "reason": "Value Trap: RoNW 10.2% is below cost of equity 13.7%; composite capped at 59"
     }
   },
   {
     "symbol": "LALBABA",
-    "ts": "2026-12-11T01:39:58",
-    "score": 51.2,
+    "ts": "2026-12-11T11:15:15",
+    "score": 55.8,
     "grade": "NEUTRAL",
-    "stance_listing": "apply for listing gains - attractive risk/reward",
+    "stance_listing": "apply for listing gains - moderate upside",
     "stance_longterm": "good business, rich price - consider buying post-listing dips",
-    "confidence": 0.36,
+    "confidence": 0.45,
     "factors": {
       "valuation": 0.0,
       "financials": 86.9,
       "demand": 64.7,
-      "gmp": 50.0,
+      "gmp": 82.1,
       "structure": 65.0,
-      "regime": 59.2,
+      "regime": 59.0,
       "qualitative": 50.0
     },
     "reasons": [
@@ -1387,48 +1386,47 @@
       "EPS CAGR +41%",
       "High-Spread Compounder: RoNW (28.1%) exceeds Cost of Equity (13.9%) by 14.2pp",
       "demand still early (22% of the bid window elapsed) - projections are indicative only",
-      "no GMP observed",
       "mostly fresh capital (67%) into the business",
       "anchor book could not be read from the RHP",
-      "recent IPOs listed +8.4% on average"
+      "recent IPOs listed +7.9% on average"
     ],
     "risks": [
       "priced at 72.8x vs 28x benchmark - demanding"
     ],
-    "expected_listing_gain_pct": 22.2,
+    "expected_listing_gain_pct": 17.7,
     "listing_gain_range": [
-      -4.9,
-      49.3
+      -6.3,
+      41.8
     ],
-    "p_positive_listing": 0.793,
+    "p_positive_listing": 0.77,
     "allotment": {
       "RETAIL:1": {
         "category": "RETAIL",
         "subscription_x": 4.0,
         "lots_applied": 1,
         "ticket_value": 14770.0,
-        "p_single": 0.3,
-        "expected_lots": 0.3,
-        "p_any_multi": 0.30000000000000004,
-        "expected_lots_multi": 0.3,
+        "p_single": 0.410816394564103,
+        "expected_lots": 0.410816394564103,
+        "p_any_multi": 0.410816394564103,
+        "expected_lots_multi": 0.410816394564103,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.20 mean lots/application against 4.00x"
+        "note": "lottery for 1 lot; ~1.64 mean lots/application against 4.00x"
       },
       "RETAIL:13": {
         "category": "RETAIL",
         "subscription_x": 4.0,
         "lots_applied": 13,
         "ticket_value": 192010.0,
-        "p_single": 0.3,
-        "expected_lots": 0.3,
-        "p_any_multi": 0.30000000000000004,
-        "expected_lots_multi": 0.3,
+        "p_single": 0.410816394564103,
+        "expected_lots": 0.410816394564103,
+        "p_any_multi": 0.410816394564103,
+        "expected_lots_multi": 0.410816394564103,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.20 mean lots/application against 4.00x"
+        "note": "lottery for 1 lot; ~1.64 mean lots/application against 4.00x"
       },
       "sNII:14": {
         "category": "sNII",
@@ -1560,13 +1558,13 @@
       "symbol": "LALBABA",
       "name": "Lalbaba Engineering Limited",
       "clock": {
-        "now_ist": "2026-12-11T01:39:58+05:30",
+        "now_ist": "2026-12-11T11:15:15+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-14T17:00+05:30",
         "submit_by": "2026-12-14T16:00+05:30",
         "mandate_by": "2026-12-14T16:40+05:30",
-        "countdown": "87h 20m",
+        "countdown": "77h 44m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1582,16 +1580,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 14 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 87h 20m"
+          "time to cut-off: 77h 44m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 8.4,
-      "valuation": 23.5,
-      "financials": 26.1
+      "demand": 9.4,
+      "valuation": 23.0,
+      "financials": 25.6
     },
     "valuation": {
       "sector_key": "engineering",
@@ -1629,8 +1627,8 @@
       "implied_pe_note": "72.8x FY2026 diluted EPS"
     },
     "regime": {
-      "recent_listing_avg_pct": 8.4,
-      "recent_listing_n": 28
+      "recent_listing_avg_pct": 7.9,
+      "recent_listing_n": 31
     },
     "anchors": {
       "total": 0,
@@ -1651,65 +1649,64 @@
   },
   {
     "symbol": "PRISMOYO",
-    "ts": "2026-12-11T01:41:21",
-    "score": 50.4,
+    "ts": "2026-12-11T11:16:53",
+    "score": 51.7,
     "grade": "NEUTRAL",
-    "stance_listing": "apply for listing gains - moderate upside",
+    "stance_listing": "marginal - only worth it if capital is otherwise idle",
     "stance_longterm": "average - no strong long-term case",
-    "confidence": 0.28,
+    "confidence": 0.36,
     "factors": {
       "valuation": 45.0,
       "financials": 50.0,
       "demand": 62.9,
-      "gmp": 50.0,
+      "gmp": 59.3,
       "structure": 55.0,
-      "regime": 59.2,
+      "regime": 59.0,
       "qualitative": 50.0
     },
     "reasons": [
       "demand still early (22% of the bid window elapsed) - projections are indicative only",
-      "no GMP observed",
       "anchor book could not be read from the RHP",
-      "recent IPOs listed +8.4% on average"
+      "recent IPOs listed +7.9% on average"
     ],
     "risks": [
       "RoNW 15.2% - modest returns on capital",
       "RoNW (15.2%) only just clears Cost of Equity (13.7%) - thin economic spread"
     ],
-    "expected_listing_gain_pct": 16.0,
+    "expected_listing_gain_pct": 7.9,
     "listing_gain_range": [
-      -6.8,
-      38.8
+      -9.2,
+      25.1
     ],
-    "p_positive_listing": 0.759,
+    "p_positive_listing": 0.678,
     "allotment": {
       "RETAIL:1": {
         "category": "RETAIL",
         "subscription_x": 2.628187279260227,
         "lots_applied": 1,
         "ticket_value": 14989.0,
-        "p_single": 0.45658846668559017,
-        "expected_lots": 0.45658846668559017,
-        "p_any_multi": 0.45658846668559017,
-        "expected_lots_multi": 0.45658846668559017,
+        "p_single": 0.5106416221221947,
+        "expected_lots": 0.5106416221221947,
+        "p_any_multi": 0.5106416221221947,
+        "expected_lots_multi": 0.5106416221221947,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.20 mean lots/application against 2.63x"
+        "note": "lottery for 1 lot; ~1.34 mean lots/application against 2.63x"
       },
       "RETAIL:13": {
         "category": "RETAIL",
         "subscription_x": 2.628187279260227,
         "lots_applied": 13,
         "ticket_value": 194857.0,
-        "p_single": 0.45658846668559017,
-        "expected_lots": 0.45658846668559017,
-        "p_any_multi": 0.45658846668559017,
-        "expected_lots_multi": 0.45658846668559017,
+        "p_single": 0.5106416221221947,
+        "expected_lots": 0.5106416221221947,
+        "p_any_multi": 0.5106416221221947,
+        "expected_lots_multi": 0.5106416221221947,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.20 mean lots/application against 2.63x"
+        "note": "lottery for 1 lot; ~1.34 mean lots/application against 2.63x"
       },
       "sNII:14": {
         "category": "sNII",
@@ -1841,13 +1838,13 @@
       "symbol": "PRISMOYO",
       "name": "Oravel Stays Limited",
       "clock": {
-        "now_ist": "2026-12-11T01:41:21+05:30",
+        "now_ist": "2026-12-11T11:16:53+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-15T17:00+05:30",
         "submit_by": "2026-12-15T16:00+05:30",
         "mandate_by": "2026-12-15T16:40+05:30",
-        "countdown": "111h 18m",
+        "countdown": "101h 43m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1863,7 +1860,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 111h 18m"
+          "time to cut-off: 101h 43m"
         ]
       },
       "alerts": [],
@@ -1907,8 +1904,8 @@
       "quality_score_raw": 50.0
     },
     "regime": {
-      "recent_listing_avg_pct": 8.4,
-      "recent_listing_n": 28
+      "recent_listing_avg_pct": 7.9,
+      "recent_listing_n": 31
     },
     "anchors": {
       "total": 0,
@@ -1929,7 +1926,7 @@
   },
   {
     "symbol": "AELNCD4",
-    "ts": "2026-12-11T01:41:37",
+    "ts": "2026-12-11T11:17:07",
     "score": 49.5,
     "grade": "AVOID",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1941,14 +1938,14 @@
       "demand": 64.7,
       "gmp": 50.0,
       "structure": 55.0,
-      "regime": 59.2,
+      "regime": 59.0,
       "qualitative": 50.0
     },
     "reasons": [
       "demand still early (22% of the bid window elapsed) - projections are indicative only",
       "no GMP observed",
       "anchor book could not be read from the RHP",
-      "recent IPOs listed +8.4% on average"
+      "recent IPOs listed +7.9% on average"
     ],
     "risks": [],
     "expected_listing_gain_pct": 22.9,
@@ -2073,13 +2070,13 @@
       "symbol": "AELNCD4",
       "name": "Adani Enterprises Limited",
       "clock": {
-        "now_ist": "2026-12-11T01:41:37+05:30",
+        "now_ist": "2026-12-11T11:17:07+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-22T17:00+05:30",
         "submit_by": "2026-12-22T16:00+05:30",
         "mandate_by": "2026-12-22T16:40+05:30",
-        "countdown": "279h 18m",
+        "countdown": "269h 42m",
         "source": "close date + 17:00 IST"
       },
       "spikes": {},
@@ -2095,16 +2092,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 279h 18m"
+          "time to cut-off: 269h 42m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 6.7,
-      "valuation": 24.3,
-      "financials": 27.0
+      "demand": 7.1,
+      "valuation": 24.1,
+      "financials": 26.8
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -2134,8 +2131,8 @@
       "quality_score_raw": 45.0
     },
     "regime": {
-      "recent_listing_avg_pct": 8.4,
-      "recent_listing_n": 28
+      "recent_listing_avg_pct": 7.9,
+      "recent_listing_n": 31
     },
     "anchors": {
       "total": 0,
@@ -2156,65 +2153,65 @@
   },
   {
     "symbol": "ATOMBERG",
-    "ts": "2026-12-11T01:40:32",
-    "score": 32.5,
-    "grade": "STRONG AVOID",
-    "stance_listing": "apply for listing gains - moderate upside",
+    "ts": "2026-12-11T11:15:58",
+    "score": 38.1,
+    "grade": "AVOID",
+    "stance_listing": "apply for listing gains - attractive risk/reward",
     "stance_longterm": "weak fundamentals - not a hold",
-    "confidence": 0.28,
+    "confidence": 0.36,
     "factors": {
       "valuation": 20.0,
       "financials": 5.0,
       "demand": 64.7,
-      "gmp": 50.0,
+      "gmp": 90.1,
       "structure": 63.0,
-      "regime": 59.2,
+      "regime": 59.0,
       "qualitative": 50.0
     },
     "reasons": [
       "demand still early (22% of the bid window elapsed) - projections are indicative only",
-      "no GMP observed",
+      "strong grey market premium (+31.5%)",
       "anchor book could not be read from the RHP",
       "offer priced close to recent insider cost (1.28x)",
-      "recent IPOs listed +8.4% on average"
+      "recent IPOs listed +7.9% on average"
     ],
     "risks": [
       "loss-making at the latest reported year"
     ],
-    "expected_listing_gain_pct": 16.4,
+    "expected_listing_gain_pct": 21.7,
     "listing_gain_range": [
-      -6.7,
-      39.5
+      -5.1,
+      48.5
     ],
-    "p_positive_listing": 0.761,
+    "p_positive_listing": 0.791,
     "allotment": {
       "RETAIL:1": {
         "category": "RETAIL",
         "subscription_x": 4.0,
         "lots_applied": 1,
         "ticket_value": 14986.0,
-        "p_single": 0.3,
-        "expected_lots": 0.3,
-        "p_any_multi": 0.30000000000000004,
-        "expected_lots_multi": 0.3,
+        "p_single": 0.4427110855453649,
+        "expected_lots": 0.4427110855453649,
+        "p_any_multi": 0.44271108554536487,
+        "expected_lots_multi": 0.4427110855453649,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.20 mean lots/application against 4.00x"
+        "note": "lottery for 1 lot; ~1.77 mean lots/application against 4.00x"
       },
       "RETAIL:13": {
         "category": "RETAIL",
         "subscription_x": 4.0,
         "lots_applied": 13,
         "ticket_value": 194818.0,
-        "p_single": 0.3,
-        "expected_lots": 0.3,
-        "p_any_multi": 0.30000000000000004,
-        "expected_lots_multi": 0.3,
+        "p_single": 0.4427110855453649,
+        "expected_lots": 0.4427110855453649,
+        "p_any_multi": 0.44271108554536487,
+        "expected_lots_multi": 0.4427110855453649,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.20 mean lots/application against 4.00x"
+        "note": "lottery for 1 lot; ~1.77 mean lots/application against 4.00x"
       },
       "sNII:14": {
         "category": "sNII",
@@ -2346,13 +2343,13 @@
       "symbol": "ATOMBERG",
       "name": "Atomberg Technologies Limited",
       "clock": {
-        "now_ist": "2026-12-11T01:40:32+05:30",
+        "now_ist": "2026-12-11T11:15:58+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-15T17:00+05:30",
         "submit_by": "2026-12-15T16:00+05:30",
         "mandate_by": "2026-12-15T16:40+05:30",
-        "countdown": "111h 19m",
+        "countdown": "101h 44m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -2368,7 +2365,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 111h 19m"
+          "time to cut-off: 101h 44m"
         ]
       },
       "alerts": [],
@@ -2411,8 +2408,8 @@
       "quality_score_raw": 5.0
     },
     "regime": {
-      "recent_listing_avg_pct": 8.4,
-      "recent_listing_n": 28
+      "recent_listing_avg_pct": 7.9,
+      "recent_listing_n": 31
     },
     "anchors": {
       "total": 0,

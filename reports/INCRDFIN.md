@@ -29,7 +29,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹2** (+1.6%) via ipowatch
+Grey market premium: **₹1** (+1.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -43,38 +43,38 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
 | RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
 
-_Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — demand earns influence as the book fills._
+_Score weighting right now: demand 21.2%, valuation 17.4%, financials 19.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+9.1%**
-- Likely range: -8.9% to +27.0%
+- Central estimate: **+8.7%**
+- Likely range: -9.0% to +26.4%
 - Probability of a positive listing: **69%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,950 | lottery | 31.3% | 36 |
-| RETAIL | 13 | ₹194,350 | lottery | 31.3% | 36 |
+| RETAIL | 1 | ₹14,950 | lottery | 30.8% | 35 |
+| RETAIL | 13 | ₹194,350 | lottery | 30.8% | 35 |
 | sNII | 14 | ₹209,300 | proportionate | 100.0% | 115 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **final_day_morning**, 15h 21m to the UPI mandate cut-off
+- Phase: **final_day_morning**, 5h 46m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-11T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 11 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 15h 21m
+  - time to cut-off: 5h 46m
 
 ## Why it scores where it does
 
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - anchor book could not be read from the RHP
-- recent IPOs listed +8.4% on average
+- recent IPOs listed +7.9% on average
 
 ## Risks
 
@@ -84,4 +84,4 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 - Value Trap: RoNW (10.2%) is below estimated Cost of Equity (13.7%)
 
 ---
-*Generated 11 Dec 2026 01:41 by IPO Radar. Analysis only — not investment advice.*
+*Generated 11 Dec 2026 11:17 by IPO Radar. Analysis only — not investment advice.*

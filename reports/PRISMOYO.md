@@ -1,6 +1,6 @@
 # Oravel Stays Limited (PRISMOYO)
 
-**NEUTRAL** · score **50/100** · confidence 28%
+**NEUTRAL** · score **52/100** · confidence 36%
 
 ## Issue
 
@@ -27,6 +27,8 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
+Grey market premium: **₹0** (+4.6%) via ipowatch
+
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -43,35 +45,34 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+16.0%**
-- Likely range: -6.8% to +38.8%
-- Probability of a positive listing: **76%**
+- Central estimate: **+7.9%**
+- Likely range: -9.2% to +25.1%
+- Probability of a positive listing: **68%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,989 | lottery | 45.7% | 526 |
-| RETAIL | 13 | ₹194,857 | lottery | 45.7% | 526 |
+| RETAIL | 1 | ₹14,989 | lottery | 51.1% | 589 |
+| RETAIL | 13 | ₹194,857 | lottery | 51.1% | 589 |
 | sNII | 14 | ₹209,846 | proportionate | 100.0% | 1,153 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 111h 18m to the UPI mandate cut-off
+- Phase: **early**, 101h 43m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-15T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 111h 18m
+  - time to cut-off: 101h 43m
 
 ## Why it scores where it does
 
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
 - anchor book could not be read from the RHP
-- recent IPOs listed +8.4% on average
+- recent IPOs listed +7.9% on average
 
 ## Risks
 
@@ -79,4 +80,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (15.2%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 11 Dec 2026 01:41 by IPO Radar. Analysis only — not investment advice.*
+*Generated 11 Dec 2026 11:17 by IPO Radar. Analysis only — not investment advice.*

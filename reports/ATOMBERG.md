@@ -1,6 +1,6 @@
 # Atomberg Technologies Limited (ATOMBERG)
 
-**STRONG AVOID** · score **32/100** · confidence 28%
+**AVOID** · score **38/100** · confidence 36%
 
 ## Issue
 
@@ -32,6 +32,8 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
+Grey market premium: **₹40** (+31.5%) via ipowatch
+
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -48,40 +50,40 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+16.4%**
-- Likely range: -6.7% to +39.5%
-- Probability of a positive listing: **76%**
+- Central estimate: **+21.7%**
+- Likely range: -5.1% to +48.5%
+- Probability of a positive listing: **79%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,986 | lottery | 30.0% | 35 |
-| RETAIL | 13 | ₹194,818 | lottery | 30.0% | 35 |
+| RETAIL | 1 | ₹14,986 | lottery | 44.3% | 52 |
+| RETAIL | 13 | ₹194,818 | lottery | 44.3% | 52 |
 | sNII | 14 | ₹209,804 | proportionate | 100.0% | 118 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 111h 19m to the UPI mandate cut-off
+- Phase: **early**, 101h 44m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-15T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 111h 19m
+  - time to cut-off: 101h 44m
 
 ## Why it scores where it does
 
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
+- strong grey market premium (+31.5%)
 - anchor book could not be read from the RHP
 - offer priced close to recent insider cost (1.28x)
-- recent IPOs listed +8.4% on average
+- recent IPOs listed +7.9% on average
 
 ## Risks
 
 - loss-making at the latest reported year
 
 ---
-*Generated 11 Dec 2026 01:41 by IPO Radar. Analysis only — not investment advice.*
+*Generated 11 Dec 2026 11:17 by IPO Radar. Analysis only — not investment advice.*
