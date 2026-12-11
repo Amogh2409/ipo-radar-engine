@@ -1,6 +1,6 @@
-# Oravel Stays Limited (PRISMOYO)
+# Oravel Stays Ltd. (PRISMOYO)
 
-**NEUTRAL** · score **52/100** · confidence 36%
+**NEUTRAL** · score **55/100** · confidence 43%
 
 ## Issue
 
@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹12 – ₹13 |
 | Lot size | 1153 shares (₹14,989) |
-| Issue size | ₹3,629 Cr |
+| Issue size | ₹3,350 Cr |
 | Dates | 2026-12-11 → 2026-12-15 |
 | Registrar | MUFG Intime India Private Limited |
 | Lead managers | Axis Capital Limited, Citigroup Global Markets India Private Limited, Goldman Sachs (India) Securities Private Limited, ICICI Securities Limited |
@@ -25,9 +25,16 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 ## Demand
 
-_No bidding data yet._
+| Category | Offered | Bid | Current | Projected final |
+|---|---|---|---|---|
+| EMPLOYEE | 902,777 | 2,783,332 | 3.08x | 6.40x |
+| NII | 418,624,999 | 57,963,461 | 0.14x | 5.77x |
+| QIB | 837,249,999 | 425,065,384 | 0.51x | 18.88x |
+| RETAIL | 279,083,333 | 133,960,000 | 0.48x | 2.71x |
+| bNII | 279,083,333 | 41,218,461 | 0.15x | 8.34x |
+| sNII | 139,541,666 | 15,456,923 | 0.11x | 3.42x |
 
-Grey market premium: **₹0** (+4.6%) via ipowatch
+Grey market premium: **₹0** (+3.9%) via ipowatch
 
 ## Demand — posterior view
 
@@ -35,42 +42,48 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| QIB | 0.00x | **5.26x** | 0.82x – 33.71x | 19% |
-| NII | 0.00x | **6.57x** | 0.96x – 44.92x | 18% |
-| sNII | 0.00x | **7.88x** | 1.15x – 53.91x | 18% |
-| bNII | 0.00x | **5.91x** | 0.81x – 43.10x | 17% |
-| RETAIL | 0.00x | **2.63x** | 0.68x – 10.09x | 31% |
+| EMPLOYEE | 3.08x | **6.40x** | 3.59x – 11.42x | 71% |
+| NII | 0.14x | **5.77x** | 2.03x – 16.39x | 43% |
+| QIB | 0.51x | **18.88x** | 5.58x – 63.86x | 36% |
+| RETAIL | 0.48x | **2.71x** | 1.60x – 4.59x | 75% |
+| bNII | 0.15x | **8.34x** | 2.68x – 25.89x | 39% |
+| sNII | 0.11x | **3.42x** | 1.31x – 8.93x | 47% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 8.4%, valuation 23.5%, financials 26.1% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+7.9%**
-- Likely range: -9.2% to +25.1%
-- Probability of a positive listing: **68%**
+- Central estimate: **+10.5%**
+- Likely range: -5.8% to +26.8%
+- Probability of a positive listing: **74%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,989 | lottery | 51.1% | 589 |
-| RETAIL | 13 | ₹194,857 | lottery | 51.1% | 589 |
-| sNII | 14 | ₹209,846 | proportionate | 100.0% | 1,153 |
+| RETAIL | 1 | ₹14,989 | lottery | 48.7% | 561 |
+| RETAIL | 13 | ₹194,857 | lottery | 48.7% | 561 |
+| sNII | 14 | ₹209,846 | proportionate | 100.0% | 4,612 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
+## Macro regime
+
+- Regime score **88.0/100**, stress 0.00
+
 ## Execution
 
-- Phase: **early**, 101h 43m to the UPI mandate cut-off
+- Phase: **early**, 86h 03m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-15T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 101h 43m
+  - time to cut-off: 86h 03m
 
 ## Why it scores where it does
 
-- demand still early (22% of the bid window elapsed) - projections are indicative only
+- institutional book strong at 18.9x projected QIB
+- demand still early (50% of the bid window elapsed) - projections are indicative only
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.9% on average
 
@@ -80,4 +93,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (15.2%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 11 Dec 2026 11:17 by IPO Radar. Analysis only — not investment advice.*
+*Generated 12 Dec 2026 02:58 by IPO Radar. Analysis only — not investment advice.*

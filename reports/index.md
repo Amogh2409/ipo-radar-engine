@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_11 Dec 2026 11:17 IST_
+_12 Dec 2026 02:58 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,23 +8,26 @@ _11 Dec 2026 11:17 IST_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [FIBE](FIBE.md) | 2026-12-14 | 67 | APPLY | +10.1% | 31% |
-| [ACOL](ACOL.md) | 2026-12-11 | 60 | NEUTRAL | +12.9% | — |
-| [DASRA](DASRA.md) | 2026-12-17 | 58 | NEUTRAL | +33.6% | — |
-| [VERITASFIN](VERITASFIN.md) | 2026-12-11 | 57 | NEUTRAL | +8.7% | 31% |
-| [INCRDFIN](INCRDFIN.md) | 2026-12-11 | 56 | NEUTRAL | +8.7% | 31% |
-| [LALBABA](LALBABA.md) | 2026-12-14 | 56 | NEUTRAL | +17.7% | 41% |
-| [PRISMOYO](PRISMOYO.md) | 2026-12-15 | 52 | NEUTRAL | +7.9% | 51% |
-| [AELNCD4](AELNCD4.md) | 2026-12-22 | 50 | AVOID | +22.9% | — |
-| [ATOMBERG](ATOMBERG.md) | 2026-12-15 | 38 | AVOID | +21.7% | 44% |
+| [SVATANTRAMICROFIN](SVATANTRAMICROFIN.md) | 2026-12-18 | 69 | APPLY | +21.8% | 46% |
+| [FIBE](FIBE.md) | 2026-12-14 | 67 | APPLY | +8.2% | 100% |
+| [DASRA](DASRA.md) | 2026-12-17 | 60 | NEUTRAL | +33.6% | — |
+| [LALBABA](LALBABA.md) | 2026-12-14 | 59 | NEUTRAL | +16.1% | 30% |
+| [PRISMOYO](PRISMOYO.md) | 2026-12-15 | 55 | NEUTRAL | +10.5% | 49% |
+| [AELNCD4](AELNCD4.md) | 2026-12-22 | 52 | NEUTRAL | +22.9% | — |
+| [SILLVERTONINDUSTRIES](SILLVERTONINDUSTRIES.md) | 2026-12-18 | 51 | NEUTRAL | +28.7% | 19% |
+| [APPLCONTAINERS](APPLCONTAINERS.md) | 2026-12-21 | 51 | NEUTRAL | +10.2% | 19% |
+| [ANJALILABTECH](ANJALILABTECH.md) | 2026-12-22 | 51 | NEUTRAL | +22.9% | — |
+| [HOTELPOLOTOWERS](HOTELPOLOTOWERS.md) | None | 51 | NEUTRAL | +22.9% | — |
+| [ATOMBERG](ATOMBERG.md) | 2026-12-15 | 43 | AVOID | +30.8% | 7% |
 
 ## Suggested applications
 
 | PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
 |---|---|---|---|---|---|---|
-| #1 | FIBE | RETAIL | 1 | ₹14,857 | 31% | ₹464 |
+| #1 | FIBE | sNII | 14 | ₹207,998 | 100% | ₹17,056 |
+| #1 | SVATANTRAMICROFIN | RETAIL | 1 | ₹14,960 | 46% | ₹1,489 |
 
-Capital deployed **₹14,857** of ₹500,000, expected profit **₹464** (3.12% on blocked funds).
+Capital deployed **₹207,998** of ₹500,000, expected profit **₹18,545** (8.92% on blocked funds).
 
 ### Cash flow projection
 
@@ -32,22 +35,29 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 
 | Date | Blocked | Released | Outstanding | Free to deploy | Movements |
 |---|---|---|---|---|---|
-| Mon 14 Dec | ₹14,857 | — | ₹14,857 | ₹485,143 | +FIBE |
-| Tue 15 Dec | — | — | ₹14,857 | ₹485,143 | — |
-| Wed 16 Dec | — | — | ₹14,857 | ₹485,143 | — |
-| Thu 17 Dec | — | — | ₹14,857 | ₹485,143 | — |
-| Fri 18 Dec | — | ₹14,857 | ₹0 | ₹500,000 | -FIBE |
+| Mon 14 Dec | ₹207,998 | — | ₹207,998 | ₹292,002 | +FIBE |
+| Tue 15 Dec | — | — | ₹207,998 | ₹292,002 | — |
+| Wed 16 Dec | — | — | ₹207,998 | ₹292,002 | — |
+| Thu 17 Dec | — | — | ₹207,998 | ₹292,002 | — |
+| Fri 18 Dec | — | ₹193,038 | ₹14,960 | ₹485,040 | +SVATANTRAMICROFIN -FIBE |
+| Sat 19 Dec | — | — | ₹14,960 | ₹485,040 | — |
+| Sun 20 Dec | — | — | ₹14,960 | ₹485,040 | — |
+| Mon 21 Dec | — | — | ₹14,960 | ₹485,040 | — |
+| Tue 22 Dec | — | — | ₹14,960 | ₹485,040 | — |
+| Wed 23 Dec | — | — | ₹14,960 | ₹485,040 | — |
+| Thu 24 Dec | — | ₹14,960 | ₹0 | ₹500,000 | -SVATANTRAMICROFIN |
 
 ### Skipped
 
-- **ACOL** — score 60 below cutoff 61
-- **DASRA** — score 58 below cutoff 61
-- **VERITASFIN** — Value Trap: RoNW 11.2% is below cost of equity 15.5%; composite capped at 59
-- **INCRDFIN** — Value Trap: RoNW 10.2% is below cost of equity 13.7%; composite capped at 59
-- **LALBABA** — score 56 below cutoff 61
-- **PRISMOYO** — score 52 below cutoff 61
-- **AELNCD4** — score 50 below cutoff 61
-- **ATOMBERG** — score 38 below cutoff 61
+- **DASRA** — score 60 below cutoff 61
+- **LALBABA** — score 59 below cutoff 61
+- **PRISMOYO** — score 55 below cutoff 61
+- **AELNCD4** — score 52 below cutoff 61
+- **SILLVERTONINDUSTRIES** — score 51 below cutoff 61
+- **APPLCONTAINERS** — score 51 below cutoff 61
+- **ANJALILABTECH** — score 51 below cutoff 61
+- **HOTELPOLOTOWERS** — no close date
+- **ATOMBERG** — score 43 below cutoff 61
 
 ## Closed and listed
 
@@ -55,25 +65,29 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 
 | IPO | Closed | Issue price | Our call | Predicted | Listed | Listing price | Listing gain | Current price | Now vs issue |
 |---|---|---|---|---|---|---|---|---|---|
+| [ACOL](ACOL.md) | 2026-12-11 | ₹106.00 | NEUTRAL | +12.9% | awaiting | — | — | — | — |
+| [INCRDFIN](INCRDFIN.md) | 2026-12-11 | ₹130.00 | NEUTRAL | +8.7% | awaiting | — | — | — | — |
+| [VERITASFIN](VERITASFIN.md) | 2026-12-11 | ₹351.00 | NEUTRAL | +8.7% | awaiting | — | — | — | — |
 | [MEHTAHITEC](MEHTAHITEC.md) | 2026-12-10 | ₹240.00 | NEUTRAL | +16.6% | awaiting | — | — | — | — |
 | [MILEGEARS](MILEGEARS.md) | 2026-12-10 | ₹222.00 | NEUTRAL | +9.4% | awaiting | — | — | — | — |
+| [GUJARATVICTORYFORGIN](GUJARATVICTORYFORGIN.md) | 2026-12-09 | ₹152.00 | NEUTRAL | +31.8% | awaiting | — | — | — | — |
 | [GUJVICTORY](GUJVICTORY.md) | 2026-12-09 | ₹152.00 | NEUTRAL | +11.9% | awaiting | — | — | — | — |
 | [SFABTECH](SFABTECH.md) | 2026-12-09 | ₹70.00 | NEUTRAL | +14.2% | awaiting | — | — | — | — |
 | [YOGIRAJ](YOGIRAJ.md) | 2026-12-09 | ₹81.00 | NEUTRAL | +18.5% | awaiting | — | — | — | — |
-| [INTEGRIS](INTEGRIS.md) | 2026-12-08 | ₹473.00 | STRONG AVOID | +1.0% | 2026-12-11 | ₹480.00 | +1.5% | ₹515.45 | +9.0% |
+| [INTEGRIS](INTEGRIS.md) | 2026-12-08 | ₹473.00 | STRONG AVOID | +1.0% | 2026-12-11 | ₹480.00 | +1.5% | ₹503.55 | +6.5% |
 | [TMCINDIA](TMCINDIA.md) | 2026-12-08 | ₹642.00 | NEUTRAL | +6.0% | 2026-12-11 | ₹700.00 | +9.0% | ₹770.00 | +19.9% |
-| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | ₹175.00 | AVOID | +0.0% | 2026-12-11 | ₹173.90 | -0.6% | ₹169.23 | -3.3% |
-| [ENCUBE](ENCUBE.md) | 2026-12-07 | ₹657.00 | APPLY | +36.8% | 2026-12-10 | ₹945.00 | +43.8% | ₹993.35 | +51.2% |
-| [MONOMARK](MONOMARK.md) | 2026-12-04 | ₹65.00 | APPLY | +27.5% | 2026-12-09 | ₹77.00 | +18.5% | ₹77.50 | +19.2% |
-| [SWARA](SWARA.md) | 2026-12-04 | ₹111.00 | AVOID | +1.5% | 2026-12-09 | ₹112.10 | +1.0% | ₹98.36 | -11.4% |
+| [TRAVELPLUS](TRAVELPLUS.md) | 2026-12-08 | ₹175.00 | AVOID | +0.0% | 2026-12-11 | ₹173.90 | -0.6% | ₹169.09 | -3.4% |
+| [ENCUBE](ENCUBE.md) | 2026-12-07 | ₹657.00 | APPLY | +36.8% | 2026-12-10 | ₹945.00 | +43.8% | ₹979.70 | +49.1% |
+| [MONOMARK](MONOMARK.md) | 2026-12-04 | ₹65.00 | APPLY | +27.5% | 2026-12-09 | ₹77.00 | +18.5% | ₹81.46 | +25.3% |
+| [SWARA](SWARA.md) | 2026-12-04 | ₹111.00 | AVOID | +1.5% | 2026-12-09 | ₹112.10 | +1.0% | ₹94.83 | -14.6% |
 | [AJPACK](AJPACK.md) | 2026-12-03 | ₹180.00 | NEUTRAL | +18.4% | awaiting | — | — | — | — |
 | [MATANGI](MATANGI.md) | 2026-12-03 | ₹172.00 | APPLY | +22.5% | 2026-12-08 | ₹172.00 | +0.0% | ₹171.15 | -0.5% |
 | [AIRPRO](AIRPRO.md) | 2026-12-01 | ₹99.00 | NEUTRAL | +12.6% | awaiting | — | — | — | — |
-| [FOODLINK](FOODLINK.md) | 2026-11-30 | ₹191.00 | NEUTRAL | +11.7% | 2026-12-03 | ₹192.00 | +0.5% | ₹184.08 | -3.6% |
+| [FOODLINK](FOODLINK.md) | 2026-11-30 | ₹191.00 | NEUTRAL | +11.7% | 2026-12-03 | ₹192.00 | +0.5% | ₹191.35 | +0.2% |
 | [SHREESIDHI](SHREESIDHI.md) | 2026-11-27 | ₹142.00 | APPLY | +13.1% | awaiting | — | — | — | — |
-| [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹135.35 | -0.5% |
+| [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹135.33 | -0.5% |
 | [WATRANA](WATRANA.md) | 2026-11-23 | ₹245.00 | NEUTRAL | +19.4% | awaiting | — | — | — | — |
-| [CRYSTALCP](CRYSTALCP.md) | 2026-11-20 | ₹272.00 | NEUTRAL | +14.5% | 2026-11-26 | ₹278.00 | +2.2% | ₹240.26 | -11.7% |
+| [CRYSTALCP](CRYSTALCP.md) | 2026-11-20 | ₹272.00 | NEUTRAL | +14.5% | 2026-11-26 | ₹278.00 | +2.2% | ₹241.90 | -11.1% |
 | BOMBAYCOATEDSPECIALS | 2026-11-02 | ₹82.00 | — | — | awaiting | — | — | — | — |
 | MKSONSFINEJEWELS | 2026-10-30 | ₹162.00 | — | — | awaiting | — | — | — | — |
 | BLSPOLYMERS | 2026-10-29 | ₹150.00 | — | — | awaiting | — | — | — | — |
@@ -81,7 +95,3 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | EAAAALTERNATIVES | 2026-10-28 | ₹1,665.00 | — | — | awaiting | — | — | — | — |
 | JIOPLATFORMS | 2026-10-23 | ₹1,119.00 | — | — | awaiting | — | — | — | — |
 | PARASHEALTHCARE | 2026-10-23 | ₹693.00 | — | — | awaiting | — | — | — | — |
-| BONFIGLIOLITRANSMISS | 2026-10-19 | ₹586.00 | — | — | awaiting | — | — | — | — |
-| TONBOIMAGING | 2026-10-19 | ₹700.00 | — | — | awaiting | — | — | — | — |
-| ZETWERKMANUFACTURING | 2026-10-19 | ₹151.00 | — | — | awaiting | — | — | — | — |
-| [SMCG04](SMCG04.md) | 2026-10-16 | ₹1,000.00 | NEUTRAL | +31.0% | awaiting | — | — | — | — |
