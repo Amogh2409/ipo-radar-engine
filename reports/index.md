@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_12 Dec 2026 11:14 IST_
+_13 Dec 2026 01:37 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -9,26 +9,26 @@ _12 Dec 2026 11:14 IST_
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
 | [SVATANTRAMICROFIN](SVATANTRAMICROFIN.md) | 2026-12-18 | 67 | APPLY | +21.8% | 46% |
-| [FIBE](FIBE.md) | 2026-12-14 | 66 | APPLY | +8.9% | 100% |
+| [FIBE](FIBE.md) | 2026-12-14 | 62 | APPLY | +6.5% | 100% |
 | [ADD](ADD.md) | 2026-12-17 | 58 | NEUTRAL | +33.9% | — |
 | [DASRA](DASRA.md) | 2026-12-17 | 58 | NEUTRAL | +33.6% | — |
-| [LALBABA](LALBABA.md) | 2026-12-14 | 55 | NEUTRAL | +15.3% | 31% |
-| [PRISMOYO](PRISMOYO.md) | 2026-12-15 | 53 | NEUTRAL | +11.4% | 50% |
-| [AELNCD4](AELNCD4.md) | 2026-12-22 | 50 | AVOID | +22.9% | — |
+| [LALBABA](LALBABA.md) | 2026-12-14 | 55 | NEUTRAL | +13.3% | 39% |
+| [PRISMOYO](PRISMOYO.md) | 2026-12-15 | 54 | NEUTRAL | +10.0% | 72% |
+| [AELNCD4](AELNCD4.md) | 2026-12-22 | 50 | NEUTRAL | +22.9% | — |
 | [SILLVERTONINDUSTRIES](SILLVERTONINDUSTRIES.md) | 2026-12-18 | 49 | AVOID | +28.7% | 19% |
 | [ANJALILABTECH](ANJALILABTECH.md) | 2026-12-22 | 49 | AVOID | +22.9% | — |
 | [HOTELPOLOTOWERS](HOTELPOLOTOWERS.md) | None | 49 | AVOID | +22.9% | — |
-| [ATOMBERG](ATOMBERG.md) | 2026-12-15 | 44 | AVOID | +34.9% | 7% |
+| [ATOMBERG](ATOMBERG.md) | 2026-12-15 | 47 | AVOID | +29.6% | 10% |
 | [APPLCONTAINERS](APPLCONTAINERS.md) | 2026-12-21 | 34 | STRONG AVOID | +8.6% | 19% |
 
 ## Suggested applications
 
 | PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
 |---|---|---|---|---|---|---|
-| #1 | FIBE | sNII | 14 | ₹207,998 | 100% | ₹18,512 |
+| #1 | FIBE | RETAIL | 1 | ₹14,857 | 100% | ₹966 |
 | #1 | SVATANTRAMICROFIN | RETAIL | 1 | ₹14,960 | 46% | ₹1,489 |
 
-Capital deployed **₹207,998** of ₹500,000, expected profit **₹20,001** (9.62% on blocked funds).
+Capital deployed **₹14,960** of ₹500,000, expected profit **₹2,455** (16.41% on blocked funds).
 
 ### Cash flow projection
 
@@ -36,11 +36,11 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 
 | Date | Blocked | Released | Outstanding | Free to deploy | Movements |
 |---|---|---|---|---|---|
-| Mon 14 Dec | ₹207,998 | — | ₹207,998 | ₹292,002 | +FIBE |
-| Tue 15 Dec | — | — | ₹207,998 | ₹292,002 | — |
-| Wed 16 Dec | — | — | ₹207,998 | ₹292,002 | — |
-| Thu 17 Dec | — | — | ₹207,998 | ₹292,002 | — |
-| Fri 18 Dec | — | ₹193,038 | ₹14,960 | ₹485,040 | +SVATANTRAMICROFIN -FIBE |
+| Mon 14 Dec | ₹14,857 | — | ₹14,857 | ₹485,143 | +FIBE |
+| Tue 15 Dec | — | — | ₹14,857 | ₹485,143 | — |
+| Wed 16 Dec | — | — | ₹14,857 | ₹485,143 | — |
+| Thu 17 Dec | — | — | ₹14,857 | ₹485,143 | — |
+| Fri 18 Dec | ₹103 | — | ₹14,960 | ₹485,040 | +SVATANTRAMICROFIN -FIBE |
 | Sat 19 Dec | — | — | ₹14,960 | ₹485,040 | — |
 | Sun 20 Dec | — | — | ₹14,960 | ₹485,040 | — |
 | Mon 21 Dec | — | — | ₹14,960 | ₹485,040 | — |
@@ -53,12 +53,12 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 - **ADD** — score 58 below cutoff 61
 - **DASRA** — score 58 below cutoff 61
 - **LALBABA** — score 55 below cutoff 61
-- **PRISMOYO** — score 53 below cutoff 61
+- **PRISMOYO** — score 54 below cutoff 61
 - **AELNCD4** — score 50 below cutoff 61
 - **SILLVERTONINDUSTRIES** — score 49 below cutoff 61
 - **ANJALILABTECH** — score 49 below cutoff 61
 - **HOTELPOLOTOWERS** — no close date
-- **ATOMBERG** — score 44 below cutoff 61
+- **ATOMBERG** — score 47 below cutoff 61
 - **APPLCONTAINERS** — score 34 below cutoff 61
 
 ## Closed and listed
