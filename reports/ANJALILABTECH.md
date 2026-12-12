@@ -1,6 +1,6 @@
 # Anjali Labtech Ltd. (ANJALILABTECH)
 
-**NEUTRAL** · score **51/100** · confidence 28%
+**AVOID** · score **49/100** · confidence 28%
 
 ## Issue
 
@@ -50,18 +50,14 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
 
-## Macro regime
-
-- Regime score **88.0/100**, stress 0.00
-
 ## Execution
 
-- Phase: **pre_open**, 254h 01m to the UPI mandate cut-off
+- Phase: **pre_open**, 245h 45m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-22T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 254h 01m
+  - time to cut-off: 245h 45m
 
 ## Why it scores where it does
 
@@ -71,4 +67,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.9% on average
 
 ---
-*Generated 12 Dec 2026 02:58 by IPO Radar. Analysis only — not investment advice.*
+*Generated 12 Dec 2026 11:14 by IPO Radar. Analysis only — not investment advice.*

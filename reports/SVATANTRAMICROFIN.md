@@ -1,6 +1,6 @@
 # Svatantra Microfin Ltd. (SVATANTRAMICROFIN)
 
-**APPLY** · score **69/100** · confidence 36%
+**APPLY** · score **67/100** · confidence 36%
 
 ## Issue
 
@@ -59,18 +59,14 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
-## Macro regime
-
-- Regime score **88.0/100**, stress 0.00
-
 ## Execution
 
-- Phase: **pre_open**, 158h 01m to the UPI mandate cut-off
+- Phase: **pre_open**, 149h 46m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 158h 01m
+  - time to cut-off: 149h 46m
 
 ## Why it scores where it does
 
@@ -87,4 +83,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (15.6%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 12 Dec 2026 02:58 by IPO Radar. Analysis only — not investment advice.*
+*Generated 12 Dec 2026 11:14 by IPO Radar. Analysis only — not investment advice.*

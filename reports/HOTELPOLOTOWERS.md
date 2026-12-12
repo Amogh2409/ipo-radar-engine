@@ -1,6 +1,6 @@
 # Hotel Polo Towers Ltd. (HOTELPOLOTOWERS)
 
-**NEUTRAL** · score **51/100** · confidence 28%
+**AVOID** · score **49/100** · confidence 28%
 
 ## Issue
 
@@ -50,10 +50,6 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
 
-## Macro regime
-
-- Regime score **88.0/100**, stress 0.00
-
 ## Execution
 
 - Phase: **early**, — to the UPI mandate cut-off
@@ -69,4 +65,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.9% on average
 
 ---
-*Generated 12 Dec 2026 02:58 by IPO Radar. Analysis only — not investment advice.*
+*Generated 12 Dec 2026 11:14 by IPO Radar. Analysis only — not investment advice.*

@@ -1,6 +1,6 @@
 # Appl Containers Ltd. (APPLCONTAINERS)
 
-**NEUTRAL** · score **51/100** · confidence 36%
+**STRONG AVOID** · score **34/100** · confidence 45%
 
 ## Issue
 
@@ -16,6 +16,12 @@
 
 | Metric | Value |
 |---|---|
+| P/E at cap price | 69.76x |
+| P/B at cap price | 11.74x |
+| RoNW (latest FY) | 16.84% |
+| NAV per share | ₹69.74 |
+
+EPS trajectory: FY24 ₹20.96 → FY25 ₹41.53 → FY26 ₹11.74
 
 _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
@@ -41,9 +47,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+10.2%**
-- Likely range: -8.6% to +29.0%
-- Probability of a positive listing: **71%**
+- Central estimate: **+8.6%**
+- Likely range: -9.0% to +26.2%
+- Probability of a positive listing: **69%**
 
 ## Allotment odds
 
@@ -55,18 +61,14 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
-## Macro regime
-
-- Regime score **88.0/100**, stress 0.00
-
 ## Execution
 
-- Phase: **pre_open**, 230h 01m to the UPI mandate cut-off
+- Phase: **pre_open**, 221h 45m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 230h 01m
+  - time to cut-off: 221h 45m
 
 ## Why it scores where it does
 
@@ -76,5 +78,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.9% on average
 
+## Risks
+
+- priced at 69.8x vs 26x benchmark - demanding
+- RoNW 16.8% - modest returns on capital
+- EPS CAGR -25%
+- RoNW (16.8%) only just clears Cost of Equity (14.2%) - thin economic spread
+
 ---
-*Generated 12 Dec 2026 02:58 by IPO Radar. Analysis only — not investment advice.*
+*Generated 12 Dec 2026 11:14 by IPO Radar. Analysis only — not investment advice.*
