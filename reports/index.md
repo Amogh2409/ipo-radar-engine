@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_13 Dec 2026 01:37 IST_
+_13 Dec 2026 09:48 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -9,26 +9,26 @@ _13 Dec 2026 01:37 IST_
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
 | [SVATANTRAMICROFIN](SVATANTRAMICROFIN.md) | 2026-12-18 | 67 | APPLY | +21.8% | 46% |
-| [FIBE](FIBE.md) | 2026-12-14 | 62 | APPLY | +6.5% | 100% |
+| [FIBE](FIBE.md) | 2026-12-14 | 62 | APPLY | +6.4% | 100% |
 | [ADD](ADD.md) | 2026-12-17 | 58 | NEUTRAL | +33.9% | — |
 | [DASRA](DASRA.md) | 2026-12-17 | 58 | NEUTRAL | +33.6% | — |
-| [LALBABA](LALBABA.md) | 2026-12-14 | 55 | NEUTRAL | +13.3% | 39% |
-| [PRISMOYO](PRISMOYO.md) | 2026-12-15 | 54 | NEUTRAL | +10.0% | 72% |
+| [LALBABA](LALBABA.md) | 2026-12-14 | 55 | NEUTRAL | +13.0% | 42% |
+| [PRISMOYO](PRISMOYO.md) | 2026-12-15 | 54 | NEUTRAL | +9.3% | 80% |
 | [AELNCD4](AELNCD4.md) | 2026-12-22 | 50 | NEUTRAL | +22.9% | — |
 | [SILLVERTONINDUSTRIES](SILLVERTONINDUSTRIES.md) | 2026-12-18 | 49 | AVOID | +28.7% | 19% |
 | [ANJALILABTECH](ANJALILABTECH.md) | 2026-12-22 | 49 | AVOID | +22.9% | — |
 | [HOTELPOLOTOWERS](HOTELPOLOTOWERS.md) | None | 49 | AVOID | +22.9% | — |
-| [ATOMBERG](ATOMBERG.md) | 2026-12-15 | 47 | AVOID | +29.6% | 10% |
+| [ATOMBERG](ATOMBERG.md) | 2026-12-15 | 47 | AVOID | +28.8% | 11% |
 | [APPLCONTAINERS](APPLCONTAINERS.md) | 2026-12-21 | 34 | STRONG AVOID | +8.6% | 19% |
 
 ## Suggested applications
 
 | PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
 |---|---|---|---|---|---|---|
-| #1 | FIBE | RETAIL | 1 | ₹14,857 | 100% | ₹966 |
+| #1 | FIBE | RETAIL | 1 | ₹14,857 | 100% | ₹951 |
 | #1 | SVATANTRAMICROFIN | RETAIL | 1 | ₹14,960 | 46% | ₹1,489 |
 
-Capital deployed **₹14,960** of ₹500,000, expected profit **₹2,455** (16.41% on blocked funds).
+Capital deployed **₹14,960** of ₹500,000, expected profit **₹2,440** (16.31% on blocked funds).
 
 ### Cash flow projection
 

@@ -1,6 +1,6 @@
 # Social Worth Technologies Ltd. (FIBE)
 
-**APPLY** · score **62/100** · confidence 65%
+**APPLY** · score **62/100** · confidence 66%
 
 ## Issue
 
@@ -31,12 +31,12 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 261,437 | 280,872 | 1.07x | 2.07x |
-| NII | 12,183,413 | 643,167 | 0.05x | 0.25x |
-| QIB | 15,651,497 | 18,715,587 | 1.20x | 7.80x |
-| RETAIL | 28,427,964 | 1,746,154 | 0.06x | 0.15x |
-| bNII | 8,122,276 | 435,335 | 0.05x | 0.40x |
-| sNII | 4,061,137 | 207,832 | 0.05x | 0.19x |
+| EMPLOYEE | 261,437 | 280,872 | 1.07x | 1.97x |
+| NII | 12,183,413 | 643,167 | 0.05x | 0.22x |
+| QIB | 15,651,497 | 18,715,587 | 1.20x | 7.46x |
+| RETAIL | 28,427,964 | 1,746,154 | 0.06x | 0.13x |
+| bNII | 8,122,276 | 435,335 | 0.05x | 0.32x |
+| sNII | 4,061,137 | 207,832 | 0.05x | 0.18x |
 
 Grey market premium: **₹3** (+1.7%) via ipowatch
 
@@ -46,19 +46,19 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 1.07x | **2.07x** | 1.63x – 2.64x | 93% |
-| NII | 0.05x | **0.25x** | 0.18x – 0.35x | 87% |
-| QIB | 1.20x | **7.80x** | 5.11x – 11.90x | 82% |
-| RETAIL | 0.06x | **0.15x** | 0.12x – 0.19x | 94% |
-| bNII | 0.05x | **0.40x** | 0.27x – 0.59x | 84% |
-| sNII | 0.05x | **0.19x** | 0.14x – 0.27x | 89% |
+| EMPLOYEE | 1.07x | **1.97x** | 1.62x – 2.41x | 95% |
+| NII | 0.05x | **0.22x** | 0.17x – 0.30x | 91% |
+| QIB | 1.20x | **7.46x** | 5.26x – 10.59x | 87% |
+| RETAIL | 0.06x | **0.13x** | 0.11x – 0.16x | 96% |
+| bNII | 0.05x | **0.32x** | 0.24x – 0.45x | 89% |
+| sNII | 0.05x | **0.18x** | 0.14x – 0.23x | 92% |
 
 _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+6.5%**
-- Likely range: -4.3% to +17.3%
+- Central estimate: **+6.4%**
+- Likely range: -4.1% to +16.8%
 - Probability of a positive listing: **73%**
 
 ## Allotment odds
@@ -71,12 +71,12 @@ _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — 
 
 ## Execution
 
-- Phase: **early**, 39h 25m to the UPI mandate cut-off
+- Phase: **early**, 31h 14m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-14T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 14 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 39h 25m
+  - time to cut-off: 31h 14m
 
 ## Why it scores where it does
 
@@ -91,4 +91,4 @@ _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — 
 - RoNW (14.9%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 13 Dec 2026 01:37 by IPO Radar. Analysis only — not investment advice.*
+*Generated 13 Dec 2026 09:48 by IPO Radar. Analysis only — not investment advice.*
