@@ -1,6 +1,6 @@
 # Atomberg Technologies Ltd. (ATOMBERG)
 
-**AVOID** · score **47/100** · confidence 51%
+**AVOID** · score **49/100** · confidence 53%
 
 ## Issue
 
@@ -32,12 +32,12 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 338,983 | 356,596 | 1.05x | 3.12x |
-| NII | 15,653,838 | 42,884,976 | 2.74x | 28.69x |
-| QIB | 31,307,679 | 20,636,666 | 0.66x | 26.37x |
-| RETAIL | 10,435,892 | 51,306,754 | 4.92x | 16.79x |
-| bNII | 10,435,892 | 22,588,150 | 2.16x | 31.11x |
-| sNII | 5,217,946 | 20,296,826 | 3.89x | 28.96x |
+| EMPLOYEE | 338,983 | 356,596 | 1.05x | 2.37x |
+| NII | 15,653,838 | 42,884,976 | 2.74x | 15.76x |
+| QIB | 31,307,679 | 20,636,666 | 0.66x | 10.13x |
+| RETAIL | 10,435,892 | 51,306,754 | 4.92x | 12.46x |
+| bNII | 10,435,892 | 22,588,150 | 2.16x | 15.87x |
+| sNII | 5,217,946 | 20,296,826 | 3.89x | 17.29x |
 
 Grey market premium: **₹45** (+35.4%) via ipowatch
 
@@ -47,44 +47,44 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 1.05x | **3.12x** | 2.40x – 4.05x | 92% |
-| NII | 2.74x | **28.69x** | 18.60x – 44.27x | 81% |
-| QIB | 0.66x | **26.37x** | 14.63x – 47.54x | 70% |
-| RETAIL | 4.92x | **16.79x** | 13.32x – 21.16x | 94% |
-| bNII | 2.16x | **31.11x** | 19.35x – 50.00x | 78% |
-| sNII | 3.89x | **28.96x** | 19.57x – 42.88x | 84% |
+| EMPLOYEE | 1.05x | **2.37x** | 1.89x – 2.98x | 94% |
+| NII | 2.74x | **15.76x** | 11.33x – 21.92x | 88% |
+| QIB | 0.66x | **10.13x** | 6.54x – 15.68x | 81% |
+| RETAIL | 4.92x | **12.46x** | 10.09x – 15.40x | 95% |
+| bNII | 2.16x | **15.87x** | 11.11x – 22.68x | 87% |
+| sNII | 3.89x | **17.29x** | 12.76x – 23.42x | 90% |
 
-_Score weighting right now: demand 13.7%, valuation 21.0%, financials 23.3% — demand earns influence as the book fills._
+_Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+28.8%**
-- Likely range: +6.6% to +51.0%
+- Central estimate: **+25.6%**
+- Likely range: +6.0% to +45.3%
 - Probability of a positive listing: **90%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,986 | lottery | 10.7% | 13 |
-| RETAIL | 13 | ₹194,818 | lottery | 10.7% | 13 |
-| sNII | 14 | ₹209,804 | lottery | 48.3% | 57 |
+| RETAIL | 1 | ₹14,986 | lottery | 14.4% | 17 |
+| RETAIL | 13 | ₹194,818 | lottery | 14.4% | 17 |
+| sNII | 14 | ₹209,804 | lottery | 81.0% | 96 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 55h 13m to the UPI mandate cut-off
+- Phase: **early**, 39h 57m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-15T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 55h 13m
+  - time to cut-off: 39h 57m
 
 ## Why it scores where it does
 
-- institutional book strong at 26.4x projected QIB
-- heavy retail demand (16.8x) - allotment will be a lottery
+- institutional book strong at 10.1x projected QIB
+- heavy retail demand (12.5x) - allotment will be a lottery
 - strong grey market premium (+35.4%)
 - GMP firming into close
 - anchor book could not be read from the RHP
@@ -96,4 +96,4 @@ _Score weighting right now: demand 13.7%, valuation 21.0%, financials 23.3% — 
 - loss-making at the latest reported year
 
 ---
-*Generated 13 Dec 2026 09:48 by IPO Radar. Analysis only — not investment advice.*
+*Generated 14 Dec 2026 01:05 by IPO Radar. Analysis only — not investment advice.*

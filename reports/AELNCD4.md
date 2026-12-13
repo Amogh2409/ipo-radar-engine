@@ -1,6 +1,6 @@
 # Adani Enterprises Limited (AELNCD4)
 
-**NEUTRAL** · score **50/100** · confidence 28%
+**NEUTRAL** · score **51/100** · confidence 28%
 
 ## Issue
 
@@ -35,7 +35,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
 | RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
 
-_Score weighting right now: demand 10.8%, valuation 22.4%, financials 24.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 12.6%, valuation 21.5%, financials 23.9% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -50,12 +50,12 @@ _Score weighting right now: demand 10.8%, valuation 22.4%, financials 24.9% — 
 
 ## Execution
 
-- Phase: **early**, 223h 11m to the UPI mandate cut-off
+- Phase: **early**, 207h 54m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-22T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 223h 11m
+  - time to cut-off: 207h 54m
 
 ## Why it scores where it does
 
@@ -65,4 +65,4 @@ _Score weighting right now: demand 10.8%, valuation 22.4%, financials 24.9% — 
 - recent IPOs listed +7.9% on average
 
 ---
-*Generated 13 Dec 2026 09:48 by IPO Radar. Analysis only — not investment advice.*
+*Generated 14 Dec 2026 01:05 by IPO Radar. Analysis only — not investment advice.*

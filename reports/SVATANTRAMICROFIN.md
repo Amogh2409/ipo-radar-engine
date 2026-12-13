@@ -1,6 +1,6 @@
 # Svatantra Microfin Ltd. (SVATANTRAMICROFIN)
 
-**APPLY** · score **67/100** · confidence 36%
+**APPLY** · score **68/100** · confidence 45%
 
 ## Issue
 
@@ -29,6 +29,8 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
+Grey market premium: **₹6** (+5.5%) via ipowatch
+
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -45,34 +47,33 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+21.8%**
-- Likely range: -5.1% to +48.6%
-- Probability of a positive listing: **79%**
+- Central estimate: **+10.4%**
+- Likely range: -8.5% to +29.3%
+- Probability of a positive listing: **71%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,960 | lottery | 45.7% | 62 |
-| RETAIL | 13 | ₹194,480 | lottery | 45.7% | 62 |
+| RETAIL | 1 | ₹14,960 | lottery | 51.9% | 71 |
+| RETAIL | 13 | ₹194,480 | lottery | 51.9% | 71 |
 | sNII | 14 | ₹209,440 | proportionate | 100.0% | 136 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **pre_open**, 127h 12m to the UPI mandate cut-off
+- Phase: **pre_open**, 111h 55m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 127h 12m
+  - time to cut-off: 111h 55m
 
 ## Why it scores where it does
 
 - priced at 12.1x vs 30x benchmark - a discount
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.9% on average
 
@@ -83,4 +84,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (15.6%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 13 Dec 2026 09:48 by IPO Radar. Analysis only — not investment advice.*
+*Generated 14 Dec 2026 01:05 by IPO Radar. Analysis only — not investment advice.*
