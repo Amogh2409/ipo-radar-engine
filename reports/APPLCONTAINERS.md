@@ -1,6 +1,6 @@
 # Appl Containers Ltd. (APPLCONTAINERS)
 
-**STRONG AVOID** · score **34/100** · confidence 45%
+**STRONG AVOID** · score **36/100** · confidence 45%
 
 ## Issue
 
@@ -29,7 +29,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹0** (+0.0%) via ipowatch
+Grey market premium: **₹17** (+2.1%) via ipowatch
 
 ## Demand — posterior view
 
@@ -47,34 +47,34 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+8.6%**
-- Likely range: -9.0% to +26.2%
-- Probability of a positive listing: **69%**
+- Central estimate: **+9.6%**
+- Likely range: -8.7% to +28.0%
+- Probability of a positive listing: **70%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,742 | lottery | 18.6% | 3 |
-| RETAIL | 13 | ₹191,646 | lottery | 18.6% | 3 |
+| RETAIL | 1 | ₹14,742 | lottery | 19.6% | 4 |
+| RETAIL | 13 | ₹191,646 | lottery | 19.6% | 4 |
 | sNII | 14 | ₹206,388 | lottery | 72.2% | 13 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **pre_open**, 183h 54m to the UPI mandate cut-off
+- Phase: **pre_open**, 175h 46m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 183h 54m
+  - time to cut-off: 175h 46m
 
 ## Why it scores where it does
 
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- grey market flat or negative
+- GMP firming into close
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.9% on average
 
@@ -86,4 +86,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (16.8%) only just clears Cost of Equity (14.2%) - thin economic spread
 
 ---
-*Generated 14 Dec 2026 01:05 by IPO Radar. Analysis only — not investment advice.*
+*Generated 14 Dec 2026 09:13 by IPO Radar. Analysis only — not investment advice.*

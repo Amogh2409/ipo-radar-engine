@@ -1,6 +1,6 @@
 # Oravel Stays Ltd. (PRISMOYO)
 
-**NEUTRAL** · score **53/100** · confidence 53%
+**NEUTRAL** · score **52/100** · confidence 54%
 
 ## Issue
 
@@ -27,14 +27,14 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 909,090 | 2,777,577 | 3.06x | 6.54x |
-| NII | 418,624,999 | 57,430,930 | 0.14x | 0.97x |
-| QIB | 837,250,000 | 423,804,751 | 0.51x | 6.95x |
-| RETAIL | 279,083,333 | 131,550,382 | 0.47x | 1.24x |
-| bNII | 279,083,333 | 42,450,001 | 0.15x | 1.15x |
-| sNII | 139,541,666 | 14,980,929 | 0.11x | 0.57x |
+| EMPLOYEE | 909,090 | 2,777,577 | 3.06x | 6.05x |
+| NII | 418,624,999 | 57,430,930 | 0.14x | 0.76x |
+| QIB | 837,250,000 | 423,804,751 | 0.51x | 5.20x |
+| RETAIL | 279,083,333 | 131,550,382 | 0.47x | 1.11x |
+| bNII | 279,083,333 | 42,450,001 | 0.15x | 1.10x |
+| sNII | 139,541,666 | 14,980,929 | 0.11x | 0.46x |
 
-Grey market premium: **₹1** (+4.6%) via ipowatch
+Grey market premium: **₹0** (+3.9%) via ipowatch
 
 ## Demand — posterior view
 
@@ -42,37 +42,37 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 3.06x | **6.54x** | 5.19x – 8.25x | 94% |
-| NII | 0.14x | **0.97x** | 0.69x – 1.37x | 87% |
-| QIB | 0.51x | **6.95x** | 4.49x – 10.76x | 81% |
-| RETAIL | 0.47x | **1.24x** | 1.00x – 1.54x | 95% |
-| bNII | 0.15x | **1.15x** | 0.80x – 1.64x | 87% |
-| sNII | 0.11x | **0.57x** | 0.41x – 0.78x | 89% |
+| EMPLOYEE | 3.06x | **6.05x** | 4.99x – 7.34x | 96% |
+| NII | 0.14x | **0.76x** | 0.58x – 1.01x | 91% |
+| QIB | 0.51x | **5.20x** | 3.63x – 7.44x | 86% |
+| RETAIL | 0.47x | **1.11x** | 0.93x – 1.32x | 96% |
+| bNII | 0.15x | **1.10x** | 0.81x – 1.50x | 90% |
+| sNII | 0.11x | **0.46x** | 0.35x – 0.59x | 92% |
 
 _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+6.7%**
-- Likely range: -4.2% to +17.6%
-- Probability of a positive listing: **73%**
+- Central estimate: **+5.5%**
+- Likely range: -4.5% to +15.5%
+- Probability of a positive listing: **71%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
 | RETAIL | 1 | ₹14,989 | proportionate | 100.0% | 1,153 |
-| RETAIL | 13 | ₹194,857 | proportionate | 100.0% | 11,530 |
+| RETAIL | 13 | ₹194,857 | proportionate | 100.0% | 12,683 |
 | sNII | 14 | ₹209,846 | full | 100.0% | 16,142 |
 
 ## Execution
 
-- Phase: **early**, 39h 56m to the UPI mandate cut-off
+- Phase: **early**, 31h 47m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-15T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 39h 56m
+  - time to cut-off: 31h 47m
 
 ## Why it scores where it does
 
@@ -85,4 +85,4 @@ _Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — 
 - RoNW (15.2%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 14 Dec 2026 01:05 by IPO Radar. Analysis only — not investment advice.*
+*Generated 14 Dec 2026 09:13 by IPO Radar. Analysis only — not investment advice.*

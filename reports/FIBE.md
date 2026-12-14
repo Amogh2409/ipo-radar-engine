@@ -1,6 +1,6 @@
 # Social Worth Technologies Ltd. (FIBE)
 
-**NEUTRAL** · score **53/100** · confidence 67%
+**NEUTRAL** · score **54/100** · confidence 68%
 
 ## Issue
 
@@ -31,14 +31,14 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 261,437 | 280,872 | 1.07x | 1.67x |
-| NII | 12,183,413 | 643,167 | 0.05x | 0.14x |
-| QIB | 15,651,497 | 18,715,587 | 1.20x | 4.04x |
-| RETAIL | 28,427,964 | 1,746,154 | 0.06x | 0.11x |
-| bNII | 8,122,276 | 435,335 | 0.05x | 0.18x |
-| sNII | 4,061,137 | 207,832 | 0.05x | 0.12x |
+| EMPLOYEE | 261,437 | 280,872 | 1.07x | 1.56x |
+| NII | 12,183,413 | 643,167 | 0.05x | 0.13x |
+| QIB | 15,651,497 | 18,715,587 | 1.20x | 3.72x |
+| RETAIL | 28,427,964 | 1,746,154 | 0.06x | 0.10x |
+| bNII | 8,122,276 | 435,335 | 0.05x | 0.15x |
+| sNII | 4,061,137 | 207,832 | 0.05x | 0.11x |
 
-Grey market premium: **₹3** (+1.7%) via ipowatch
+Grey market premium: **₹4** (+2.2%) via ipowatch
 
 ## Demand — posterior view
 
@@ -46,19 +46,19 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 1.07x | **1.67x** | 1.37x – 2.03x | 96% |
-| NII | 0.05x | **0.14x** | 0.11x – 0.17x | 94% |
-| QIB | 1.20x | **4.04x** | 3.12x – 5.25x | 92% |
-| RETAIL | 0.06x | **0.11x** | 0.09x – 0.13x | 96% |
-| bNII | 0.05x | **0.18x** | 0.14x – 0.23x | 93% |
-| sNII | 0.05x | **0.12x** | 0.09x – 0.15x | 95% |
+| EMPLOYEE | 1.07x | **1.56x** | 1.33x – 1.84x | 97% |
+| NII | 0.05x | **0.13x** | 0.10x – 0.15x | 96% |
+| QIB | 1.20x | **3.72x** | 2.99x – 4.64x | 94% |
+| RETAIL | 0.06x | **0.10x** | 0.08x – 0.12x | 97% |
+| bNII | 0.05x | **0.15x** | 0.12x – 0.18x | 95% |
+| sNII | 0.05x | **0.11x** | 0.09x – 0.13x | 96% |
 
 _Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
 
 ## Listing expectation
 
 - Central estimate: **+0.0%**
-- Likely range: -9.5% to +0.0%
+- Likely range: -9.4% to +0.0%
 - Probability of a positive listing: **0%**
 
 ## Allotment odds
@@ -71,16 +71,17 @@ _Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — 
 
 ## Execution
 
-- Phase: **final_day_morning**, 15h 59m to the UPI mandate cut-off
+- Phase: **final_day_morning**, 7h 49m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-14T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 14 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 15h 59m
+  - time to cut-off: 7h 49m
 
 ## Why it scores where it does
 
 - EPS CAGR +49%
+- GMP firming into close
 - anchor book could not be read from the RHP
 - offer priced close to recent insider cost (1.50x)
 - recent IPOs listed +7.9% on average
@@ -92,4 +93,4 @@ _Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — 
 - DEMAND COLLAPSE - total book 0.38x with 80% of the window gone; the market has declined this issue
 
 ---
-*Generated 14 Dec 2026 01:05 by IPO Radar. Analysis only — not investment advice.*
+*Generated 14 Dec 2026 09:13 by IPO Radar. Analysis only — not investment advice.*
