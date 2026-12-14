@@ -1,6 +1,6 @@
 # Alps Digital Devices Limited (ADD)
 
-**NEUTRAL** · score **58/100** · confidence 28%
+**NEUTRAL** · score **58/100** · confidence 36%
 
 ## Issue
 
@@ -27,6 +27,8 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
+Grey market premium: **₹0** (+0.0%) via ipowatch
+
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -43,9 +45,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+33.9%**
-- Likely range: -1.4% to +69.3%
-- Probability of a positive listing: **83%**
+- Central estimate: **+11.9%**
+- Likely range: -8.1% to +31.8%
+- Probability of a positive listing: **72%**
 
 ## Allotment odds
 
@@ -54,12 +56,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 79h 47m to the UPI mandate cut-off
+- Phase: **early**, 61h 56m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-17T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 17 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 79h 47m
+  - time to cut-off: 61h 56m
 
 ## Why it scores where it does
 
@@ -67,9 +69,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - High-Spread Compounder: RoNW (45.7%) exceeds Cost of Equity (13.7%) by 32.0pp
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
+- grey market flat or negative
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.9% on average
+- recent IPOs listed +7.6% on average
 
 ---
-*Generated 14 Dec 2026 09:13 by IPO Radar. Analysis only — not investment advice.*
+*Generated 15 Dec 2026 03:04 by IPO Radar. Analysis only — not investment advice.*

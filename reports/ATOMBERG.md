@@ -1,6 +1,6 @@
 # Atomberg Technologies Ltd. (ATOMBERG)
 
-**AVOID** · score **49/100** · confidence 54%
+**NEUTRAL** · score **53/100** · confidence 55%
 
 ## Issue
 
@@ -32,14 +32,14 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 338,983 | 356,596 | 1.05x | 2.21x |
-| NII | 15,653,838 | 42,884,976 | 2.74x | 14.81x |
-| QIB | 31,307,679 | 20,636,666 | 0.66x | 7.30x |
-| RETAIL | 10,435,892 | 51,306,754 | 4.92x | 11.49x |
-| bNII | 10,435,892 | 22,588,150 | 2.16x | 15.30x |
-| sNII | 5,217,946 | 20,296,826 | 3.89x | 16.04x |
+| EMPLOYEE | 338,983 | 2,477,528 | 7.31x | 7.31x |
+| NII | 15,653,838 | 616,179,834 | 39.36x | 39.36x |
+| QIB | 31,307,679 | 33,740,566 | 1.08x | 3.55x |
+| RETAIL | 10,435,892 | 316,851,476 | 30.36x | 30.36x |
+| bNII | 10,435,892 | 413,562,034 | 39.63x | 39.63x |
+| sNII | 5,217,946 | 202,617,800 | 38.83x | 38.83x |
 
-Grey market premium: **₹55** (+43.3%) via ipowatch
+Grey market premium: **₹62** (+48.8%) via ipowatch
 
 ## Demand — posterior view
 
@@ -47,52 +47,52 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 1.05x | **2.21x** | 1.82x – 2.68x | 96% |
-| NII | 2.74x | **14.81x** | 11.16x – 19.65x | 91% |
-| QIB | 0.66x | **7.30x** | 5.10x – 10.44x | 86% |
-| RETAIL | 4.92x | **11.49x** | 9.61x – 13.75x | 96% |
-| bNII | 2.16x | **15.30x** | 11.24x – 20.82x | 90% |
-| sNII | 3.89x | **16.04x** | 12.38x – 20.77x | 92% |
+| EMPLOYEE | 7.31x | **7.31x** | 7.31x – 8.82x | 96% |
+| NII | 39.36x | **39.36x** | 39.36x – 49.31x | 94% |
+| QIB | 1.08x | **3.55x** | 2.74x – 4.60x | 92% |
+| RETAIL | 30.36x | **30.36x** | 30.36x – 30.98x | 96% |
+| bNII | 39.63x | **39.63x** | 39.63x – 50.18x | 94% |
+| sNII | 38.83x | **38.83x** | 38.83x – 48.14x | 95% |
 
-_Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — demand earns influence as the book fills._
+_Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+28.7%**
-- Likely range: +8.2% to +49.3%
-- Probability of a positive listing: **92%**
+- Central estimate: **+31.8%**
+- Likely range: +10.4% to +53.2%
+- Probability of a positive listing: **93%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,986 | lottery | 16.1% | 19 |
-| RETAIL | 13 | ₹194,818 | lottery | 16.1% | 19 |
-| sNII | 14 | ₹209,804 | lottery | 87.3% | 103 |
+| RETAIL | 1 | ₹14,986 | lottery | 6.4% | 8 |
+| RETAIL | 13 | ₹194,818 | lottery | 6.4% | 8 |
+| sNII | 14 | ₹209,804 | lottery | 36.1% | 43 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 31h 48m to the UPI mandate cut-off
+- Phase: **final_day_morning**, 13h 57m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-15T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 31h 48m
+  - time to cut-off: 13h 57m
 
 ## Why it scores where it does
 
-- heavy retail demand (11.5x) - allotment will be a lottery
-- strong grey market premium (+43.3%)
+- heavy retail demand (30.4x) - allotment will be a lottery
+- strong grey market premium (+48.8%)
 - GMP firming into close
 - anchor book could not be read from the RHP
 - offer priced close to recent insider cost (1.28x)
-- recent IPOs listed +7.9% on average
+- recent IPOs listed +7.6% on average
 
 ## Risks
 
 - loss-making at the latest reported year
 
 ---
-*Generated 14 Dec 2026 09:13 by IPO Radar. Analysis only — not investment advice.*
+*Generated 15 Dec 2026 03:04 by IPO Radar. Analysis only — not investment advice.*

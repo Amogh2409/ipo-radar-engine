@@ -23,7 +23,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹0** (—) via ipowatch
+Grey market premium: **₹200** (—) via ipowatch
 
 ## Demand — posterior view
 
@@ -52,19 +52,19 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 199h 46m to the UPI mandate cut-off
+- Phase: **pre_open**, 181h 55m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-22T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 199h 46m
+  - time to cut-off: 181h 55m
 
 ## Why it scores where it does
 
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.9% on average
+- recent IPOs listed +7.6% on average
 
 ---
-*Generated 14 Dec 2026 09:13 by IPO Radar. Analysis only — not investment advice.*
+*Generated 15 Dec 2026 03:04 by IPO Radar. Analysis only — not investment advice.*

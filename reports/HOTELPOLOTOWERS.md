@@ -1,6 +1,6 @@
 # Hotel Polo Towers Ltd. (HOTELPOLOTOWERS)
 
-**AVOID** · score **49/100** · confidence 28%
+**AVOID** · score **49/100** · confidence 36%
 
 ## Issue
 
@@ -23,7 +23,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹0** (—) via ipowatch
+Grey market premium: **₹0** (+0.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -41,9 +41,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+22.9%**
-- Likely range: -4.7% to +50.5%
-- Probability of a positive listing: **80%**
+- Central estimate: **+8.0%**
+- Likely range: -9.2% to +25.2%
+- Probability of a positive listing: **68%**
 
 ## Allotment odds
 
@@ -60,9 +60,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 ## Why it scores where it does
 
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
+- grey market flat or negative
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.9% on average
+- recent IPOs listed +7.6% on average
 
 ---
-*Generated 14 Dec 2026 09:13 by IPO Radar. Analysis only — not investment advice.*
+*Generated 15 Dec 2026 03:04 by IPO Radar. Analysis only — not investment advice.*
