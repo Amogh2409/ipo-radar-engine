@@ -29,7 +29,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹17** (+2.1%) via ipowatch
+Grey market premium: **₹24** (+2.9%) via ipowatch
 
 ## Demand — posterior view
 
@@ -47,28 +47,28 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+9.6%**
-- Likely range: -8.7% to +28.0%
+- Central estimate: **+10.1%**
+- Likely range: -8.6% to +28.7%
 - Probability of a positive listing: **70%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,742 | lottery | 19.6% | 4 |
-| RETAIL | 13 | ₹191,646 | lottery | 19.6% | 4 |
+| RETAIL | 1 | ₹14,742 | lottery | 20.0% | 4 |
+| RETAIL | 13 | ₹191,646 | lottery | 20.0% | 4 |
 | sNII | 14 | ₹206,388 | lottery | 72.2% | 13 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **pre_open**, 157h 55m to the UPI mandate cut-off
+- Phase: **pre_open**, 145h 29m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 157h 55m
+  - time to cut-off: 145h 29m
 
 ## Why it scores where it does
 
@@ -86,4 +86,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (16.8%) only just clears Cost of Equity (14.2%) - thin economic spread
 
 ---
-*Generated 15 Dec 2026 03:04 by IPO Radar. Analysis only — not investment advice.*
+*Generated 15 Dec 2026 15:31 by IPO Radar. Analysis only — not investment advice.*

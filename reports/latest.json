@@ -1,7 +1,7 @@
 [
   {
     "symbol": "SVATANTRA",
-    "ts": "2026-12-15T03:04:14",
+    "ts": "2026-12-15T15:30:23",
     "score": 66.7,
     "grade": "APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -193,13 +193,13 @@
       "symbol": "SVATANTRA",
       "name": "Svatantra Microfin Limited",
       "clock": {
-        "now_ist": "2026-12-15T03:04:14+05:30",
+        "now_ist": "2026-12-15T15:30:23+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-18T17:00+05:30",
         "submit_by": "2026-12-18T16:00+05:30",
         "mandate_by": "2026-12-18T16:40+05:30",
-        "countdown": "85h 55m",
+        "countdown": "73h 29m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -215,7 +215,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 85h 55m"
+          "time to cut-off: 73h 29m"
         ]
       },
       "alerts": [],
@@ -263,7 +263,238 @@
     },
     "regime": {
       "recent_listing_avg_pct": 7.6,
-      "recent_listing_n": 32
+      "recent_listing_n": 34
+    },
+    "anchors": {
+      "total": 0,
+      "compounders": [],
+      "flippers": [],
+      "neutral": [],
+      "compounder_ratio": 0.0,
+      "flipper_ratio": 0.0,
+      "quality_score": 50.0,
+      "overhang_risk": "UNKNOWN",
+      "flags": [
+        "anchor book could not be read from the RHP"
+      ],
+      "dropped": 0,
+      "day30": {}
+    },
+    "veto": {}
+  },
+  {
+    "symbol": "DASRA",
+    "ts": "2026-12-15T15:29:50",
+    "score": 61.8,
+    "grade": "APPLY",
+    "stance_listing": "apply for listing gains - attractive risk/reward",
+    "stance_longterm": "average - no strong long-term case",
+    "confidence": 0.36,
+    "factors": {
+      "valuation": 45.0,
+      "financials": 77.0,
+      "demand": 68.0,
+      "gmp": 73.7,
+      "structure": 55.0,
+      "regime": 58.8,
+      "qualitative": 50.0
+    },
+    "reasons": [
+      "RoNW 42.8% - strong returns on capital",
+      "High-Spread Compounder: RoNW (42.8%) exceeds Cost of Equity (12.3%) by 30.5pp",
+      "institutional book strong at 12.9x projected QIB",
+      "demand still early (22% of the bid window elapsed) - projections are indicative only",
+      "anchor book could not be read from the RHP",
+      "recent IPOs listed +7.6% on average"
+    ],
+    "risks": [],
+    "expected_listing_gain_pct": 18.3,
+    "listing_gain_range": [
+      -6.1,
+      42.7
+    ],
+    "p_positive_listing": 0.773,
+    "allotment": {},
+    "projected_subscription": {
+      "QIB": 12.93,
+      "NII": 16.16,
+      "sNII": 19.39,
+      "bNII": 14.54,
+      "RETAIL": 6.46
+    },
+    "llm": {},
+    "posteriors": {
+      "QIB": {
+        "category": "QIB",
+        "median": 12.93,
+        "mean": 36.99,
+        "p10": 2.02,
+        "p90": 82.9,
+        "ci80": [
+          2.02,
+          82.9
+        ],
+        "log_sd": 1.45,
+        "confidence": 0.192,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 12.93,
+        "drivers": {
+          "size_small": 0.48,
+          "prior_only": 1.0
+        }
+      },
+      "NII": {
+        "category": "NII",
+        "median": 16.16,
+        "mean": 49.78,
+        "p10": 2.36,
+        "p90": 110.49,
+        "ci80": [
+          2.36,
+          110.49
+        ],
+        "log_sd": 1.5,
+        "confidence": 0.182,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 16.16,
+        "drivers": {
+          "size_small": 0.48,
+          "prior_only": 1.0
+        }
+      },
+      "sNII": {
+        "category": "sNII",
+        "median": 19.39,
+        "mean": 59.73,
+        "p10": 2.84,
+        "p90": 132.59,
+        "ci80": [
+          2.84,
+          132.59
+        ],
+        "log_sd": 1.5,
+        "confidence": 0.182,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 19.39,
+        "drivers": {
+          "size_small": 0.48,
+          "prior_only": 1.0
+        }
+      },
+      "bNII": {
+        "category": "bNII",
+        "median": 14.54,
+        "mean": 48.35,
+        "p10": 2.0,
+        "p90": 106.02,
+        "ci80": [
+          2.0,
+          106.02
+        ],
+        "log_sd": 1.55,
+        "confidence": 0.172,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 14.54,
+        "drivers": {
+          "size_small": 0.48,
+          "prior_only": 1.0
+        }
+      },
+      "RETAIL": {
+        "category": "RETAIL",
+        "median": 6.46,
+        "mean": 11.22,
+        "p10": 1.68,
+        "p90": 24.83,
+        "ci80": [
+          1.68,
+          24.83
+        ],
+        "log_sd": 1.05,
+        "confidence": 0.312,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 6.46,
+        "drivers": {
+          "size_small": 0.48,
+          "prior_only": 1.0
+        }
+      }
+    },
+    "guardrails": {},
+    "tday": {
+      "symbol": "DASRA",
+      "name": "Dasra Healthcare Limited",
+      "clock": {
+        "now_ist": "2026-12-15T15:29:50+05:30",
+        "phase": "early",
+        "is_final_day": false,
+        "cutoff_at": "2026-12-17T17:00+05:30",
+        "submit_by": "2026-12-17T16:00+05:30",
+        "mandate_by": "2026-12-17T16:40+05:30",
+        "countdown": "49h 30m",
+        "source": "NSE issue circular"
+      },
+      "spikes": {},
+      "advice": {
+        "action": "WAIT",
+        "category": null,
+        "lots": null,
+        "shares": null,
+        "capital": null,
+        "bid_price_instruction": "",
+        "p_allot": null,
+        "expected_profit": null,
+        "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 17 Dec 17:00 IST.",
+        "rationale": [
+          "QIB demand lands late - the book is not yet informative enough to commit against",
+          "time to cut-off: 49h 30m"
+        ]
+      },
+      "alerts": [],
+      "max_level": "INFO"
+    },
+    "weights_used": {
+      "demand": 10.1,
+      "valuation": 22.7,
+      "financials": 25.2
+    },
+    "valuation": {
+      "sector_key": "healthcare",
+      "capital_intensity": 0.55,
+      "ev_status": "missing EPS or PAT",
+      "pe": null,
+      "pb": 4.19,
+      "ronw_pct": 42.77,
+      "loss_making": false,
+      "eps_cagr_pct": null,
+      "benchmark_pe": 34.0,
+      "benchmark_source": "sector heuristic",
+      "pe_vs_benchmark": null,
+      "pb_implied_pe": 9.8,
+      "pe_score": 45.0,
+      "ev_weight": 0.0,
+      "valuation_basis": "P/E only - EV/EBITDA unavailable (missing EPS or PAT)",
+      "valuation_score": 45.0,
+      "valuation_score_raw": 45.0,
+      "risk_free_pct": 6.75,
+      "beta": 0.85,
+      "risk_free_source": "fallback assumption",
+      "cash_conversion_status": "CFO not disclosed in parsed sections",
+      "cost_of_equity_pct": 12.27,
+      "eva_spread_pct": 30.5,
+      "eva_verdict": "high-spread compounder",
+      "eva_flag": "High-Spread Compounder: RoNW (42.8%) exceeds Cost of Equity (12.3%) by 30.5pp",
+      "quality_score": 77.0,
+      "quality_score_raw": 77.0
+    },
+    "regime": {
+      "recent_listing_avg_pct": 7.6,
+      "recent_listing_n": 34
     },
     "anchors": {
       "total": 0,
@@ -284,8 +515,8 @@
   },
   {
     "symbol": "ADD",
-    "ts": "2026-12-15T03:03:34",
-    "score": 58.2,
+    "ts": "2026-12-15T15:29:39",
+    "score": 58.5,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - moderate upside",
     "stance_longterm": "average - no strong long-term case",
@@ -431,13 +662,13 @@
       "symbol": "ADD",
       "name": "Alps Digital Devices Limited",
       "clock": {
-        "now_ist": "2026-12-15T03:03:34+05:30",
+        "now_ist": "2026-12-15T15:29:39+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-17T17:00+05:30",
         "submit_by": "2026-12-17T16:00+05:30",
         "mandate_by": "2026-12-17T16:40+05:30",
-        "countdown": "61h 56m",
+        "countdown": "49h 30m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -453,16 +684,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 17 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 61h 56m"
+          "time to cut-off: 49h 30m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 5.0,
-      "valuation": 25.1,
-      "financials": 27.9
+      "demand": 10.1,
+      "valuation": 22.7,
+      "financials": 25.2
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -495,239 +726,7 @@
     },
     "regime": {
       "recent_listing_avg_pct": 7.6,
-      "recent_listing_n": 32
-    },
-    "anchors": {
-      "total": 0,
-      "compounders": [],
-      "flippers": [],
-      "neutral": [],
-      "compounder_ratio": 0.0,
-      "flipper_ratio": 0.0,
-      "quality_score": 50.0,
-      "overhang_risk": "UNKNOWN",
-      "flags": [
-        "anchor book could not be read from the RHP"
-      ],
-      "dropped": 0,
-      "day30": {}
-    },
-    "veto": {}
-  },
-  {
-    "symbol": "DASRA",
-    "ts": "2026-12-15T03:03:43",
-    "score": 58.2,
-    "grade": "NEUTRAL",
-    "stance_listing": "apply for listing gains - moderate upside",
-    "stance_longterm": "average - no strong long-term case",
-    "confidence": 0.36,
-    "factors": {
-      "valuation": 45.0,
-      "financials": 77.0,
-      "demand": 68.0,
-      "gmp": 50.0,
-      "structure": 55.0,
-      "regime": 58.8,
-      "qualitative": 50.0
-    },
-    "reasons": [
-      "RoNW 42.8% - strong returns on capital",
-      "High-Spread Compounder: RoNW (42.8%) exceeds Cost of Equity (12.3%) by 30.5pp",
-      "institutional book strong at 12.9x projected QIB",
-      "demand still early (22% of the bid window elapsed) - projections are indicative only",
-      "grey market flat or negative",
-      "anchor book could not be read from the RHP",
-      "recent IPOs listed +7.6% on average"
-    ],
-    "risks": [],
-    "expected_listing_gain_pct": 11.8,
-    "listing_gain_range": [
-      -8.1,
-      31.6
-    ],
-    "p_positive_listing": 0.723,
-    "allotment": {},
-    "projected_subscription": {
-      "QIB": 12.93,
-      "NII": 16.16,
-      "sNII": 19.39,
-      "bNII": 14.54,
-      "RETAIL": 6.46
-    },
-    "llm": {},
-    "posteriors": {
-      "QIB": {
-        "category": "QIB",
-        "median": 12.93,
-        "mean": 36.99,
-        "p10": 2.02,
-        "p90": 82.9,
-        "ci80": [
-          2.02,
-          82.9
-        ],
-        "log_sd": 1.45,
-        "confidence": 0.192,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 12.93,
-        "drivers": {
-          "size_small": 0.48,
-          "prior_only": 1.0
-        }
-      },
-      "NII": {
-        "category": "NII",
-        "median": 16.16,
-        "mean": 49.78,
-        "p10": 2.36,
-        "p90": 110.49,
-        "ci80": [
-          2.36,
-          110.49
-        ],
-        "log_sd": 1.5,
-        "confidence": 0.182,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 16.16,
-        "drivers": {
-          "size_small": 0.48,
-          "prior_only": 1.0
-        }
-      },
-      "sNII": {
-        "category": "sNII",
-        "median": 19.39,
-        "mean": 59.73,
-        "p10": 2.84,
-        "p90": 132.59,
-        "ci80": [
-          2.84,
-          132.59
-        ],
-        "log_sd": 1.5,
-        "confidence": 0.182,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 19.39,
-        "drivers": {
-          "size_small": 0.48,
-          "prior_only": 1.0
-        }
-      },
-      "bNII": {
-        "category": "bNII",
-        "median": 14.54,
-        "mean": 48.35,
-        "p10": 2.0,
-        "p90": 106.02,
-        "ci80": [
-          2.0,
-          106.02
-        ],
-        "log_sd": 1.55,
-        "confidence": 0.172,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 14.54,
-        "drivers": {
-          "size_small": 0.48,
-          "prior_only": 1.0
-        }
-      },
-      "RETAIL": {
-        "category": "RETAIL",
-        "median": 6.46,
-        "mean": 11.22,
-        "p10": 1.68,
-        "p90": 24.83,
-        "ci80": [
-          1.68,
-          24.83
-        ],
-        "log_sd": 1.05,
-        "confidence": 0.312,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 6.46,
-        "drivers": {
-          "size_small": 0.48,
-          "prior_only": 1.0
-        }
-      }
-    },
-    "guardrails": {},
-    "tday": {
-      "symbol": "DASRA",
-      "name": "Dasra Healthcare Limited",
-      "clock": {
-        "now_ist": "2026-12-15T03:03:43+05:30",
-        "phase": "early",
-        "is_final_day": false,
-        "cutoff_at": "2026-12-17T17:00+05:30",
-        "submit_by": "2026-12-17T16:00+05:30",
-        "mandate_by": "2026-12-17T16:40+05:30",
-        "countdown": "61h 56m",
-        "source": "NSE issue circular"
-      },
-      "spikes": {},
-      "advice": {
-        "action": "WAIT",
-        "category": null,
-        "lots": null,
-        "shares": null,
-        "capital": null,
-        "bid_price_instruction": "",
-        "p_allot": null,
-        "expected_profit": null,
-        "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 17 Dec 17:00 IST.",
-        "rationale": [
-          "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 61h 56m"
-        ]
-      },
-      "alerts": [],
-      "max_level": "INFO"
-    },
-    "weights_used": {
-      "demand": 5.0,
-      "valuation": 25.1,
-      "financials": 27.9
-    },
-    "valuation": {
-      "sector_key": "healthcare",
-      "capital_intensity": 0.55,
-      "ev_status": "missing EPS or PAT",
-      "pe": null,
-      "pb": 4.19,
-      "ronw_pct": 42.77,
-      "loss_making": false,
-      "eps_cagr_pct": null,
-      "benchmark_pe": 34.0,
-      "benchmark_source": "sector heuristic",
-      "pe_vs_benchmark": null,
-      "pb_implied_pe": 9.8,
-      "pe_score": 45.0,
-      "ev_weight": 0.0,
-      "valuation_basis": "P/E only - EV/EBITDA unavailable (missing EPS or PAT)",
-      "valuation_score": 45.0,
-      "valuation_score_raw": 45.0,
-      "risk_free_pct": 6.75,
-      "beta": 0.85,
-      "risk_free_source": "fallback assumption",
-      "cash_conversion_status": "CFO not disclosed in parsed sections",
-      "cost_of_equity_pct": 12.27,
-      "eva_spread_pct": 30.5,
-      "eva_verdict": "high-spread compounder",
-      "eva_flag": "High-Spread Compounder: RoNW (42.8%) exceeds Cost of Equity (12.3%) by 30.5pp",
-      "quality_score": 77.0,
-      "quality_score_raw": 77.0
-    },
-    "regime": {
-      "recent_listing_avg_pct": 7.6,
-      "recent_listing_n": 32
+      "recent_listing_n": 34
     },
     "anchors": {
       "total": 0,
@@ -748,8 +747,8 @@
   },
   {
     "symbol": "ATOMBERG",
-    "ts": "2026-12-15T03:02:46",
-    "score": 52.8,
+    "ts": "2026-12-15T15:28:41",
+    "score": 57.3,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
     "stance_longterm": "weak fundamentals - not a hold",
@@ -757,15 +756,16 @@
     "factors": {
       "valuation": 20.0,
       "financials": 5.0,
-      "demand": 81.7,
+      "demand": 93.9,
       "gmp": 100,
       "structure": 63.0,
       "regime": 58.8,
       "qualitative": 50.0
     },
     "reasons": [
-      "heavy retail demand (30.4x) - allotment will be a lottery",
-      "strong grey market premium (+48.8%)",
+      "institutional book strong at 127.5x projected QIB",
+      "heavy retail demand (73.8x) - allotment will be a lottery",
+      "strong grey market premium (+40.9%)",
       "GMP firming into close",
       "anchor book could not be read from the RHP",
       "offer priced close to recent insider cost (1.28x)",
@@ -774,196 +774,196 @@
     "risks": [
       "loss-making at the latest reported year"
     ],
-    "expected_listing_gain_pct": 31.8,
+    "expected_listing_gain_pct": 38.6,
     "listing_gain_range": [
-      10.4,
-      53.2
+      14.6,
+      62.7
     ],
-    "p_positive_listing": 0.932,
+    "p_positive_listing": 0.946,
     "allotment": {
       "RETAIL:1": {
         "category": "RETAIL",
-        "subscription_x": 30.361705161379593,
+        "subscription_x": 73.80165662887273,
         "lots_applied": 1,
         "ticket_value": 14986.0,
-        "p_single": 0.06390276851761045,
-        "expected_lots": 0.06390276851761045,
-        "p_any_multi": 0.06390276851761045,
-        "expected_lots_multi": 0.06390276851761045,
+        "p_single": 0.02642190308210401,
+        "expected_lots": 0.02642190308210401,
+        "p_any_multi": 0.026421903082104015,
+        "expected_lots_multi": 0.02642190308210401,
         "mechanism": "lottery",
         "max_allottees": 88439.7627118644,
-        "est_applications": 1383973.8835022773,
-        "note": "lottery for 1 lot; ~1.94 mean lots/application against 30.36x"
+        "est_applications": 3347213.954916295,
+        "note": "lottery for 1 lot; ~1.95 mean lots/application against 73.80x"
       },
       "RETAIL:13": {
         "category": "RETAIL",
-        "subscription_x": 30.361705161379593,
+        "subscription_x": 73.80165662887273,
         "lots_applied": 13,
         "ticket_value": 194818.0,
-        "p_single": 0.06390276851761045,
-        "expected_lots": 0.06390276851761045,
-        "p_any_multi": 0.06390276851761045,
-        "expected_lots_multi": 0.06390276851761045,
+        "p_single": 0.02642190308210401,
+        "expected_lots": 0.02642190308210401,
+        "p_any_multi": 0.026421903082104015,
+        "expected_lots_multi": 0.02642190308210401,
         "mechanism": "lottery",
         "max_allottees": 88439.7627118644,
-        "est_applications": 1383973.8835022773,
-        "note": "lottery for 1 lot; ~1.94 mean lots/application against 30.36x"
+        "est_applications": 3347213.954916295,
+        "note": "lottery for 1 lot; ~1.95 mean lots/application against 73.80x"
       },
       "sNII:14": {
         "category": "sNII",
-        "subscription_x": 38.83094995617049,
+        "subscription_x": 111.59455540551781,
         "lots_applied": 14,
         "ticket_value": 209804.0,
-        "p_single": 0.36053714925342195,
-        "expected_lots": 0.36053714925342195,
-        "p_any_multi": 0.36053714925342195,
-        "expected_lots_multi": 0.36053714925342195,
+        "p_single": 0.12545414916638278,
+        "expected_lots": 0.12545414916638278,
+        "p_any_multi": 0.12545414916638276,
+        "expected_lots_multi": 0.12545414916638278,
         "mechanism": "lottery",
         "max_allottees": 44219.8813559322,
-        "est_applications": 122650.0,
-        "note": "lottery for 1 lot; ~14.00 mean lots/application against 38.83x"
+        "est_applications": 352478.4285714286,
+        "note": "lottery for 1 lot; ~14.00 mean lots/application against 111.59x"
       }
     },
     "projected_subscription": {
-      "EMPLOYEE": 7.31,
-      "NII": 39.36,
-      "QIB": 3.55,
-      "RETAIL": 30.36,
-      "bNII": 39.63,
-      "sNII": 38.83
+      "EMPLOYEE": 20.8,
+      "NII": 141.85,
+      "QIB": 127.52,
+      "RETAIL": 73.8,
+      "bNII": 156.97,
+      "sNII": 111.59
     },
     "llm": {},
     "posteriors": {
       "EMPLOYEE": {
         "category": "EMPLOYEE",
-        "median": 7.31,
-        "mean": 7.39,
-        "p10": 7.31,
-        "p90": 8.82,
+        "median": 20.8,
+        "mean": 21.01,
+        "p10": 20.8,
+        "p90": 24.86,
         "ci80": [
-          7.31,
-          8.82
+          20.8,
+          24.86
         ],
-        "log_sd": 0.147,
-        "confidence": 0.959,
-        "observed": 7.31,
-        "n_updates": 8,
+        "log_sd": 0.139,
+        "confidence": 0.963,
+        "observed": 20.8,
+        "n_updates": 9,
         "prior_median": 5.5,
         "drivers": {
           "size_mid": 0.0,
           "day1_retail": 4.916,
           "momentum_adj": 1.013,
-          "velocity_proj": 8.68
+          "velocity_proj": 21.86
         }
       },
       "NII": {
         "category": "NII",
-        "median": 39.36,
-        "mean": 39.98,
-        "p10": 39.36,
-        "p90": 49.31,
+        "median": 141.85,
+        "mean": 143.43,
+        "p10": 141.85,
+        "p90": 171.72,
         "ci80": [
-          39.36,
-          49.31
+          141.85,
+          171.72
         ],
-        "log_sd": 0.176,
-        "confidence": 0.942,
-        "observed": 39.36,
-        "n_updates": 8,
+        "log_sd": 0.149,
+        "confidence": 0.957,
+        "observed": 141.85,
+        "n_updates": 9,
         "prior_median": 27.52,
         "drivers": {
           "size_mid": 0.0,
           "day1_retail": 4.916,
           "momentum_adj": 1.013,
-          "velocity_proj": 47.39
+          "velocity_proj": 149.31
         }
       },
       "QIB": {
         "category": "QIB",
-        "median": 3.55,
-        "mean": 3.62,
-        "p10": 2.74,
-        "p90": 4.6,
+        "median": 127.52,
+        "mean": 129.11,
+        "p10": 127.52,
+        "p90": 156.02,
         "ci80": [
-          2.74,
-          4.6
+          127.52,
+          156.02
         ],
-        "log_sd": 0.202,
-        "confidence": 0.925,
-        "observed": 1.08,
-        "n_updates": 8,
+        "log_sd": 0.157,
+        "confidence": 0.953,
+        "observed": 127.52,
+        "n_updates": 9,
         "prior_median": 22.02,
         "drivers": {
           "size_mid": 0.0,
           "day1_retail": 4.916,
           "momentum_adj": 1.013,
-          "velocity_proj": 1.17
+          "velocity_proj": 134.33
         }
       },
       "RETAIL": {
         "category": "RETAIL",
-        "median": 30.36,
-        "mean": 30.36,
-        "p10": 30.36,
-        "p90": 30.98,
+        "median": 73.8,
+        "mean": 73.8,
+        "p10": 73.8,
+        "p90": 74.83,
         "ci80": [
-          30.36,
-          30.98
+          73.8,
+          74.83
         ],
-        "log_sd": 0.142,
-        "confidence": 0.961,
-        "observed": 30.36,
-        "n_updates": 8,
+        "log_sd": 0.138,
+        "confidence": 0.964,
+        "observed": 73.8,
+        "n_updates": 9,
         "prior_median": 15.43,
         "drivers": {
           "size_mid": 0.0,
           "day1_retail": 4.916,
           "momentum_adj": 1.35,
-          "velocity_proj": 35.94
+          "velocity_proj": 77.5
         }
       },
       "bNII": {
         "category": "bNII",
-        "median": 39.63,
-        "mean": 40.31,
-        "p10": 39.63,
-        "p90": 50.18,
+        "median": 156.97,
+        "mean": 158.79,
+        "p10": 156.97,
+        "p90": 190.71,
         "ci80": [
-          39.63,
-          50.18
+          156.97,
+          190.71
         ],
-        "log_sd": 0.184,
-        "confidence": 0.936,
-        "observed": 39.63,
-        "n_updates": 8,
+        "log_sd": 0.152,
+        "confidence": 0.956,
+        "observed": 156.97,
+        "n_updates": 9,
         "prior_median": 24.77,
         "drivers": {
           "size_mid": 0.0,
           "day1_retail": 4.916,
           "momentum_adj": 1.013,
-          "velocity_proj": 47.85
+          "velocity_proj": 165.28
         }
       },
       "sNII": {
         "category": "sNII",
-        "median": 38.83,
-        "mean": 39.38,
-        "p10": 38.83,
-        "p90": 48.14,
+        "median": 111.59,
+        "mean": 112.8,
+        "p10": 111.59,
+        "p90": 134.63,
         "ci80": [
-          38.83,
-          48.14
+          111.59,
+          134.63
         ],
-        "log_sd": 0.168,
-        "confidence": 0.947,
-        "observed": 38.83,
-        "n_updates": 8,
+        "log_sd": 0.146,
+        "confidence": 0.959,
+        "observed": 111.59,
+        "n_updates": 9,
         "prior_median": 33.03,
         "drivers": {
           "size_mid": 0.0,
           "day1_retail": 4.916,
           "momentum_adj": 1.013,
-          "velocity_proj": 46.49
+          "velocity_proj": 117.37
         }
       }
     },
@@ -972,18 +972,18 @@
       "symbol": "ATOMBERG",
       "name": "Atomberg Technologies Ltd.",
       "clock": {
-        "now_ist": "2026-12-15T03:02:46+05:30",
-        "phase": "final_day_morning",
+        "now_ist": "2026-12-15T15:28:41+05:30",
+        "phase": "decision_window",
         "is_final_day": true,
         "cutoff_at": "2026-12-15T17:00+05:30",
         "submit_by": "2026-12-15T16:00+05:30",
         "mandate_by": "2026-12-15T16:40+05:30",
-        "countdown": "13h 57m",
+        "countdown": "1h 31m",
         "source": "NSE issue circular"
       },
       "spikes": {},
       "advice": {
-        "action": "WAIT",
+        "action": "AVOID",
         "category": null,
         "lots": null,
         "shares": null,
@@ -991,25 +991,24 @@
         "bid_price_instruction": "",
         "p_allot": null,
         "expected_profit": null,
-        "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.",
+        "deadline_text": "Cut-off 17:00 IST",
         "rationale": [
-          "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 13h 57m"
+          "composite score 57 is below 61"
         ]
       },
       "alerts": [
         {
-          "level": "WATCH",
-          "kind": "final_day",
-          "message": "ATOMBERG: closes today, 13h 57m to cut-off"
+          "level": "HIGH",
+          "kind": "window",
+          "message": "ATOMBERG: decision window open, 1h 31m to cut-off"
         }
       ],
-      "max_level": "WATCH"
+      "max_level": "HIGH"
     },
     "weights_used": {
-      "demand": 22.9,
-      "valuation": 16.6,
-      "financials": 18.5
+      "demand": 25.0,
+      "valuation": 15.6,
+      "financials": 17.4
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -1044,7 +1043,549 @@
     },
     "regime": {
       "recent_listing_avg_pct": 7.6,
-      "recent_listing_n": 32
+      "recent_listing_n": 34
+    },
+    "anchors": {
+      "total": 0,
+      "compounders": [],
+      "flippers": [],
+      "neutral": [],
+      "compounder_ratio": 0.0,
+      "flipper_ratio": 0.0,
+      "quality_score": 50.0,
+      "overhang_risk": "UNKNOWN",
+      "flags": [
+        "anchor book could not be read from the RHP"
+      ],
+      "dropped": 0,
+      "day30": {}
+    },
+    "veto": {}
+  },
+  {
+    "symbol": "ANJALILABTECH",
+    "ts": "2026-12-15T15:31:18",
+    "score": 56.1,
+    "grade": "NEUTRAL",
+    "stance_listing": "apply for listing gains - attractive risk/reward",
+    "stance_longterm": "average - no strong long-term case",
+    "confidence": 0.36,
+    "factors": {
+      "valuation": 45.0,
+      "financials": 45.0,
+      "demand": 64.7,
+      "gmp": 100,
+      "structure": 55.0,
+      "regime": 58.8,
+      "qualitative": 50.0
+    },
+    "reasons": [
+      "demand still early (22% of the bid window elapsed) - projections are indicative only",
+      "strong grey market premium (+39.0%)",
+      "GMP firming into close",
+      "anchor book could not be read from the RHP",
+      "recent IPOs listed +7.6% on average"
+    ],
+    "risks": [],
+    "expected_listing_gain_pct": 27.8,
+    "listing_gain_range": [
+      -3.3,
+      58.8
+    ],
+    "p_positive_listing": 0.815,
+    "allotment": {},
+    "projected_subscription": {
+      "QIB": 8.0,
+      "NII": 10.0,
+      "sNII": 12.0,
+      "bNII": 9.0,
+      "RETAIL": 4.0
+    },
+    "llm": {},
+    "posteriors": {
+      "QIB": {
+        "category": "QIB",
+        "median": 8.0,
+        "mean": 22.89,
+        "p10": 1.25,
+        "p90": 51.3,
+        "ci80": [
+          1.25,
+          51.3
+        ],
+        "log_sd": 1.45,
+        "confidence": 0.192,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 8.0,
+        "drivers": {
+          "size_unknown": 0.0,
+          "prior_only": 1.0
+        }
+      },
+      "NII": {
+        "category": "NII",
+        "median": 10.0,
+        "mean": 30.8,
+        "p10": 1.46,
+        "p90": 68.37,
+        "ci80": [
+          1.46,
+          68.37
+        ],
+        "log_sd": 1.5,
+        "confidence": 0.182,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 10.0,
+        "drivers": {
+          "size_unknown": 0.0,
+          "prior_only": 1.0
+        }
+      },
+      "sNII": {
+        "category": "sNII",
+        "median": 12.0,
+        "mean": 36.96,
+        "p10": 1.76,
+        "p90": 82.04,
+        "ci80": [
+          1.76,
+          82.04
+        ],
+        "log_sd": 1.5,
+        "confidence": 0.182,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 12.0,
+        "drivers": {
+          "size_unknown": 0.0,
+          "prior_only": 1.0
+        }
+      },
+      "bNII": {
+        "category": "bNII",
+        "median": 9.0,
+        "mean": 29.92,
+        "p10": 1.23,
+        "p90": 65.6,
+        "ci80": [
+          1.23,
+          65.6
+        ],
+        "log_sd": 1.55,
+        "confidence": 0.172,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 9.0,
+        "drivers": {
+          "size_unknown": 0.0,
+          "prior_only": 1.0
+        }
+      },
+      "RETAIL": {
+        "category": "RETAIL",
+        "median": 4.0,
+        "mean": 6.94,
+        "p10": 1.04,
+        "p90": 15.36,
+        "ci80": [
+          1.04,
+          15.36
+        ],
+        "log_sd": 1.05,
+        "confidence": 0.312,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 4.0,
+        "drivers": {
+          "size_unknown": 0.0,
+          "prior_only": 1.0
+        }
+      }
+    },
+    "guardrails": {},
+    "tday": {
+      "symbol": "ANJALILABTECH",
+      "name": "Anjali Labtech Ltd.",
+      "clock": {
+        "now_ist": "2026-12-15T15:31:18+05:30",
+        "phase": "pre_open",
+        "is_final_day": false,
+        "cutoff_at": "2026-12-22T17:00+05:30",
+        "submit_by": "2026-12-22T16:00+05:30",
+        "mandate_by": "2026-12-22T16:40+05:30",
+        "countdown": "169h 28m",
+        "source": "close date + 17:00 IST"
+      },
+      "spikes": {},
+      "advice": {
+        "action": "WAIT",
+        "category": null,
+        "lots": null,
+        "shares": null,
+        "capital": null,
+        "bid_price_instruction": "",
+        "p_allot": null,
+        "expected_profit": null,
+        "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.",
+        "rationale": [
+          "QIB demand lands late - the book is not yet informative enough to commit against",
+          "time to cut-off: 169h 28m"
+        ]
+      },
+      "alerts": [],
+      "max_level": "INFO"
+    },
+    "weights_used": {
+      "demand": 5.0,
+      "valuation": 25.1,
+      "financials": 27.9
+    },
+    "valuation": {
+      "sector_key": "unclassified",
+      "capital_intensity": 0.45,
+      "ev_status": "missing EPS or PAT",
+      "pe": null,
+      "pb": null,
+      "ronw_pct": null,
+      "loss_making": false,
+      "eps_cagr_pct": null,
+      "benchmark_pe": 24.0,
+      "benchmark_source": "sector heuristic",
+      "pe_vs_benchmark": null,
+      "pe_score": 45.0,
+      "ev_weight": 0.0,
+      "valuation_basis": "P/E only - EV/EBITDA unavailable (missing EPS or PAT)",
+      "valuation_score": 45.0,
+      "valuation_score_raw": 45.0,
+      "risk_free_pct": 6.75,
+      "beta": 1.07,
+      "risk_free_source": "fallback assumption",
+      "cash_conversion_status": "CFO not disclosed in parsed sections",
+      "cost_of_equity_pct": 13.74,
+      "eva_verdict": "unknown",
+      "eva_note": "RoNW not available - EVA gate not applied",
+      "quality_score": 45.0,
+      "quality_score_raw": 45.0
+    },
+    "regime": {
+      "recent_listing_avg_pct": 7.6,
+      "recent_listing_n": 34
+    },
+    "anchors": {
+      "total": 0,
+      "compounders": [],
+      "flippers": [],
+      "neutral": [],
+      "compounder_ratio": 0.0,
+      "flipper_ratio": 0.0,
+      "quality_score": 50.0,
+      "overhang_risk": "UNKNOWN",
+      "flags": [
+        "anchor book could not be read from the RHP"
+      ],
+      "dropped": 0,
+      "day30": {}
+    },
+    "veto": {}
+  },
+  {
+    "symbol": "PRISMOYO",
+    "ts": "2026-12-15T15:29:24",
+    "score": 53.1,
+    "grade": "NEUTRAL",
+    "stance_listing": "marginal - only worth it if capital is otherwise idle",
+    "stance_longterm": "average - no strong long-term case",
+    "confidence": 0.55,
+    "factors": {
+      "valuation": 45.0,
+      "financials": 50.0,
+      "demand": 58.8,
+      "gmp": 54.7,
+      "structure": 55.0,
+      "regime": 58.8,
+      "qualitative": 50.0
+    },
+    "reasons": [
+      "anchor book could not be read from the RHP",
+      "recent IPOs listed +7.6% on average"
+    ],
+    "risks": [
+      "RoNW 15.2% - modest returns on capital",
+      "RoNW (15.2%) only just clears Cost of Equity (13.7%) - thin economic spread"
+    ],
+    "expected_listing_gain_pct": 3.7,
+    "listing_gain_range": [
+      -5.2,
+      12.5
+    ],
+    "p_positive_listing": 0.661,
+    "allotment": {
+      "RETAIL:1": {
+        "category": "RETAIL",
+        "subscription_x": 2.355925006098447,
+        "lots_applied": 1,
+        "ticket_value": 14989.0,
+        "p_single": 0.6003302769584536,
+        "expected_lots": 0.6003302769584536,
+        "p_any_multi": 0.6003302769584536,
+        "expected_lots_multi": 0.6003302769584536,
+        "mechanism": "lottery",
+        "max_allottees": 242049.7250650477,
+        "est_applications": 403194.26548229717,
+        "note": "lottery for 1 lot; ~1.41 mean lots/application against 2.36x"
+      },
+      "RETAIL:13": {
+        "category": "RETAIL",
+        "subscription_x": 2.355925006098447,
+        "lots_applied": 13,
+        "ticket_value": 194857.0,
+        "p_single": 0.6003302769584536,
+        "expected_lots": 0.6003302769584536,
+        "p_any_multi": 0.6003302769584536,
+        "expected_lots_multi": 0.6003302769584536,
+        "mechanism": "lottery",
+        "max_allottees": 242049.7250650477,
+        "est_applications": 403194.26548229717,
+        "note": "lottery for 1 lot; ~1.41 mean lots/application against 2.36x"
+      },
+      "sNII:14": {
+        "category": "sNII",
+        "subscription_x": 1.6477936561256192,
+        "lots_applied": 14,
+        "ticket_value": 209846.0,
+        "p_single": 1.0,
+        "expected_lots": 8,
+        "p_any_multi": 1.0,
+        "expected_lots_multi": 8,
+        "mechanism": "proportionate",
+        "max_allottees": 121024.8620988725,
+        "est_applications": 14244.57142857143,
+        "note": "proportionate with 1-lot floor (~8 of 14 lots)"
+      }
+    },
+    "projected_subscription": {
+      "EMPLOYEE": 12.28,
+      "NII": 1.31,
+      "QIB": 2.15,
+      "RETAIL": 2.36,
+      "bNII": 1.15,
+      "sNII": 1.65
+    },
+    "llm": {},
+    "posteriors": {
+      "EMPLOYEE": {
+        "category": "EMPLOYEE",
+        "median": 12.28,
+        "mean": 12.4,
+        "p10": 12.28,
+        "p90": 14.68,
+        "ci80": [
+          12.28,
+          14.68
+        ],
+        "log_sd": 0.139,
+        "confidence": 0.963,
+        "observed": 12.28,
+        "n_updates": 9,
+        "prior_median": 0.91,
+        "drivers": {
+          "size_large": -0.42,
+          "day1_retail": 0.471,
+          "momentum_adj": -0.37,
+          "velocity_proj": 12.78
+        }
+      },
+      "NII": {
+        "category": "NII",
+        "median": 1.31,
+        "mean": 1.33,
+        "p10": 1.31,
+        "p90": 1.59,
+        "ci80": [
+          1.31,
+          1.59
+        ],
+        "log_sd": 0.149,
+        "confidence": 0.957,
+        "observed": 1.31,
+        "n_updates": 9,
+        "prior_median": 4.54,
+        "drivers": {
+          "size_large": -0.42,
+          "day1_retail": 0.471,
+          "momentum_adj": -0.37,
+          "velocity_proj": 1.38
+        }
+      },
+      "QIB": {
+        "category": "QIB",
+        "median": 2.15,
+        "mean": 2.17,
+        "p10": 1.76,
+        "p90": 2.63,
+        "ci80": [
+          1.76,
+          2.63
+        ],
+        "log_sd": 0.157,
+        "confidence": 0.953,
+        "observed": 1.48,
+        "n_updates": 9,
+        "prior_median": 3.63,
+        "drivers": {
+          "size_large": -0.42,
+          "day1_retail": 0.471,
+          "momentum_adj": -0.37,
+          "velocity_proj": 1.53
+        }
+      },
+      "RETAIL": {
+        "category": "RETAIL",
+        "median": 2.36,
+        "mean": 2.36,
+        "p10": 2.36,
+        "p90": 2.39,
+        "ci80": [
+          2.36,
+          2.39
+        ],
+        "log_sd": 0.138,
+        "confidence": 0.964,
+        "observed": 2.36,
+        "n_updates": 9,
+        "prior_median": 1.6,
+        "drivers": {
+          "size_large": -0.42,
+          "day1_retail": 0.471,
+          "momentum_adj": -0.494,
+          "velocity_proj": 2.46
+        }
+      },
+      "bNII": {
+        "category": "bNII",
+        "median": 1.15,
+        "mean": 1.16,
+        "p10": 1.15,
+        "p90": 1.39,
+        "ci80": [
+          1.15,
+          1.39
+        ],
+        "log_sd": 0.152,
+        "confidence": 0.956,
+        "observed": 1.15,
+        "n_updates": 9,
+        "prior_median": 4.08,
+        "drivers": {
+          "size_large": -0.42,
+          "day1_retail": 0.471,
+          "momentum_adj": -0.37,
+          "velocity_proj": 1.2
+        }
+      },
+      "sNII": {
+        "category": "sNII",
+        "median": 1.65,
+        "mean": 1.67,
+        "p10": 1.65,
+        "p90": 1.99,
+        "ci80": [
+          1.65,
+          1.99
+        ],
+        "log_sd": 0.146,
+        "confidence": 0.959,
+        "observed": 1.65,
+        "n_updates": 9,
+        "prior_median": 5.44,
+        "drivers": {
+          "size_large": -0.42,
+          "day1_retail": 0.471,
+          "momentum_adj": -0.37,
+          "velocity_proj": 1.73
+        }
+      }
+    },
+    "guardrails": {},
+    "tday": {
+      "symbol": "PRISMOYO",
+      "name": "Oravel Stays Ltd.",
+      "clock": {
+        "now_ist": "2026-12-15T15:29:24+05:30",
+        "phase": "decision_window",
+        "is_final_day": true,
+        "cutoff_at": "2026-12-15T17:00+05:30",
+        "submit_by": "2026-12-15T16:00+05:30",
+        "mandate_by": "2026-12-15T16:40+05:30",
+        "countdown": "1h 30m",
+        "source": "NSE issue circular"
+      },
+      "spikes": {},
+      "advice": {
+        "action": "AVOID",
+        "category": null,
+        "lots": null,
+        "shares": null,
+        "capital": null,
+        "bid_price_instruction": "",
+        "p_allot": null,
+        "expected_profit": null,
+        "deadline_text": "Cut-off 17:00 IST",
+        "rationale": [
+          "composite score 53 is below 61"
+        ]
+      },
+      "alerts": [
+        {
+          "level": "HIGH",
+          "kind": "window",
+          "message": "PRISMOYO: decision window open, 1h 30m to cut-off"
+        }
+      ],
+      "max_level": "HIGH"
+    },
+    "weights_used": {
+      "demand": 25.0,
+      "valuation": 15.6,
+      "financials": 17.4
+    },
+    "valuation": {
+      "sector_key": "unclassified",
+      "capital_intensity": 0.45,
+      "ev_status": "missing EPS or PAT",
+      "pe": null,
+      "pb": 2.88,
+      "ronw_pct": 15.17,
+      "loss_making": false,
+      "eps_cagr_pct": null,
+      "benchmark_pe": 61.9,
+      "benchmark_source": "RHP peer group",
+      "pe_vs_benchmark": null,
+      "pb_implied_pe": 19.0,
+      "pe_score": 45.0,
+      "ev_weight": 0.0,
+      "valuation_basis": "P/E only - EV/EBITDA unavailable (missing EPS or PAT)",
+      "valuation_score": 45.0,
+      "valuation_score_raw": 45.0,
+      "risk_free_pct": 6.75,
+      "beta": 1.07,
+      "risk_free_source": "fallback assumption",
+      "cash_conversion_status": "CFO not disclosed in parsed sections",
+      "cost_of_equity_pct": 13.74,
+      "eva_spread_pct": 1.43,
+      "eva_verdict": "marginal",
+      "eva_flag": "RoNW (15.2%) only just clears Cost of Equity (13.7%) - thin economic spread",
+      "eva_risk_flags": [
+        "RoNW (15.2%) only just clears Cost of Equity (13.7%) - thin economic spread"
+      ],
+      "quality_score": 50.0,
+      "quality_score_raw": 50.0
+    },
+    "regime": {
+      "recent_listing_avg_pct": 7.6,
+      "recent_listing_n": 34
     },
     "anchors": {
       "total": 0,
@@ -1065,8 +1606,8 @@
   },
   {
     "symbol": "AELNCD4",
-    "ts": "2026-12-15T03:04:33",
-    "score": 51.0,
+    "ts": "2026-12-15T15:31:18",
+    "score": 51.2,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
     "stance_longterm": "average - no strong long-term case",
@@ -1209,13 +1750,13 @@
       "symbol": "AELNCD4",
       "name": "Adani Enterprises Limited",
       "clock": {
-        "now_ist": "2026-12-15T03:04:33+05:30",
+        "now_ist": "2026-12-15T15:31:18+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-22T17:00+05:30",
         "submit_by": "2026-12-22T16:00+05:30",
         "mandate_by": "2026-12-22T16:40+05:30",
-        "countdown": "181h 55m",
+        "countdown": "169h 28m",
         "source": "close date + 17:00 IST"
       },
       "spikes": {},
@@ -1231,16 +1772,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 181h 55m"
+          "time to cut-off: 169h 28m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 14.4,
-      "valuation": 20.7,
-      "financials": 23.0
+      "demand": 15.7,
+      "valuation": 20.0,
+      "financials": 22.2
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -1271,7 +1812,290 @@
     },
     "regime": {
       "recent_listing_avg_pct": 7.6,
-      "recent_listing_n": 32
+      "recent_listing_n": 34
+    },
+    "anchors": {
+      "total": 0,
+      "compounders": [],
+      "flippers": [],
+      "neutral": [],
+      "compounder_ratio": 0.0,
+      "flipper_ratio": 0.0,
+      "quality_score": 50.0,
+      "overhang_risk": "UNKNOWN",
+      "flags": [
+        "anchor book could not be read from the RHP"
+      ],
+      "dropped": 0,
+      "day30": {}
+    },
+    "veto": {}
+  },
+  {
+    "symbol": "CARLINDIA",
+    "ts": "2026-12-15T15:31:18",
+    "score": 49.4,
+    "grade": "AVOID",
+    "stance_listing": "apply for listing gains - moderate upside",
+    "stance_longterm": "good business, rich price - consider buying post-listing dips",
+    "confidence": 0.36,
+    "factors": {
+      "valuation": 0.0,
+      "financials": 86.9,
+      "demand": 62.9,
+      "gmp": 50.0,
+      "structure": 55.0,
+      "regime": 58.8,
+      "qualitative": 50.0
+    },
+    "reasons": [
+      "RoNW 24.9% - strong returns on capital",
+      "EPS CAGR +29%",
+      "High-Spread Compounder: RoNW (24.9%) exceeds Cost of Equity (13.7%) by 11.1pp",
+      "demand still early (22% of the bid window elapsed) - projections are indicative only",
+      "no GMP observed",
+      "anchor book could not be read from the RHP",
+      "recent IPOs listed +7.6% on average"
+    ],
+    "risks": [
+      "priced at 63.0x vs 24x benchmark - demanding"
+    ],
+    "expected_listing_gain_pct": 15.4,
+    "listing_gain_range": [
+      -7.0,
+      37.7
+    ],
+    "p_positive_listing": 0.754,
+    "allotment": {
+      "RETAIL:1": {
+        "category": "RETAIL",
+        "subscription_x": 2.628187279260227,
+        "lots_applied": 1,
+        "ticket_value": 14875.0,
+        "p_single": 0.45658846668559017,
+        "expected_lots": 0.45658846668559017,
+        "p_any_multi": 0.45658846668559017,
+        "expected_lots_multi": 0.45658846668559017,
+        "mechanism": "lottery",
+        "max_allottees": null,
+        "est_applications": null,
+        "note": "lottery for 1 lot; ~1.20 mean lots/application against 2.63x"
+      },
+      "RETAIL:13": {
+        "category": "RETAIL",
+        "subscription_x": 2.628187279260227,
+        "lots_applied": 13,
+        "ticket_value": 193375.0,
+        "p_single": 0.45658846668559017,
+        "expected_lots": 0.45658846668559017,
+        "p_any_multi": 0.45658846668559017,
+        "expected_lots_multi": 0.45658846668559017,
+        "mechanism": "lottery",
+        "max_allottees": null,
+        "est_applications": null,
+        "note": "lottery for 1 lot; ~1.20 mean lots/application against 2.63x"
+      },
+      "sNII:14": {
+        "category": "sNII",
+        "subscription_x": 7.884561837780682,
+        "lots_applied": 14,
+        "ticket_value": 208250.0,
+        "p_single": 1.0,
+        "expected_lots": 1.0,
+        "p_any_multi": 1.0,
+        "expected_lots_multi": 1.0,
+        "mechanism": "proportionate",
+        "max_allottees": null,
+        "est_applications": null,
+        "note": "proportionate with 1-lot floor (~1 of 14 lots)"
+      }
+    },
+    "projected_subscription": {
+      "QIB": 5.26,
+      "NII": 6.57,
+      "sNII": 7.88,
+      "bNII": 5.91,
+      "RETAIL": 2.63
+    },
+    "llm": {},
+    "posteriors": {
+      "QIB": {
+        "category": "QIB",
+        "median": 5.26,
+        "mean": 15.04,
+        "p10": 0.82,
+        "p90": 33.71,
+        "ci80": [
+          0.82,
+          33.71
+        ],
+        "log_sd": 1.45,
+        "confidence": 0.192,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 5.26,
+        "drivers": {
+          "size_large": -0.42,
+          "prior_only": 1.0
+        }
+      },
+      "NII": {
+        "category": "NII",
+        "median": 6.57,
+        "mean": 20.24,
+        "p10": 0.96,
+        "p90": 44.92,
+        "ci80": [
+          0.96,
+          44.92
+        ],
+        "log_sd": 1.5,
+        "confidence": 0.182,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 6.57,
+        "drivers": {
+          "size_large": -0.42,
+          "prior_only": 1.0
+        }
+      },
+      "sNII": {
+        "category": "sNII",
+        "median": 7.88,
+        "mean": 24.29,
+        "p10": 1.15,
+        "p90": 53.91,
+        "ci80": [
+          1.15,
+          53.91
+        ],
+        "log_sd": 1.5,
+        "confidence": 0.182,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 7.88,
+        "drivers": {
+          "size_large": -0.42,
+          "prior_only": 1.0
+        }
+      },
+      "bNII": {
+        "category": "bNII",
+        "median": 5.91,
+        "mean": 19.66,
+        "p10": 0.81,
+        "p90": 43.1,
+        "ci80": [
+          0.81,
+          43.1
+        ],
+        "log_sd": 1.55,
+        "confidence": 0.172,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 5.91,
+        "drivers": {
+          "size_large": -0.42,
+          "prior_only": 1.0
+        }
+      },
+      "RETAIL": {
+        "category": "RETAIL",
+        "median": 2.63,
+        "mean": 4.56,
+        "p10": 0.68,
+        "p90": 10.09,
+        "ci80": [
+          0.68,
+          10.09
+        ],
+        "log_sd": 1.05,
+        "confidence": 0.312,
+        "observed": 0.0,
+        "n_updates": 0,
+        "prior_median": 2.63,
+        "drivers": {
+          "size_large": -0.42,
+          "prior_only": 1.0
+        }
+      }
+    },
+    "guardrails": {},
+    "tday": {
+      "symbol": "CARLINDIA",
+      "name": "Carlsberg India Limited",
+      "clock": {
+        "now_ist": "2026-12-15T15:31:18+05:30",
+        "phase": "pre_open",
+        "is_final_day": false,
+        "cutoff_at": "2026-12-21T17:00+05:30",
+        "submit_by": "2026-12-21T16:00+05:30",
+        "mandate_by": "2026-12-21T16:40+05:30",
+        "countdown": "145h 28m",
+        "source": "NSE issue circular"
+      },
+      "spikes": {},
+      "advice": {
+        "action": "WAIT",
+        "category": null,
+        "lots": null,
+        "shares": null,
+        "capital": null,
+        "bid_price_instruction": "",
+        "p_allot": null,
+        "expected_profit": null,
+        "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.",
+        "rationale": [
+          "QIB demand lands late - the book is not yet informative enough to commit against",
+          "time to cut-off: 145h 28m"
+        ]
+      },
+      "alerts": [],
+      "max_level": "INFO"
+    },
+    "weights_used": {
+      "demand": 5.0,
+      "valuation": 25.1,
+      "financials": 27.9
+    },
+    "valuation": {
+      "sector_key": "unclassified",
+      "capital_intensity": 0.45,
+      "ev_scale_assumed": "Rs million",
+      "ronw_implied_pct": 24.87,
+      "offer_pct_of_mcap": 10024.6,
+      "ev_status": "scale check failed - offer is 10025% of implied market cap",
+      "pe": 62.96,
+      "pb": 11.39,
+      "ronw_pct": 24.87,
+      "loss_making": false,
+      "eps_cagr_pct": 29.07626515441113,
+      "benchmark_pe": 24.0,
+      "benchmark_source": "sector heuristic",
+      "pe_vs_benchmark": 2.62,
+      "peg": 2.17,
+      "pb_implied_pe": 45.8,
+      "pe_score": 0,
+      "ev_weight": 0.0,
+      "valuation_basis": "P/E only - EV/EBITDA unavailable (scale check failed - offer is 10025% of implied market cap)",
+      "valuation_score": 0,
+      "valuation_score_raw": 0,
+      "eps_trend": "rising every year",
+      "risk_free_pct": 6.75,
+      "beta": 1.07,
+      "risk_free_source": "fallback assumption",
+      "cash_conversion_status": "CFO not disclosed in parsed sections",
+      "cost_of_equity_pct": 13.74,
+      "eva_spread_pct": 11.13,
+      "eva_verdict": "high-spread compounder",
+      "eva_flag": "High-Spread Compounder: RoNW (24.9%) exceeds Cost of Equity (13.7%) by 11.1pp",
+      "quality_score": 86.9,
+      "quality_score_raw": 95.0,
+      "implied_pe_note": "63.0x FY2026 diluted EPS"
+    },
+    "regime": {
+      "recent_listing_avg_pct": 7.6,
+      "recent_listing_n": 34
     },
     "anchors": {
       "total": 0,
@@ -1292,7 +2116,7 @@
   },
   {
     "symbol": "SILLVERTON",
-    "ts": "2026-12-15T03:03:45",
+    "ts": "2026-12-15T15:29:51",
     "score": 49.3,
     "grade": "AVOID",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1480,13 +2304,13 @@
       "symbol": "SILLVERTON",
       "name": "Sillverton Industries Limited",
       "clock": {
-        "now_ist": "2026-12-15T03:03:45+05:30",
+        "now_ist": "2026-12-15T15:29:51+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-18T17:00+05:30",
         "submit_by": "2026-12-18T16:00+05:30",
         "mandate_by": "2026-12-18T16:40+05:30",
-        "countdown": "85h 56m",
+        "countdown": "73h 30m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1502,7 +2326,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 85h 56m"
+          "time to cut-off: 73h 30m"
         ]
       },
       "alerts": [],
@@ -1542,234 +2366,7 @@
     },
     "regime": {
       "recent_listing_avg_pct": 7.6,
-      "recent_listing_n": 32
-    },
-    "anchors": {
-      "total": 0,
-      "compounders": [],
-      "flippers": [],
-      "neutral": [],
-      "compounder_ratio": 0.0,
-      "flipper_ratio": 0.0,
-      "quality_score": 50.0,
-      "overhang_risk": "UNKNOWN",
-      "flags": [
-        "anchor book could not be read from the RHP"
-      ],
-      "dropped": 0,
-      "day30": {}
-    },
-    "veto": {}
-  },
-  {
-    "symbol": "ANJALILABTECH",
-    "ts": "2026-12-15T03:04:33",
-    "score": 49.1,
-    "grade": "AVOID",
-    "stance_listing": "apply for listing gains - attractive risk/reward",
-    "stance_longterm": "average - no strong long-term case",
-    "confidence": 0.28,
-    "factors": {
-      "valuation": 45.0,
-      "financials": 45.0,
-      "demand": 64.7,
-      "gmp": 50.0,
-      "structure": 55.0,
-      "regime": 58.8,
-      "qualitative": 50.0
-    },
-    "reasons": [
-      "demand still early (22% of the bid window elapsed) - projections are indicative only",
-      "no GMP observed",
-      "anchor book could not be read from the RHP",
-      "recent IPOs listed +7.6% on average"
-    ],
-    "risks": [],
-    "expected_listing_gain_pct": 22.9,
-    "listing_gain_range": [
-      -4.7,
-      50.5
-    ],
-    "p_positive_listing": 0.796,
-    "allotment": {},
-    "projected_subscription": {
-      "QIB": 8.0,
-      "NII": 10.0,
-      "sNII": 12.0,
-      "bNII": 9.0,
-      "RETAIL": 4.0
-    },
-    "llm": {},
-    "posteriors": {
-      "QIB": {
-        "category": "QIB",
-        "median": 8.0,
-        "mean": 22.89,
-        "p10": 1.25,
-        "p90": 51.3,
-        "ci80": [
-          1.25,
-          51.3
-        ],
-        "log_sd": 1.45,
-        "confidence": 0.192,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 8.0,
-        "drivers": {
-          "size_unknown": 0.0,
-          "prior_only": 1.0
-        }
-      },
-      "NII": {
-        "category": "NII",
-        "median": 10.0,
-        "mean": 30.8,
-        "p10": 1.46,
-        "p90": 68.37,
-        "ci80": [
-          1.46,
-          68.37
-        ],
-        "log_sd": 1.5,
-        "confidence": 0.182,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 10.0,
-        "drivers": {
-          "size_unknown": 0.0,
-          "prior_only": 1.0
-        }
-      },
-      "sNII": {
-        "category": "sNII",
-        "median": 12.0,
-        "mean": 36.96,
-        "p10": 1.76,
-        "p90": 82.04,
-        "ci80": [
-          1.76,
-          82.04
-        ],
-        "log_sd": 1.5,
-        "confidence": 0.182,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 12.0,
-        "drivers": {
-          "size_unknown": 0.0,
-          "prior_only": 1.0
-        }
-      },
-      "bNII": {
-        "category": "bNII",
-        "median": 9.0,
-        "mean": 29.92,
-        "p10": 1.23,
-        "p90": 65.6,
-        "ci80": [
-          1.23,
-          65.6
-        ],
-        "log_sd": 1.55,
-        "confidence": 0.172,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 9.0,
-        "drivers": {
-          "size_unknown": 0.0,
-          "prior_only": 1.0
-        }
-      },
-      "RETAIL": {
-        "category": "RETAIL",
-        "median": 4.0,
-        "mean": 6.94,
-        "p10": 1.04,
-        "p90": 15.36,
-        "ci80": [
-          1.04,
-          15.36
-        ],
-        "log_sd": 1.05,
-        "confidence": 0.312,
-        "observed": 0.0,
-        "n_updates": 0,
-        "prior_median": 4.0,
-        "drivers": {
-          "size_unknown": 0.0,
-          "prior_only": 1.0
-        }
-      }
-    },
-    "guardrails": {},
-    "tday": {
-      "symbol": "ANJALILABTECH",
-      "name": "Anjali Labtech Ltd.",
-      "clock": {
-        "now_ist": "2026-12-15T03:04:33+05:30",
-        "phase": "pre_open",
-        "is_final_day": false,
-        "cutoff_at": "2026-12-22T17:00+05:30",
-        "submit_by": "2026-12-22T16:00+05:30",
-        "mandate_by": "2026-12-22T16:40+05:30",
-        "countdown": "181h 55m",
-        "source": "close date + 17:00 IST"
-      },
-      "spikes": {},
-      "advice": {
-        "action": "WAIT",
-        "category": null,
-        "lots": null,
-        "shares": null,
-        "capital": null,
-        "bid_price_instruction": "",
-        "p_allot": null,
-        "expected_profit": null,
-        "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.",
-        "rationale": [
-          "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 181h 55m"
-        ]
-      },
-      "alerts": [],
-      "max_level": "INFO"
-    },
-    "weights_used": {
-      "demand": 5.0,
-      "valuation": 25.1,
-      "financials": 27.9
-    },
-    "valuation": {
-      "sector_key": "unclassified",
-      "capital_intensity": 0.45,
-      "ev_status": "missing EPS or PAT",
-      "pe": null,
-      "pb": null,
-      "ronw_pct": null,
-      "loss_making": false,
-      "eps_cagr_pct": null,
-      "benchmark_pe": 24.0,
-      "benchmark_source": "sector heuristic",
-      "pe_vs_benchmark": null,
-      "pe_score": 45.0,
-      "ev_weight": 0.0,
-      "valuation_basis": "P/E only - EV/EBITDA unavailable (missing EPS or PAT)",
-      "valuation_score": 45.0,
-      "valuation_score_raw": 45.0,
-      "risk_free_pct": 6.75,
-      "beta": 1.07,
-      "risk_free_source": "fallback assumption",
-      "cash_conversion_status": "CFO not disclosed in parsed sections",
-      "cost_of_equity_pct": 13.74,
-      "eva_verdict": "unknown",
-      "eva_note": "RoNW not available - EVA gate not applied",
-      "quality_score": 45.0,
-      "quality_score_raw": 45.0
-    },
-    "regime": {
-      "recent_listing_avg_pct": 7.6,
-      "recent_listing_n": 32
+      "recent_listing_n": 34
     },
     "anchors": {
       "total": 0,
@@ -1790,7 +2387,7 @@
   },
   {
     "symbol": "HOTELPOLOTOWERS",
-    "ts": "2026-12-15T03:04:33",
+    "ts": "2026-12-15T15:31:18",
     "score": 49.1,
     "grade": "AVOID",
     "stance_listing": "apply for listing gains - moderate upside",
@@ -1934,7 +2531,7 @@
       "symbol": "HOTELPOLOTOWERS",
       "name": "Hotel Polo Towers Ltd.",
       "clock": {
-        "now_ist": "2026-12-15T03:04:33+05:30",
+        "now_ist": "2026-12-15T15:31:18+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": null,
@@ -1996,323 +2593,7 @@
     },
     "regime": {
       "recent_listing_avg_pct": 7.6,
-      "recent_listing_n": 32
-    },
-    "anchors": {
-      "total": 0,
-      "compounders": [],
-      "flippers": [],
-      "neutral": [],
-      "compounder_ratio": 0.0,
-      "flipper_ratio": 0.0,
-      "quality_score": 50.0,
-      "overhang_risk": "UNKNOWN",
-      "flags": [
-        "anchor book could not be read from the RHP"
-      ],
-      "dropped": 0,
-      "day30": {}
-    },
-    "veto": {}
-  },
-  {
-    "symbol": "PRISMOYO",
-    "ts": "2026-12-15T03:03:21",
-    "score": 42.1,
-    "grade": "AVOID",
-    "stance_listing": "marginal - only worth it if capital is otherwise idle",
-    "stance_longterm": "average - no strong long-term case",
-    "confidence": 0.55,
-    "factors": {
-      "valuation": 45.0,
-      "financials": 50.0,
-      "demand": 10.0,
-      "gmp": 57.8,
-      "structure": 55.0,
-      "regime": 58.8,
-      "qualitative": 50.0
-    },
-    "reasons": [
-      "anchor book could not be read from the RHP",
-      "recent IPOs listed +7.6% on average"
-    ],
-    "risks": [
-      "RoNW 15.2% - modest returns on capital",
-      "RoNW (15.2%) only just clears Cost of Equity (13.7%) - thin economic spread",
-      "DEMAND COLLAPSE - total book 0.80x with 80% of the window gone; the market has declined this issue"
-    ],
-    "expected_listing_gain_pct": 0.0,
-    "listing_gain_range": [
-      -9.2,
-      0.0
-    ],
-    "p_positive_listing": 0.0,
-    "allotment": {
-      "RETAIL:1": {
-        "category": "RETAIL",
-        "subscription_x": 1.3355242636611895,
-        "lots_applied": 1,
-        "ticket_value": 14989.0,
-        "p_single": 0.9954501060418945,
-        "expected_lots": 0.9954501060418945,
-        "p_any_multi": 0.9954501060418945,
-        "expected_lots_multi": 0.9954501060418945,
-        "mechanism": "lottery",
-        "max_allottees": 242049.7250650477,
-        "est_applications": 241466.42483610957,
-        "note": "lottery for 1 lot; ~1.33 mean lots/application against 1.34x"
-      },
-      "RETAIL:13": {
-        "category": "RETAIL",
-        "subscription_x": 1.3355242636611895,
-        "lots_applied": 13,
-        "ticket_value": 194857.0,
-        "p_single": 0.9954501060418945,
-        "expected_lots": 0.9954501060418945,
-        "p_any_multi": 0.9954501060418945,
-        "expected_lots_multi": 0.9954501060418945,
-        "mechanism": "lottery",
-        "max_allottees": 242049.7250650477,
-        "est_applications": 241466.42483610957,
-        "note": "lottery for 1 lot; ~1.33 mean lots/application against 1.34x"
-      },
-      "sNII:14": {
-        "category": "sNII",
-        "subscription_x": 0.6360169777243837,
-        "lots_applied": 14,
-        "ticket_value": 209846.0,
-        "p_single": 1.0,
-        "expected_lots": 14.0,
-        "p_any_multi": 1.0,
-        "expected_lots_multi": 14.0,
-        "mechanism": "full",
-        "max_allottees": 121024.8620988725,
-        "est_applications": 4974.571428571428,
-        "note": "undersubscribed - full allotment expected"
-      }
-    },
-    "projected_subscription": {
-      "EMPLOYEE": 7.51,
-      "NII": 0.7,
-      "QIB": 2.62,
-      "RETAIL": 1.34,
-      "bNII": 0.76,
-      "sNII": 0.64
-    },
-    "llm": {},
-    "posteriors": {
-      "EMPLOYEE": {
-        "category": "EMPLOYEE",
-        "median": 7.51,
-        "mean": 7.59,
-        "p10": 7.51,
-        "p90": 9.06,
-        "ci80": [
-          7.51,
-          9.06
-        ],
-        "log_sd": 0.147,
-        "confidence": 0.959,
-        "observed": 7.51,
-        "n_updates": 8,
-        "prior_median": 0.91,
-        "drivers": {
-          "size_large": -0.42,
-          "day1_retail": 0.471,
-          "momentum_adj": -0.37,
-          "velocity_proj": 8.49
-        }
-      },
-      "NII": {
-        "category": "NII",
-        "median": 0.7,
-        "mean": 0.72,
-        "p10": 0.56,
-        "p90": 0.88,
-        "ci80": [
-          0.56,
-          0.88
-        ],
-        "log_sd": 0.176,
-        "confidence": 0.942,
-        "observed": 0.4,
-        "n_updates": 8,
-        "prior_median": 4.54,
-        "drivers": {
-          "size_large": -0.42,
-          "day1_retail": 0.471,
-          "momentum_adj": -0.37,
-          "velocity_proj": 0.46
-        }
-      },
-      "QIB": {
-        "category": "QIB",
-        "median": 2.62,
-        "mean": 2.67,
-        "p10": 2.02,
-        "p90": 3.39,
-        "ci80": [
-          2.02,
-          3.39
-        ],
-        "log_sd": 0.202,
-        "confidence": 0.925,
-        "observed": 0.82,
-        "n_updates": 8,
-        "prior_median": 3.63,
-        "drivers": {
-          "size_large": -0.42,
-          "day1_retail": 0.471,
-          "momentum_adj": -0.37,
-          "velocity_proj": 0.89
-        }
-      },
-      "RETAIL": {
-        "category": "RETAIL",
-        "median": 1.34,
-        "mean": 1.35,
-        "p10": 1.33,
-        "p90": 1.6,
-        "ci80": [
-          1.33,
-          1.6
-        ],
-        "log_sd": 0.142,
-        "confidence": 0.961,
-        "observed": 1.33,
-        "n_updates": 8,
-        "prior_median": 1.6,
-        "drivers": {
-          "size_large": -0.42,
-          "day1_retail": 0.471,
-          "momentum_adj": -0.494,
-          "velocity_proj": 1.51
-        }
-      },
-      "bNII": {
-        "category": "bNII",
-        "median": 0.76,
-        "mean": 0.77,
-        "p10": 0.6,
-        "p90": 0.96,
-        "ci80": [
-          0.6,
-          0.96
-        ],
-        "log_sd": 0.184,
-        "confidence": 0.936,
-        "observed": 0.32,
-        "n_updates": 8,
-        "prior_median": 4.08,
-        "drivers": {
-          "size_large": -0.42,
-          "day1_retail": 0.471,
-          "momentum_adj": -0.37,
-          "velocity_proj": 0.36
-        }
-      },
-      "sNII": {
-        "category": "sNII",
-        "median": 0.64,
-        "mean": 0.65,
-        "p10": 0.58,
-        "p90": 0.79,
-        "ci80": [
-          0.58,
-          0.79
-        ],
-        "log_sd": 0.168,
-        "confidence": 0.947,
-        "observed": 0.58,
-        "n_updates": 8,
-        "prior_median": 5.44,
-        "drivers": {
-          "size_large": -0.42,
-          "day1_retail": 0.471,
-          "momentum_adj": -0.37,
-          "velocity_proj": 0.68
-        }
-      }
-    },
-    "guardrails": {},
-    "tday": {
-      "symbol": "PRISMOYO",
-      "name": "Oravel Stays Ltd.",
-      "clock": {
-        "now_ist": "2026-12-15T03:03:21+05:30",
-        "phase": "final_day_morning",
-        "is_final_day": true,
-        "cutoff_at": "2026-12-15T17:00+05:30",
-        "submit_by": "2026-12-15T16:00+05:30",
-        "mandate_by": "2026-12-15T16:40+05:30",
-        "countdown": "13h 56m",
-        "source": "NSE issue circular"
-      },
-      "spikes": {},
-      "advice": {
-        "action": "WAIT",
-        "category": null,
-        "lots": null,
-        "shares": null,
-        "capital": null,
-        "bid_price_instruction": "",
-        "p_allot": null,
-        "expected_profit": null,
-        "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.",
-        "rationale": [
-          "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 13h 56m"
-        ]
-      },
-      "alerts": [
-        {
-          "level": "WATCH",
-          "kind": "final_day",
-          "message": "PRISMOYO: closes today, 13h 56m to cut-off"
-        }
-      ],
-      "max_level": "WATCH"
-    },
-    "weights_used": {
-      "demand": 22.9,
-      "valuation": 16.6,
-      "financials": 18.5
-    },
-    "valuation": {
-      "sector_key": "unclassified",
-      "capital_intensity": 0.45,
-      "ev_status": "missing EPS or PAT",
-      "pe": null,
-      "pb": 2.88,
-      "ronw_pct": 15.17,
-      "loss_making": false,
-      "eps_cagr_pct": null,
-      "benchmark_pe": 61.9,
-      "benchmark_source": "RHP peer group",
-      "pe_vs_benchmark": null,
-      "pb_implied_pe": 19.0,
-      "pe_score": 45.0,
-      "ev_weight": 0.0,
-      "valuation_basis": "P/E only - EV/EBITDA unavailable (missing EPS or PAT)",
-      "valuation_score": 45.0,
-      "valuation_score_raw": 45.0,
-      "risk_free_pct": 6.75,
-      "beta": 1.07,
-      "risk_free_source": "fallback assumption",
-      "cash_conversion_status": "CFO not disclosed in parsed sections",
-      "cost_of_equity_pct": 13.74,
-      "eva_spread_pct": 1.43,
-      "eva_verdict": "marginal",
-      "eva_flag": "RoNW (15.2%) only just clears Cost of Equity (13.7%) - thin economic spread",
-      "eva_risk_flags": [
-        "RoNW (15.2%) only just clears Cost of Equity (13.7%) - thin economic spread"
-      ],
-      "quality_score": 50.0,
-      "quality_score_raw": 50.0
-    },
-    "regime": {
-      "recent_listing_avg_pct": 7.6,
-      "recent_listing_n": 32
+      "recent_listing_n": 34
     },
     "anchors": {
       "total": 0,
@@ -2333,8 +2614,8 @@
   },
   {
     "symbol": "APPLCONTAINERS",
-    "ts": "2026-12-15T03:04:33",
-    "score": 36.1,
+    "ts": "2026-12-15T15:30:47",
+    "score": 36.3,
     "grade": "STRONG AVOID",
     "stance_listing": "apply for listing gains - moderate upside",
     "stance_longterm": "weak fundamentals - not a hold",
@@ -2343,7 +2624,7 @@
       "valuation": 0.0,
       "financials": 32.0,
       "demand": 68.0,
-      "gmp": 62.2,
+      "gmp": 64.0,
       "structure": 55.0,
       "regime": 58.8,
       "qualitative": 50.0
@@ -2361,40 +2642,40 @@
       "EPS CAGR -25%",
       "RoNW (16.8%) only just clears Cost of Equity (14.2%) - thin economic spread"
     ],
-    "expected_listing_gain_pct": 9.6,
+    "expected_listing_gain_pct": 10.1,
     "listing_gain_range": [
-      -8.7,
-      28.0
+      -8.6,
+      28.7
     ],
-    "p_positive_listing": 0.7,
+    "p_positive_listing": 0.705,
     "allotment": {
       "RETAIL:1": {
         "category": "RETAIL",
         "subscription_x": 6.464297608771573,
         "lots_applied": 1,
         "ticket_value": 14742.0,
-        "p_single": 0.1961017719017188,
-        "expected_lots": 0.1961017719017188,
-        "p_any_multi": 0.19610177190171885,
-        "expected_lots_multi": 0.1961017719017188,
+        "p_single": 0.20010225858327813,
+        "expected_lots": 0.20010225858327813,
+        "p_any_multi": 0.20010225858327813,
+        "expected_lots_multi": 0.20010225858327813,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.27 mean lots/application against 6.46x"
+        "note": "lottery for 1 lot; ~1.29 mean lots/application against 6.46x"
       },
       "RETAIL:13": {
         "category": "RETAIL",
         "subscription_x": 6.464297608771573,
         "lots_applied": 13,
         "ticket_value": 191646.0,
-        "p_single": 0.1961017719017188,
-        "expected_lots": 0.1961017719017188,
-        "p_any_multi": 0.19610177190171885,
-        "expected_lots_multi": 0.1961017719017188,
+        "p_single": 0.20010225858327813,
+        "expected_lots": 0.20010225858327813,
+        "p_any_multi": 0.20010225858327813,
+        "expected_lots_multi": 0.20010225858327813,
         "mechanism": "lottery",
         "max_allottees": null,
         "est_applications": null,
-        "note": "lottery for 1 lot; ~1.27 mean lots/application against 6.46x"
+        "note": "lottery for 1 lot; ~1.29 mean lots/application against 6.46x"
       },
       "sNII:14": {
         "category": "sNII",
@@ -2526,13 +2807,13 @@
       "symbol": "APPLCONTAINERS",
       "name": "Appl Containers Ltd.",
       "clock": {
-        "now_ist": "2026-12-15T03:04:33+05:30",
+        "now_ist": "2026-12-15T15:30:47+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-21T17:00+05:30",
         "submit_by": "2026-12-21T16:00+05:30",
         "mandate_by": "2026-12-21T16:40+05:30",
-        "countdown": "157h 55m",
+        "countdown": "145h 29m",
         "source": "close date + 17:00 IST"
       },
       "spikes": {},
@@ -2548,7 +2829,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 157h 55m"
+          "time to cut-off: 145h 29m"
         ]
       },
       "alerts": [],
@@ -2595,7 +2876,7 @@
     },
     "regime": {
       "recent_listing_avg_pct": 7.6,
-      "recent_listing_n": 32
+      "recent_listing_n": 34
     },
     "anchors": {
       "total": 0,

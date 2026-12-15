@@ -1,6 +1,6 @@
 # Anjali Labtech Ltd. (ANJALILABTECH)
 
-**AVOID** · score **49/100** · confidence 28%
+**NEUTRAL** · score **56/100** · confidence 36%
 
 ## Issue
 
@@ -23,7 +23,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹200** (—) via ipowatch
+Grey market premium: **₹210** (+39.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -41,9 +41,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+22.9%**
-- Likely range: -4.7% to +50.5%
-- Probability of a positive listing: **80%**
+- Central estimate: **+27.8%**
+- Likely range: -3.3% to +58.8%
+- Probability of a positive listing: **82%**
 
 ## Allotment odds
 
@@ -52,19 +52,20 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 181h 55m to the UPI mandate cut-off
+- Phase: **pre_open**, 169h 28m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-22T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 181h 55m
+  - time to cut-off: 169h 28m
 
 ## Why it scores where it does
 
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
+- strong grey market premium (+39.0%)
+- GMP firming into close
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.6% on average
 
 ---
-*Generated 15 Dec 2026 03:04 by IPO Radar. Analysis only — not investment advice.*
+*Generated 15 Dec 2026 15:31 by IPO Radar. Analysis only — not investment advice.*

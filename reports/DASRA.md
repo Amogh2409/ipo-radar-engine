@@ -1,6 +1,6 @@
 # Dasra Healthcare Limited (DASRA)
 
-**NEUTRAL** · score **58/100** · confidence 36%
+**APPLY** · score **62/100** · confidence 36%
 
 ## Issue
 
@@ -27,7 +27,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹0** (+0.0%) via ipowatch
+Grey market premium: **₹25** (+12.9%) via ipowatch
 
 ## Demand — posterior view
 
@@ -41,13 +41,13 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 10.1%, valuation 22.7%, financials 25.2% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+11.8%**
-- Likely range: -8.1% to +31.6%
-- Probability of a positive listing: **72%**
+- Central estimate: **+18.3%**
+- Likely range: -6.1% to +42.7%
+- Probability of a positive listing: **77%**
 
 ## Allotment odds
 
@@ -56,12 +56,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **early**, 61h 56m to the UPI mandate cut-off
+- Phase: **early**, 49h 30m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-17T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 17 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 61h 56m
+  - time to cut-off: 49h 30m
 
 ## Why it scores where it does
 
@@ -69,9 +69,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - High-Spread Compounder: RoNW (42.8%) exceeds Cost of Equity (12.3%) by 30.5pp
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- grey market flat or negative
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.6% on average
 
 ---
-*Generated 15 Dec 2026 03:04 by IPO Radar. Analysis only — not investment advice.*
+*Generated 15 Dec 2026 15:31 by IPO Radar. Analysis only — not investment advice.*

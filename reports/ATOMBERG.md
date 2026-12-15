@@ -1,6 +1,6 @@
 # Atomberg Technologies Ltd. (ATOMBERG)
 
-**NEUTRAL** · score **53/100** · confidence 55%
+**NEUTRAL** · score **57/100** · confidence 55%
 
 ## Issue
 
@@ -32,14 +32,14 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 338,983 | 2,477,528 | 7.31x | 7.31x |
-| NII | 15,653,838 | 616,179,834 | 39.36x | 39.36x |
-| QIB | 31,307,679 | 33,740,566 | 1.08x | 3.55x |
-| RETAIL | 10,435,892 | 316,851,476 | 30.36x | 30.36x |
-| bNII | 10,435,892 | 413,562,034 | 39.63x | 39.63x |
-| sNII | 5,217,946 | 202,617,800 | 38.83x | 38.83x |
+| EMPLOYEE | 338,983 | 7,052,034 | 20.80x | 20.80x |
+| NII | 15,653,838 | 2,220,448,834 | 141.85x | 141.85x |
+| QIB | 31,307,679 | 3,992,267,214 | 127.52x | 127.52x |
+| RETAIL | 10,435,892 | 770,186,118 | 73.80x | 73.80x |
+| bNII | 10,435,892 | 1,638,154,470 | 156.97x | 156.97x |
+| sNII | 5,217,946 | 582,294,364 | 111.59x | 111.59x |
 
-Grey market premium: **₹62** (+48.8%) via ipowatch
+Grey market premium: **₹52** (+40.9%) via ipowatch
 
 ## Demand — posterior view
 
@@ -47,44 +47,44 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 7.31x | **7.31x** | 7.31x – 8.82x | 96% |
-| NII | 39.36x | **39.36x** | 39.36x – 49.31x | 94% |
-| QIB | 1.08x | **3.55x** | 2.74x – 4.60x | 92% |
-| RETAIL | 30.36x | **30.36x** | 30.36x – 30.98x | 96% |
-| bNII | 39.63x | **39.63x** | 39.63x – 50.18x | 94% |
-| sNII | 38.83x | **38.83x** | 38.83x – 48.14x | 95% |
+| EMPLOYEE | 20.80x | **20.80x** | 20.80x – 24.86x | 96% |
+| NII | 141.85x | **141.85x** | 141.85x – 171.72x | 96% |
+| QIB | 127.52x | **127.52x** | 127.52x – 156.02x | 95% |
+| RETAIL | 73.80x | **73.80x** | 73.80x – 74.83x | 96% |
+| bNII | 156.97x | **156.97x** | 156.97x – 190.71x | 96% |
+| sNII | 111.59x | **111.59x** | 111.59x – 134.63x | 96% |
 
-_Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
+_Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+31.8%**
-- Likely range: +10.4% to +53.2%
-- Probability of a positive listing: **93%**
+- Central estimate: **+38.6%**
+- Likely range: +14.6% to +62.7%
+- Probability of a positive listing: **95%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,986 | lottery | 6.4% | 8 |
-| RETAIL | 13 | ₹194,818 | lottery | 6.4% | 8 |
-| sNII | 14 | ₹209,804 | lottery | 36.1% | 43 |
+| RETAIL | 1 | ₹14,986 | lottery | 2.6% | 3 |
+| RETAIL | 13 | ₹194,818 | lottery | 2.6% | 3 |
+| sNII | 14 | ₹209,804 | lottery | 12.5% | 15 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **final_day_morning**, 13h 57m to the UPI mandate cut-off
+- Phase: **decision_window**, 1h 31m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-15T17:00+05:30 IST** (NSE issue circular)
-- Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 15 Dec 17:00 IST.
-  - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 13h 57m
+- Call: **AVOID**
+- Cut-off 17:00 IST
+  - composite score 57 is below 61
 
 ## Why it scores where it does
 
-- heavy retail demand (30.4x) - allotment will be a lottery
-- strong grey market premium (+48.8%)
+- institutional book strong at 127.5x projected QIB
+- heavy retail demand (73.8x) - allotment will be a lottery
+- strong grey market premium (+40.9%)
 - GMP firming into close
 - anchor book could not be read from the RHP
 - offer priced close to recent insider cost (1.28x)
@@ -95,4 +95,4 @@ _Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — 
 - loss-making at the latest reported year
 
 ---
-*Generated 15 Dec 2026 03:04 by IPO Radar. Analysis only — not investment advice.*
+*Generated 15 Dec 2026 15:31 by IPO Radar. Analysis only — not investment advice.*
