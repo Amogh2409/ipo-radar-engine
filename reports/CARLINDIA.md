@@ -1,6 +1,6 @@
 # Carlsberg India Limited (CARLINDIA)
 
-**AVOID** · score **49/100** · confidence 36%
+**NEUTRAL** · score **54/100** · confidence 45%
 
 ## Issue
 
@@ -30,6 +30,8 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer i
 
 _No bidding data yet._
 
+Grey market premium: **₹100** (+23.5%) via ipowatch
+
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -46,28 +48,28 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+15.4%**
-- Likely range: -7.0% to +37.7%
-- Probability of a positive listing: **75%**
+- Central estimate: **+17.3%**
+- Likely range: -6.4% to +41.0%
+- Probability of a positive listing: **77%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,875 | lottery | 45.7% | 16 |
-| RETAIL | 13 | ₹193,375 | lottery | 45.7% | 16 |
+| RETAIL | 1 | ₹14,875 | lottery | 64.4% | 23 |
+| RETAIL | 13 | ₹193,375 | lottery | 64.4% | 23 |
 | sNII | 14 | ₹208,250 | proportionate | 100.0% | 35 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **pre_open**, 145h 28m to the UPI mandate cut-off
+- Phase: **pre_open**, 130h 42m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 145h 28m
+  - time to cut-off: 130h 42m
 
 ## Why it scores where it does
 
@@ -75,7 +77,6 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - EPS CAGR +29%
 - High-Spread Compounder: RoNW (24.9%) exceeds Cost of Equity (13.7%) by 11.1pp
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.6% on average
 
@@ -84,4 +85,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - priced at 63.0x vs 24x benchmark - demanding
 
 ---
-*Generated 15 Dec 2026 15:31 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 06:18 by IPO Radar. Analysis only — not investment advice.*

@@ -1,6 +1,6 @@
 # Svatantra Microfin Limited (SVATANTRA)
 
-**APPLY** · score **67/100** · confidence 36%
+**APPLY** · score **68/100** · confidence 45%
 
 ## Issue
 
@@ -30,6 +30,8 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
+Grey market premium: **₹5** (+4.5%) via ipowatch
+
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -46,34 +48,33 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+21.7%**
-- Likely range: -5.1% to +48.5%
-- Probability of a positive listing: **79%**
+- Central estimate: **+9.9%**
+- Likely range: -8.6% to +28.5%
+- Probability of a positive listing: **70%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,960 | lottery | 45.7% | 62 |
-| RETAIL | 13 | ₹194,480 | lottery | 45.7% | 62 |
+| RETAIL | 1 | ₹14,960 | lottery | 51.0% | 69 |
+| RETAIL | 13 | ₹194,480 | lottery | 51.0% | 69 |
 | sNII | 14 | ₹209,440 | proportionate | 100.0% | 136 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **pre_open**, 73h 29m to the UPI mandate cut-off
+- Phase: **early**, 58h 44m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 73h 29m
+  - time to cut-off: 58h 44m
 
 ## Why it scores where it does
 
 - priced at 12.1x vs 30x benchmark - a discount
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.6% on average
 
@@ -84,4 +85,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (15.6%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 15 Dec 2026 15:31 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 06:18 by IPO Radar. Analysis only — not investment advice.*

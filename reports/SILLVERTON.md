@@ -1,6 +1,6 @@
 # Sillverton Industries Limited (SILLVERTON)
 
-**AVOID** · score **49/100** · confidence 28%
+**NEUTRAL** · score **52/100** · confidence 36%
 
 ## Issue
 
@@ -24,6 +24,8 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
+Grey market premium: **₹7** (+9.7%) via ipowatch
+
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -40,36 +42,35 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+28.7%**
-- Likely range: -3.0% to +60.4%
-- Probability of a positive listing: **82%**
+- Central estimate: **+15.0%**
+- Likely range: -7.1% to +37.1%
+- Probability of a positive listing: **75%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,976 | lottery | 18.6% | 39 |
-| RETAIL | 13 | ₹194,688 | lottery | 18.6% | 39 |
+| RETAIL | 1 | ₹14,976 | lottery | 22.7% | 47 |
+| RETAIL | 13 | ₹194,688 | lottery | 22.7% | 47 |
 | sNII | 14 | ₹209,664 | lottery | 72.2% | 150 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **pre_open**, 73h 30m to the UPI mandate cut-off
+- Phase: **early**, 58h 44m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 73h 30m
+  - time to cut-off: 58h 44m
 
 ## Why it scores where it does
 
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.6% on average
 
 ---
-*Generated 15 Dec 2026 15:31 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 06:18 by IPO Radar. Analysis only — not investment advice.*
