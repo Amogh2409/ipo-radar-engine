@@ -1,6 +1,6 @@
 # Ujin Pharma Limited (UJINPHARMA)
 
-**NEUTRAL** · score **58/100** · confidence 36%
+**NEUTRAL** · score **57/100** · confidence 36%
 
 ## Issue
 
@@ -64,12 +64,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 130h 41m to the UPI mandate cut-off
+- Phase: **pre_open**, 125h 36m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 130h 41m
+  - time to cut-off: 125h 36m
 
 ## Why it scores where it does
 
@@ -78,7 +78,7 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.6% on average
+- recent IPOs listed +7.0% on average
 
 ---
-*Generated 16 Dec 2026 06:18 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 11:23 by IPO Radar. Analysis only — not investment advice.*

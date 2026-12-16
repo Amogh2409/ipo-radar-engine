@@ -23,7 +23,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹250** (+46.4%) via ipowatch
+Grey market premium: **₹295** (+54.7%) via ipowatch
 
 ## Demand — posterior view
 
@@ -41,9 +41,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+31.5%**
-- Likely range: -2.1% to +65.2%
-- Probability of a positive listing: **83%**
+- Central estimate: **+35.8%**
+- Likely range: -0.8% to +72.4%
+- Probability of a positive listing: **84%**
 
 ## Allotment odds
 
@@ -52,20 +52,20 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 154h 41m to the UPI mandate cut-off
+- Phase: **pre_open**, 149h 36m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-22T17:00+05:30 IST** (close date + 17:00 IST)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 154h 41m
+  - time to cut-off: 149h 36m
 
 ## Why it scores where it does
 
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- strong grey market premium (+46.4%)
+- strong grey market premium (+54.7%)
 - GMP firming into close
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.6% on average
+- recent IPOs listed +7.0% on average
 
 ---
-*Generated 16 Dec 2026 06:18 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 11:23 by IPO Radar. Analysis only — not investment advice.*

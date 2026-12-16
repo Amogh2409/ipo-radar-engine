@@ -1,6 +1,6 @@
 # Sillverton Industries Limited (SILLVERTON)
 
-**NEUTRAL** · score **52/100** · confidence 36%
+**NEUTRAL** · score **53/100** · confidence 36%
 
 ## Issue
 
@@ -24,7 +24,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹7** (+9.7%) via ipowatch
+Grey market premium: **₹10** (+13.9%) via ipowatch
 
 ## Demand — posterior view
 
@@ -42,35 +42,35 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+15.0%**
-- Likely range: -7.1% to +37.1%
-- Probability of a positive listing: **75%**
+- Central estimate: **+17.1%**
+- Likely range: -6.5% to +40.7%
+- Probability of a positive listing: **77%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,976 | lottery | 22.7% | 47 |
-| RETAIL | 13 | ₹194,688 | lottery | 22.7% | 47 |
+| RETAIL | 1 | ₹14,976 | lottery | 24.0% | 50 |
+| RETAIL | 13 | ₹194,688 | lottery | 24.0% | 50 |
 | sNII | 14 | ₹209,664 | lottery | 72.2% | 150 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 58h 44m to the UPI mandate cut-off
+- Phase: **early**, 53h 38m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 58h 44m
+  - time to cut-off: 53h 38m
 
 ## Why it scores where it does
 
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.6% on average
+- recent IPOs listed +7.0% on average
 
 ---
-*Generated 16 Dec 2026 06:18 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 11:23 by IPO Radar. Analysis only — not investment advice.*
