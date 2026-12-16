@@ -1,6 +1,6 @@
 # Harit Industries Limited (HARITIND)
 
-**APPLY** · score **68/100** · confidence 36%
+**APPLY** · score **68/100** · confidence 45%
 
 ## Issue
 
@@ -31,6 +31,8 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (no debt data)._
 
 _No bidding data yet._
 
+Grey market premium: **₹0** (+0.0%) via ipowatch
+
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -47,9 +49,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+36.6%**
-- Likely range: -0.6% to +73.8%
-- Probability of a positive listing: **84%**
+- Central estimate: **+12.8%**
+- Likely range: -7.8% to +33.4%
+- Probability of a positive listing: **73%**
 
 ## Allotment odds
 
@@ -58,12 +60,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 115h 42m to the UPI mandate cut-off
+- Phase: **early**, 110h 27m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 115h 42m
+  - time to cut-off: 110h 27m
 
 ## Why it scores where it does
 
@@ -72,9 +74,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - High-Spread Compounder: RoNW (27.4%) exceeds Cost of Equity (13.7%) by 13.7pp
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- no GMP observed
+- grey market flat or negative
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.0% on average
 
 ---
-*Generated 16 Dec 2026 21:18 by IPO Radar. Analysis only — not investment advice.*
+*Generated 17 Dec 2026 02:33 by IPO Radar. Analysis only — not investment advice.*

@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_16 Dec 2026 21:18 IST_
+_17 Dec 2026 02:33 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,7 +8,7 @@ _16 Dec 2026 21:18 IST_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [HARITIND](HARITIND.md) | 2026-12-21 | 68 | APPLY | +36.6% | — |
+| [HARITIND](HARITIND.md) | 2026-12-21 | 68 | APPLY | +12.8% | — |
 | [ANJALILAB](ANJALILAB.md) | 2026-12-22 | 65 | APPLY | +36.7% | 47% |
 | [SVATANTRA](SVATANTRA.md) | 2026-12-18 | 64 | APPLY | +8.5% | 48% |
 | [DASRA](DASRA.md) | 2026-12-17 | 64 | APPLY | +18.3% | — |
