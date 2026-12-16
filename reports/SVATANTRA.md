@@ -1,6 +1,6 @@
 # Svatantra Microfin Limited (SVATANTRA)
 
-**APPLY** · score **67/100** · confidence 45%
+**APPLY** · score **64/100** · confidence 45%
 
 ## Issue
 
@@ -44,7 +44,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **5.91x** | 0.81x – 43.10x | 17% |
 | RETAIL | 0.00x | **2.63x** | 0.68x – 10.09x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -64,17 +64,18 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **early**, 53h 38m to the UPI mandate cut-off
+- Phase: **early**, 43h 43m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 53h 38m
+  - time to cut-off: 43h 43m
 
 ## Why it scores where it does
 
 - priced at 12.1x vs 30x benchmark - a discount
 - demand still early (22% of the bid window elapsed) - projections are indicative only
+- GMP fading - late enthusiasm is cooling
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.0% on average
 
@@ -85,4 +86,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (15.6%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 16 Dec 2026 11:23 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 21:18 by IPO Radar. Analysis only — not investment advice.*

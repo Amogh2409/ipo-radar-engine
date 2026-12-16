@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹145 – ₹153 |
 | Lot size | 90 shares (₹13,770) |
-| Issue size | ₹293 Cr |
+| Issue size | ₹205 Cr |
 | Dates | 2026-12-17 → 2026-12-21 |
 | Registrar | KFin Technologies Limited |
 | Lead managers | SMC Capitals Limited, Marwadi Chandarana Intermediaries Brokers Private Limited |
@@ -48,8 +48,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+12.6%**
-- Likely range: -7.8% to +33.1%
+- Central estimate: **+12.8%**
+- Likely range: -7.8% to +33.3%
 - Probability of a positive listing: **73%**
 
 ## Allotment odds
@@ -64,12 +64,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 125h 36m to the UPI mandate cut-off
+- Phase: **pre_open**, 115h 41m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 125h 36m
+  - time to cut-off: 115h 41m
 
 ## Why it scores where it does
 
@@ -81,4 +81,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.0% on average
 
 ---
-*Generated 16 Dec 2026 11:23 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 21:18 by IPO Radar. Analysis only — not investment advice.*

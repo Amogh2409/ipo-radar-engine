@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹774 – ₹819 |
 | Lot size | 18 shares (₹14,742) |
-| Issue size | ₹307 Cr |
+| Issue size | ₹215 Cr |
 | Dates | 2026-12-17 → 2026-12-21 |
 | Registrar | Bigshare Services Private Limited |
 | Lead managers | Cumulative Capital Private Limited, Shannon Advisors Private Limited |
@@ -48,9 +48,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+10.1%**
-- Likely range: -8.6% to +28.7%
-- Probability of a positive listing: **70%**
+- Central estimate: **+10.2%**
+- Likely range: -8.5% to +29.0%
+- Probability of a positive listing: **71%**
 
 ## Allotment odds
 
@@ -64,12 +64,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 125h 37m to the UPI mandate cut-off
+- Phase: **pre_open**, 115h 43m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 125h 37m
+  - time to cut-off: 115h 43m
 
 ## Why it scores where it does
 
@@ -86,4 +86,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (16.8%) only just clears Cost of Equity (14.2%) - thin economic spread
 
 ---
-*Generated 16 Dec 2026 11:23 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 21:18 by IPO Radar. Analysis only — not investment advice.*

@@ -1,6 +1,6 @@
 # Sillverton Industries Limited (SILLVERTON)
 
-**NEUTRAL** · score **53/100** · confidence 36%
+**NEUTRAL** · score **56/100** · confidence 36%
 
 ## Issue
 
@@ -17,6 +17,8 @@
 
 | Metric | Value |
 |---|---|
+| P/B at cap price | 3.29x |
+| NAV per share | ₹21.87 |
 
 _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
@@ -38,7 +40,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -58,19 +60,20 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **early**, 53h 38m to the UPI mandate cut-off
+- Phase: **early**, 43h 43m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 53h 38m
+  - time to cut-off: 43h 43m
 
 ## Why it scores where it does
 
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
+- GMP firming into close
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.0% on average
 
 ---
-*Generated 16 Dec 2026 11:23 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 21:18 by IPO Radar. Analysis only — not investment advice.*

@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹255 – ₹268 |
 | Lot size | 55 shares (₹14,740) |
-| Issue size | ₹431 Cr |
+| Issue size | ₹299 Cr |
 | Dates | 2026-12-17 → 2026-12-21 |
 | Registrar | MUFG Intime India Private Limited |
 | Lead managers | Equirus Capital Limited, Motilal Oswal Investment Advisors Limited |
@@ -48,8 +48,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+9.4%**
-- Likely range: -8.8% to +27.6%
+- Central estimate: **+9.6%**
+- Likely range: -8.7% to +27.9%
 - Probability of a positive listing: **70%**
 
 ## Allotment odds
@@ -64,12 +64,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 125h 37m to the UPI mandate cut-off
+- Phase: **pre_open**, 115h 42m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 125h 37m
+  - time to cut-off: 115h 42m
 
 ## Why it scores where it does
 
@@ -87,4 +87,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (16.6%) only just clears Cost of Equity (14.6%) - thin economic spread
 
 ---
-*Generated 16 Dec 2026 11:23 by IPO Radar. Analysis only — not investment advice.*
+*Generated 16 Dec 2026 21:18 by IPO Radar. Analysis only — not investment advice.*
