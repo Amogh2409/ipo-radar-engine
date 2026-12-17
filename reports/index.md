@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_17 Dec 2026 16:49 IST_
+_17 Dec 2026 23:28 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,17 +8,15 @@ _17 Dec 2026 16:49 IST_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [HARITIND](HARITIND.md) | 2026-12-21 | 73 | STRONG APPLY | +63.5% | — |
+| [HARITIND](HARITIND.md) | 2026-12-21 | 74 | STRONG APPLY | +63.5% | — |
 | [SVATANTRA](SVATANTRA.md) | 2026-12-18 | 71 | APPLY | +58.3% | 74% |
-| [ADD](ADD.md) | 2026-12-17 | 66 | APPLY | +62.6% | — |
-| [DASRA](DASRA.md) | 2026-12-17 | 66 | APPLY | +62.5% | — |
-| [ANJALILAB](ANJALILAB.md) | 2026-12-22 | 65 | APPLY | +36.7% | 47% |
+| [ANJALILAB](ANJALILAB.md) | 2026-12-22 | 65 | APPLY | +36.9% | 47% |
 | [UJINPHARMA](UJINPHARMA.md) | 2026-12-21 | 64 | APPLY | +61.8% | 30% |
 | [SILLVERTON](SILLVERTON.md) | 2026-12-18 | 60 | NEUTRAL | +60.7% | 30% |
 | [CARLINDIA](CARLINDIA.md) | 2026-12-21 | 57 | NEUTRAL | +56.1% | 74% |
 | [HOTELPOLO](HOTELPOLO.md) | 2026-12-21 | 52 | NEUTRAL | +60.3% | 30% |
 | [AELNCD4](AELNCD4.md) | 2026-12-22 | 52 | NEUTRAL | +22.9% | — |
-| [NDRINVIT](NDRINVIT.md) | 2026-12-22 | 49 | AVOID | +7.8% | 30% |
+| [NDRINVIT](NDRINVIT.md) | 2026-12-22 | 49 | AVOID | +10.1% | 19% |
 | [APPLCONTNR](APPLCONTNR.md) | 2026-12-21 | 43 | AVOID | +59.4% | 30% |
 
 ## Suggested applications
@@ -27,9 +25,9 @@ _17 Dec 2026 16:49 IST_
 |---|---|---|---|---|---|---|
 | #1 | SVATANTRA | RETAIL | 1 | ₹14,960 | 74% | ₹6,445 |
 | #1 | UJINPHARMA | RETAIL | 1 | ₹13,770 | 30% | ₹2,557 |
-| #1 | ANJALILAB | RETAIL | 1 | ₹14,553 | 47% | ₹2,524 |
+| #1 | ANJALILAB | RETAIL | 1 | ₹14,553 | 47% | ₹2,538 |
 
-Capital deployed **₹43,283** of ₹500,000, expected profit **₹11,525** (26.63% on blocked funds).
+Capital deployed **₹43,283** of ₹500,000, expected profit **₹11,539** (26.66% on blocked funds).
 
 ### Cash flow projection
 
@@ -53,8 +51,6 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 ### Skipped
 
 - **HARITIND** — no affordable application plan
-- **ADD** — no affordable application plan
-- **DASRA** — no affordable application plan
 - **SILLVERTON** — score 60 below cutoff 61
 - **CARLINDIA** — score 57 below cutoff 61
 - **HOTELPOLO** — score 52 below cutoff 61
@@ -68,6 +64,8 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 
 | IPO | Closed | Issue price | Our call | Predicted | Listed | Listing price | Listing gain | Current price | Now vs issue |
 |---|---|---|---|---|---|---|---|---|---|
+| [ADD](ADD.md) | 2026-12-17 | ₹118.00 | APPLY | +62.6% | awaiting | — | — | — | — |
+| [DASRA](DASRA.md) | 2026-12-17 | ₹194.00 | APPLY | +62.5% | awaiting | — | — | — | — |
 | [ATOMBERG](ATOMBERG.md) | 2026-12-15 | ₹127.00 | NEUTRAL | +38.6% | awaiting | — | — | — | — |
 | [PRISMOYO](PRISMOYO.md) | 2026-12-15 | ₹13.00 | NEUTRAL | +3.7% | awaiting | — | — | — | — |
 | [FIBE](FIBE.md) | 2026-12-14 | ₹179.00 | NEUTRAL | +0.0% | 2026-12-17 | ₹177.95 | -0.6% | ₹193.24 | +8.0% |
@@ -96,5 +94,3 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | [WATRANA](WATRANA.md) | 2026-11-23 | ₹245.00 | NEUTRAL | +19.4% | awaiting | — | — | — | — |
 | [CRYSTALCP](CRYSTALCP.md) | 2026-11-20 | ₹272.00 | NEUTRAL | +14.5% | 2026-11-26 | ₹278.00 | +2.2% | ₹224.03 | -17.6% |
 | BOMBAYCOATEDSPECIALS | 2026-11-02 | ₹82.00 | — | — | awaiting | — | — | — | — |
-| MKSONSFINEJEWELS | 2026-10-30 | ₹162.00 | — | — | awaiting | — | — | — | — |
-| BLSPOLYMERS | 2026-10-29 | ₹150.00 | — | — | awaiting | — | — | — | — |

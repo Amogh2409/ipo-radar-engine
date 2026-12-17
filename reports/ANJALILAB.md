@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹512 – ₹539 |
 | Lot size | 27 shares (₹14,553) |
-| Issue size | ₹1,158 Cr |
+| Issue size | ₹811 Cr |
 | Dates | 2026-12-18 → 2026-12-22 |
 | Registrar | MUFG Intime India Private Limited |
 | Lead managers | IIFL Capital Services Limited, Axis Capital Limited |
@@ -45,8 +45,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+36.7%**
-- Likely range: -0.5% to +74.0%
+- Central estimate: **+36.9%**
+- Likely range: -0.5% to +74.3%
 - Probability of a positive listing: **84%**
 
 ## Allotment odds
@@ -61,12 +61,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 120h 10m to the UPI mandate cut-off
+- Phase: **pre_open**, 113h 31m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-22T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 120h 10m
+  - time to cut-off: 113h 31m
 
 ## Why it scores where it does
 
@@ -79,4 +79,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.3% on average
 
 ---
-*Generated 17 Dec 2026 16:49 by IPO Radar. Analysis only — not investment advice.*
+*Generated 17 Dec 2026 23:28 by IPO Radar. Analysis only — not investment advice.*
