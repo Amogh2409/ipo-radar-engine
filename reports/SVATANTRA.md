@@ -1,6 +1,6 @@
 # Svatantra Microfin Limited (SVATANTRA)
 
-**APPLY** · score **64/100** · confidence 45%
+**APPLY** · score **71/100** · confidence 45%
 
 ## Issue
 
@@ -30,7 +30,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹2** (+1.8%) via ipowatch
+Grey market premium: **₹110** (+100.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -44,40 +44,41 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **5.91x** | 0.81x – 43.10x | 17% |
 | RETAIL | 0.00x | **2.63x** | 0.68x – 10.09x | 31% |
 
-_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
+_Score weighting right now: demand 19.7%, valuation 18.1%, financials 20.2% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+8.5%**
-- Likely range: -9.1% to +26.1%
-- Probability of a positive listing: **69%**
+- Central estimate: **+58.3%**
+- Likely range: +6.0% to +110.6%
+- Probability of a positive listing: **87%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,960 | lottery | 47.9% | 65 |
-| RETAIL | 13 | ₹194,480 | lottery | 47.9% | 65 |
+| RETAIL | 1 | ₹14,960 | lottery | 73.9% | 100 |
+| RETAIL | 13 | ₹194,480 | lottery | 73.9% | 100 |
 | sNII | 14 | ₹209,440 | proportionate | 100.0% | 136 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 38h 28m to the UPI mandate cut-off
+- Phase: **early**, 24h 12m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 38h 28m
+  - time to cut-off: 24h 12m
 
 ## Why it scores where it does
 
 - priced at 12.1x vs 30x benchmark - a discount
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- GMP fading - late enthusiasm is cooling
+- strong grey market premium (+100.0%)
+- GMP firming into close
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.0% on average
+- recent IPOs listed +7.3% on average
 
 ## Risks
 
@@ -86,4 +87,4 @@ _Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — 
 - RoNW (15.6%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 17 Dec 2026 02:33 by IPO Radar. Analysis only — not investment advice.*
+*Generated 17 Dec 2026 16:49 by IPO Radar. Analysis only — not investment advice.*

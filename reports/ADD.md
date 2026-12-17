@@ -1,6 +1,6 @@
 # Alps Digital Devices Limited (ADD)
 
-**NEUTRAL** · score **59/100** · confidence 36%
+**APPLY** · score **66/100** · confidence 36%
 
 ## Issue
 
@@ -27,7 +27,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹0** (+0.0%) via ipowatch
+Grey market premium: **₹118** (+100.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -41,13 +41,13 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — demand earns influence as the book fills._
+_Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+11.9%**
-- Likely range: -8.1% to +31.8%
-- Probability of a positive listing: **72%**
+- Central estimate: **+62.6%**
+- Likely range: +7.2% to +117.9%
+- Probability of a positive listing: **87%**
 
 ## Allotment odds
 
@@ -56,12 +56,10 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 
 ## Execution
 
-- Phase: **final_day_morning**, 14h 29m to the UPI mandate cut-off
+- Phase: **final_call**, 13m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-17T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 17 Dec 17:00 IST.
-  - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 14h 29m
+  - no listing estimate or allotment odds available yet
 
 ## Why it scores where it does
 
@@ -69,9 +67,10 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 - High-Spread Compounder: RoNW (45.7%) exceeds Cost of Equity (13.7%) by 32.0pp
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- grey market flat or negative
+- strong grey market premium (+100.0%)
+- GMP firming into close
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.0% on average
+- recent IPOs listed +7.3% on average
 
 ---
-*Generated 17 Dec 2026 02:33 by IPO Radar. Analysis only — not investment advice.*
+*Generated 17 Dec 2026 16:49 by IPO Radar. Analysis only — not investment advice.*

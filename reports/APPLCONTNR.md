@@ -1,6 +1,6 @@
 # APPL Containers Limited (APPLCONTNR)
 
-**STRONG AVOID** · score **35/100** · confidence 45%
+**AVOID** · score **43/100** · confidence 45%
 
 ## Issue
 
@@ -30,7 +30,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹24** (+2.9%) via ipowatch
+Grey market premium: **₹819** (+100.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -44,39 +44,41 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 8.2%, valuation 23.6%, financials 26.2% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+10.2%**
-- Likely range: -8.5% to +29.0%
-- Probability of a positive listing: **71%**
+- Central estimate: **+59.4%**
+- Likely range: +6.3% to +112.6%
+- Probability of a positive listing: **87%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,742 | lottery | 20.0% | 4 |
-| RETAIL | 13 | ₹191,646 | lottery | 20.0% | 4 |
+| RETAIL | 1 | ₹14,742 | lottery | 30.0% | 5 |
+| RETAIL | 13 | ₹191,646 | lottery | 30.0% | 5 |
 | sNII | 14 | ₹206,388 | lottery | 72.2% | 13 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 110h 28m to the UPI mandate cut-off
+- Phase: **early**, 96h 12m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 110h 28m
+  - time to cut-off: 96h 12m
 
 ## Why it scores where it does
 
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
+- strong grey market premium (+100.0%)
+- GMP firming into close
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.0% on average
+- recent IPOs listed +7.3% on average
 
 ## Risks
 
@@ -86,4 +88,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW (16.8%) only just clears Cost of Equity (14.2%) - thin economic spread
 
 ---
-*Generated 17 Dec 2026 02:33 by IPO Radar. Analysis only — not investment advice.*
+*Generated 17 Dec 2026 16:49 by IPO Radar. Analysis only — not investment advice.*
