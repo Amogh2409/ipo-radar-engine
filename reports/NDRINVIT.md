@@ -1,6 +1,6 @@
 # NDR InvIT Trust (NDRINVIT)
 
-**NEUTRAL** · score **56/100** · confidence 36%
+**NEUTRAL** · score **57/100** · confidence 36%
 
 ## Issue
 
@@ -38,7 +38,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 7.9%, valuation 23.7%, financials 26.4% — demand earns influence as the book fills._
+_Score weighting right now: demand 8.4%, valuation 23.5%, financials 26.1% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -58,20 +58,21 @@ _Score weighting right now: demand 7.9%, valuation 23.7%, financials 26.4% — d
 
 ## Execution
 
-- Phase: **early**, 115h 38m to the UPI mandate cut-off
+- Phase: **early**, 108h 47m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-23T12:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 23 Dec 12:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 115h 38m
+  - time to cut-off: 108h 47m
 
 ## Why it scores where it does
 
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - strong grey market premium (+100.0%)
+- GMP firming into close
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 18 Dec 2026 16:22 by IPO Radar. Analysis only — not investment advice.*
+*Generated 18 Dec 2026 23:14 by IPO Radar. Analysis only — not investment advice.*

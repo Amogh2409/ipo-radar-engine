@@ -60,11 +60,11 @@ _Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — 
 
 ## Execution
 
-- Phase: **decision_window**, 40m to the UPI mandate cut-off
+- Phase: **closed**, closed to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (NSE issue circular)
-- Call: **AVOID**
-- Cut-off 17:00 IST
-  - composite score 61 is below 61
+- Call: **WAIT**
+- Bidding has closed.
+  - window shut - nothing to do
 
 ## Why it scores where it does
 
@@ -76,4 +76,4 @@ _Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — 
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 18 Dec 2026 16:22 by IPO Radar. Analysis only — not investment advice.*
+*Generated 18 Dec 2026 23:14 by IPO Radar. Analysis only — not investment advice.*

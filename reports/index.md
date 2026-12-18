@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_18 Dec 2026 16:22 IST_
+_18 Dec 2026 23:14 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -10,12 +10,11 @@ _18 Dec 2026 16:22 IST_
 |---|---|---|---|---|---|
 | [SUPREET](SUPREET.md) | 2026-12-24 | 79 | STRONG APPLY | +63.3% | 30% |
 | [HARITIND](HARITIND.md) | 2026-12-21 | 74 | STRONG APPLY | +63.5% | — |
-| [SVATANTRA](SVATANTRA.md) | 2026-12-18 | 71 | APPLY | +58.3% | 74% |
-| [ANJALILAB](ANJALILAB.md) | 2026-12-22 | 65 | APPLY | +59.4% | 49% |
+| [ANJALILAB](ANJALILAB.md) | 2026-12-22 | 66 | APPLY | +59.4% | 49% |
 | [UJINPHARMA](UJINPHARMA.md) | 2026-12-21 | 64 | APPLY | +61.8% | 30% |
-| [SILLVERTON](SILLVERTON.md) | 2026-12-18 | 61 | NEUTRAL | +60.7% | 30% |
 | [CARLINDIA](CARLINDIA.md) | 2026-12-21 | 58 | NEUTRAL | +56.1% | 74% |
-| [NDRINVIT](NDRINVIT.md) | 2026-12-22 | 56 | NEUTRAL | +60.8% | 30% |
+| [NDRINVIT](NDRINVIT.md) | 2026-12-22 | 57 | NEUTRAL | +60.8% | 30% |
+| [KBUILD](KBUILD.md) | 2026-12-24 | 56 | NEUTRAL | +61.3% | 30% |
 | [ECOFUEL](ECOFUEL.md) | 2026-12-23 | 55 | NEUTRAL | +61.6% | — |
 | [HOTELPOLO](HOTELPOLO.md) | 2026-12-21 | 54 | NEUTRAL | +60.3% | 30% |
 | [AELNCD4](AELNCD4.md) | 2026-12-22 | 52 | NEUTRAL | +22.9% | — |
@@ -26,12 +25,11 @@ _18 Dec 2026 16:22 IST_
 
 | PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
 |---|---|---|---|---|---|---|
-| #1 | SVATANTRA | RETAIL | 1 | ₹14,960 | 74% | ₹6,445 |
 | #1 | UJINPHARMA | RETAIL | 1 | ₹13,770 | 30% | ₹2,557 |
 | #1 | ANJALILAB | RETAIL | 1 | ₹14,553 | 49% | ₹4,197 |
 | #1 | SUPREET | RETAIL | 1 | ₹14,910 | 30% | ₹2,835 |
 
-Capital deployed **₹43,283** of ₹500,000, expected profit **₹16,034** (37.04% on blocked funds).
+Capital deployed **₹43,233** of ₹500,000, expected profit **₹9,589** (22.18% on blocked funds).
 
 ### Cash flow projection
 
@@ -39,13 +37,10 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 
 | Date | Blocked | Released | Outstanding | Free to deploy | Movements |
 |---|---|---|---|---|---|
-| Fri 18 Dec | ₹14,960 | — | ₹14,960 | ₹485,040 | +SVATANTRA |
-| Sat 19 Dec | — | — | ₹14,960 | ₹485,040 | — |
-| Sun 20 Dec | — | — | ₹14,960 | ₹485,040 | — |
-| Mon 21 Dec | ₹13,770 | — | ₹28,730 | ₹471,270 | +UJINPHARMA |
-| Tue 22 Dec | ₹14,553 | — | ₹43,283 | ₹456,717 | +ANJALILAB |
-| Wed 23 Dec | — | — | ₹43,283 | ₹456,717 | — |
-| Thu 24 Dec | — | ₹50 | ₹43,233 | ₹456,767 | +SUPREET -SVATANTRA |
+| Mon 21 Dec | ₹13,770 | — | ₹13,770 | ₹486,230 | +UJINPHARMA |
+| Tue 22 Dec | ₹14,553 | — | ₹28,323 | ₹471,677 | +ANJALILAB |
+| Wed 23 Dec | — | — | ₹28,323 | ₹471,677 | — |
+| Thu 24 Dec | ₹14,910 | — | ₹43,233 | ₹456,767 | +SUPREET |
 | Fri 25 Dec | — | — | ₹43,233 | ₹456,767 | — |
 | Sat 26 Dec | — | — | ₹43,233 | ₹456,767 | — |
 | Sun 27 Dec | — | — | ₹43,233 | ₹456,767 | — |
@@ -57,9 +52,9 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 ### Skipped
 
 - **HARITIND** — no affordable application plan
-- **SILLVERTON** — score 61 below cutoff 61
 - **CARLINDIA** — score 58 below cutoff 61
-- **NDRINVIT** — score 56 below cutoff 61
+- **NDRINVIT** — score 57 below cutoff 61
+- **KBUILD** — score 56 below cutoff 61
 - **ECOFUEL** — score 55 below cutoff 61
 - **HOTELPOLO** — score 54 below cutoff 61
 - **AELNCD4** — score 52 below cutoff 61
@@ -72,6 +67,8 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 
 | IPO | Closed | Issue price | Our call | Predicted | Listed | Listing price | Listing gain | Current price | Now vs issue |
 |---|---|---|---|---|---|---|---|---|---|
+| [SILLVERTON](SILLVERTON.md) | 2026-12-18 | ₹72.00 | NEUTRAL | +60.7% | awaiting | — | — | — | — |
+| [SVATANTRA](SVATANTRA.md) | 2026-12-18 | ₹110.00 | APPLY | +58.3% | awaiting | — | — | — | — |
 | [ADD](ADD.md) | 2026-12-17 | ₹118.00 | APPLY | +62.6% | awaiting | — | — | — | — |
 | [DASRA](DASRA.md) | 2026-12-17 | ₹194.00 | APPLY | +62.5% | awaiting | — | — | — | — |
 | [ATOMBERG](ATOMBERG.md) | 2026-12-15 | ₹127.00 | NEUTRAL | +38.6% | 2026-12-18 | ₹166.00 | +30.7% | ₹178.07 | +40.2% |
@@ -100,5 +97,3 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | [SHREESIDHI](SHREESIDHI.md) | 2026-11-27 | ₹142.00 | APPLY | +13.1% | awaiting | — | — | — | — |
 | [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹135.06 | -0.7% |
 | [WATRANA](WATRANA.md) | 2026-11-23 | ₹245.00 | NEUTRAL | +19.4% | awaiting | — | — | — | — |
-| [CRYSTALCP](CRYSTALCP.md) | 2026-11-20 | ₹272.00 | NEUTRAL | +14.5% | 2026-11-26 | ₹278.00 | +2.2% | ₹227.27 | -16.4% |
-| BOMBAYCOATEDSPECIALS | 2026-11-02 | ₹82.00 | — | — | awaiting | — | — | — | — |

@@ -1,6 +1,6 @@
 # Anjali Labtech Limited (ANJALILAB)
 
-**APPLY** · score **65/100** · confidence 36%
+**APPLY** · score **66/100** · confidence 36%
 
 ## Issue
 
@@ -41,7 +41,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
 | RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
 
-_Score weighting right now: demand 7.9%, valuation 23.7%, financials 26.4% — demand earns influence as the book fills._
+_Score weighting right now: demand 8.4%, valuation 23.5%, financials 26.1% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -61,12 +61,12 @@ _Score weighting right now: demand 7.9%, valuation 23.7%, financials 26.4% — d
 
 ## Execution
 
-- Phase: **early**, 96h 38m to the UPI mandate cut-off
+- Phase: **early**, 89h 47m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-22T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 96h 38m
+  - time to cut-off: 89h 47m
 
 ## Why it scores where it does
 
@@ -74,9 +74,10 @@ _Score weighting right now: demand 7.9%, valuation 23.7%, financials 26.4% — d
 - High-Spread Compounder: RoNW (48.0%) exceeds Cost of Equity (13.7%) by 34.3pp
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - strong grey market premium (+100.0%)
+- GMP firming into close
 - mostly fresh capital (80%) into the business
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 18 Dec 2026 16:22 by IPO Radar. Analysis only — not investment advice.*
+*Generated 18 Dec 2026 23:14 by IPO Radar. Analysis only — not investment advice.*
