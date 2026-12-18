@@ -1,6 +1,6 @@
 # Carlsberg India Limited (CARLINDIA)
 
-**NEUTRAL** · score **57/100** · confidence 45%
+**NEUTRAL** · score **58/100** · confidence 45%
 
 ## Issue
 
@@ -44,7 +44,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **5.91x** | 0.81x – 43.10x | 17% |
 | RETAIL | 0.00x | **2.63x** | 0.68x – 10.09x | 31% |
 
-_Score weighting right now: demand 8.4%, valuation 23.5%, financials 26.1% — demand earns influence as the book fills._
+_Score weighting right now: demand 13.2%, valuation 21.2%, financials 23.6% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -64,12 +64,12 @@ _Score weighting right now: demand 8.4%, valuation 23.5%, financials 26.1% — d
 
 ## Execution
 
-- Phase: **early**, 89h 33m to the UPI mandate cut-off
+- Phase: **early**, 72h 39m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 89h 33m
+  - time to cut-off: 72h 39m
 
 ## Why it scores where it does
 
@@ -80,11 +80,11 @@ _Score weighting right now: demand 8.4%, valuation 23.5%, financials 26.1% — d
 - strong grey market premium (+100.0%)
 - GMP firming into close
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.3% on average
+- recent IPOs listed +7.8% on average
 
 ## Risks
 
 - priced at 63.0x vs 24x benchmark - demanding
 
 ---
-*Generated 17 Dec 2026 23:28 by IPO Radar. Analysis only — not investment advice.*
+*Generated 18 Dec 2026 16:22 by IPO Radar. Analysis only — not investment advice.*

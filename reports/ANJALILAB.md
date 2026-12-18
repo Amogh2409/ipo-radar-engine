@@ -27,7 +27,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹300** (+55.7%) via ipowatch
+Grey market premium: **₹539** (+100.0%) via ipowatch
 
 ## Demand — posterior view
 
@@ -41,42 +41,42 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
 | RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 7.9%, valuation 23.7%, financials 26.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+36.9%**
-- Likely range: -0.5% to +74.3%
-- Probability of a positive listing: **84%**
+- Central estimate: **+59.4%**
+- Likely range: +6.3% to +112.5%
+- Probability of a positive listing: **87%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,553 | lottery | 47.3% | 13 |
-| RETAIL | 13 | ₹189,189 | lottery | 47.3% | 13 |
+| RETAIL | 1 | ₹14,553 | lottery | 48.6% | 13 |
+| RETAIL | 13 | ₹189,189 | lottery | 48.6% | 13 |
 | sNII | 14 | ₹203,742 | proportionate | 100.0% | 27 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **pre_open**, 113h 31m to the UPI mandate cut-off
+- Phase: **early**, 96h 38m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-22T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 113h 31m
+  - time to cut-off: 96h 38m
 
 ## Why it scores where it does
 
 - RoNW 48.0% - strong returns on capital
 - High-Spread Compounder: RoNW (48.0%) exceeds Cost of Equity (13.7%) by 34.3pp
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- strong grey market premium (+55.7%)
+- strong grey market premium (+100.0%)
 - mostly fresh capital (80%) into the business
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.3% on average
+- recent IPOs listed +7.8% on average
 
 ---
-*Generated 17 Dec 2026 23:28 by IPO Radar. Analysis only — not investment advice.*
+*Generated 18 Dec 2026 16:22 by IPO Radar. Analysis only — not investment advice.*

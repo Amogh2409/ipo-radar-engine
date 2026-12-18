@@ -44,7 +44,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **5.91x** | 0.81x – 43.10x | 17% |
 | RETAIL | 0.00x | **2.63x** | 0.68x – 10.09x | 31% |
 
-_Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — demand earns influence as the book fills._
+_Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -64,12 +64,14 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 
 ## Execution
 
-- Phase: **early**, 17h 34m to the UPI mandate cut-off
+- Phase: **decision_window**, 40m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (NSE issue circular)
-- Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.
-  - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 17h 34m
+- Call: **APPLY** — RETAIL × 1 lot(s), ₹14,960 blocked
+- Price: Tick CUT-OFF. It accepts whatever price is discovered, so your bid stays valid if the issue prices at the cap.
+- PLACE THE BID NOW, accept the UPI mandate by 16:40 IST. Hard cut-off 17:00 IST (40m left). Accepting the mandate is a separate step in your banking app - a placed bid with an unaccepted mandate is not an application.
+  - lottery: lottery for 1 lot; ~1.94 mean lots/application against 2.63x
+  - ~74% chance of allotment, 43.08% return on the cash blocked
+  - extra lots on this PAN would not raise the odds - only extra PANs do
 
 ## Why it scores where it does
 
@@ -78,7 +80,7 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 - strong grey market premium (+100.0%)
 - GMP firming into close
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.3% on average
+- recent IPOs listed +7.8% on average
 
 ## Risks
 
@@ -87,4 +89,4 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 - RoNW (15.6%) only just clears Cost of Equity (13.7%) - thin economic spread
 
 ---
-*Generated 17 Dec 2026 23:28 by IPO Radar. Analysis only — not investment advice.*
+*Generated 18 Dec 2026 16:22 by IPO Radar. Analysis only — not investment advice.*

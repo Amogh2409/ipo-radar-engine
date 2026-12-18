@@ -1,6 +1,6 @@
 # Sillverton Industries Limited (SILLVERTON)
 
-**NEUTRAL** · score **60/100** · confidence 36%
+**NEUTRAL** · score **61/100** · confidence 36%
 
 ## Issue
 
@@ -40,7 +40,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — demand earns influence as the book fills._
+_Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -60,12 +60,11 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 
 ## Execution
 
-- Phase: **early**, 17h 35m to the UPI mandate cut-off
+- Phase: **decision_window**, 40m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-18T17:00+05:30 IST** (NSE issue circular)
-- Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 18 Dec 17:00 IST.
-  - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 17h 35m
+- Call: **AVOID**
+- Cut-off 17:00 IST
+  - composite score 61 is below 61
 
 ## Why it scores where it does
 
@@ -74,7 +73,7 @@ _Score weighting right now: demand 19.9%, valuation 18.0%, financials 20.0% — 
 - strong grey market premium (+100.0%)
 - GMP firming into close
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.3% on average
+- recent IPOs listed +7.8% on average
 
 ---
-*Generated 17 Dec 2026 23:28 by IPO Radar. Analysis only — not investment advice.*
+*Generated 18 Dec 2026 16:22 by IPO Radar. Analysis only — not investment advice.*
