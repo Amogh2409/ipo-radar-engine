@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_19 Dec 2026 15:53 IST_
+_19 Dec 2026 22:27 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -15,9 +15,9 @@ _19 Dec 2026 15:53 IST_
 | [UJINPHARMA](UJINPHARMA.md) | 2026-12-21 | 65 | APPLY | +61.8% | 30% |
 | [CARLINDIA](CARLINDIA.md) | 2026-12-21 | 59 | NEUTRAL | +56.1% | 74% |
 | [NDRINVIT](NDRINVIT.md) | 2026-12-22 | 58 | NEUTRAL | +60.8% | 30% |
-| [HOTELPOLO](HOTELPOLO.md) | 2026-12-21 | 55 | NEUTRAL | +60.3% | 30% |
+| [HOTELPOLO](HOTELPOLO.md) | 2026-12-21 | 56 | NEUTRAL | +60.3% | 30% |
 | [ECOFUEL](ECOFUEL.md) | 2026-12-23 | 55 | NEUTRAL | +61.6% | — |
-| [AELNCD4](AELNCD4.md) | 2026-12-22 | 52 | NEUTRAL | +22.9% | — |
+| [AELNCD4](AELNCD4.md) | 2026-12-22 | 53 | NEUTRAL | +22.9% | — |
 | [SDE](SDE.md) | 2026-12-24 | 49 | AVOID | +55.4% | 74% |
 | [APPLCONTNR](APPLCONTNR.md) | 2026-12-21 | 48 | AVOID | +59.4% | 30% |
 
@@ -55,9 +55,9 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 - **HARITIND** — no affordable application plan
 - **CARLINDIA** — score 59 below cutoff 61
 - **NDRINVIT** — score 58 below cutoff 61
-- **HOTELPOLO** — score 55 below cutoff 61
+- **HOTELPOLO** — score 56 below cutoff 61
 - **ECOFUEL** — score 55 below cutoff 61
-- **AELNCD4** — score 52 below cutoff 61
+- **AELNCD4** — score 53 below cutoff 61
 - **SDE** — score 49 below cutoff 61
 - **APPLCONTNR** — score 48 below cutoff 61
 
