@@ -1,7 +1,7 @@
 [
   {
     "symbol": "SUPREET",
-    "ts": "2026-12-20T16:00:19",
+    "ts": "2026-12-20T22:43:49",
     "score": 79.2,
     "grade": "STRONG APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -193,13 +193,13 @@
       "symbol": "SUPREET",
       "name": "Supreet Chemicals Limited",
       "clock": {
-        "now_ist": "2026-12-20T16:00:19+05:30",
+        "now_ist": "2026-12-20T22:43:49+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-24T17:00+05:30",
         "submit_by": "2026-12-24T16:00+05:30",
         "mandate_by": "2026-12-24T16:40+05:30",
-        "countdown": "96h 59m",
+        "countdown": "90h 16m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -215,7 +215,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 24 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 96h 59m"
+          "time to cut-off: 90h 16m"
         ]
       },
       "alerts": [],
@@ -284,7 +284,7 @@
   },
   {
     "symbol": "KBUILD",
-    "ts": "2026-12-20T15:59:19",
+    "ts": "2026-12-20T22:42:48",
     "score": 76.5,
     "grade": "STRONG APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -477,13 +477,13 @@
       "symbol": "KBUILD",
       "name": "Krishna Buildspace Limited",
       "clock": {
-        "now_ist": "2026-12-20T15:59:19+05:30",
+        "now_ist": "2026-12-20T22:42:48+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-24T17:00+05:30",
         "submit_by": "2026-12-24T16:00+05:30",
         "mandate_by": "2026-12-24T16:40+05:30",
-        "countdown": "97h 00m",
+        "countdown": "90h 17m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -499,7 +499,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 24 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 97h 00m"
+          "time to cut-off: 90h 17m"
         ]
       },
       "alerts": [],
@@ -572,8 +572,8 @@
   },
   {
     "symbol": "HARITIND",
-    "ts": "2026-12-20T15:57:01",
-    "score": 72.6,
+    "ts": "2026-12-20T22:40:28",
+    "score": 72.5,
     "grade": "STRONG APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
     "stance_longterm": "worth holding - good business at a defensible price",
@@ -721,13 +721,13 @@
       "symbol": "HARITIND",
       "name": "Harit Industries Limited",
       "clock": {
-        "now_ist": "2026-12-20T15:57:01+05:30",
+        "now_ist": "2026-12-20T22:40:28+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-21T17:00+05:30",
         "submit_by": "2026-12-21T16:00+05:30",
         "mandate_by": "2026-12-21T16:40+05:30",
-        "countdown": "25h 02m",
+        "countdown": "18h 19m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -743,16 +743,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 25h 02m"
+          "time to cut-off: 18h 19m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 22.2,
-      "valuation": 17.0,
-      "financials": 18.8
+      "demand": 22.9,
+      "valuation": 16.6,
+      "financials": 18.5
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -813,7 +813,7 @@
   },
   {
     "symbol": "ANJALILAB",
-    "ts": "2026-12-20T15:58:31",
+    "ts": "2026-12-20T22:41:59",
     "score": 66.4,
     "grade": "APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1004,13 +1004,13 @@
       "symbol": "ANJALILAB",
       "name": "Anjali Labtech Limited",
       "clock": {
-        "now_ist": "2026-12-20T15:58:31+05:30",
+        "now_ist": "2026-12-20T22:41:59+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-22T17:00+05:30",
         "submit_by": "2026-12-22T16:00+05:30",
         "mandate_by": "2026-12-22T16:40+05:30",
-        "countdown": "49h 01m",
+        "countdown": "42h 18m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1026,16 +1026,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 49h 01m"
+          "time to cut-off: 42h 18m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 17.7,
-      "valuation": 19.1,
-      "financials": 21.2
+      "demand": 18.4,
+      "valuation": 18.8,
+      "financials": 20.8
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -1089,8 +1089,8 @@
   },
   {
     "symbol": "UJINPHARMA",
-    "ts": "2026-12-20T15:57:57",
-    "score": 65.1,
+    "ts": "2026-12-20T22:41:24",
+    "score": 65.2,
     "grade": "APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
     "stance_longterm": "average - no strong long-term case",
@@ -1280,13 +1280,13 @@
       "symbol": "UJINPHARMA",
       "name": "Ujin Pharma Limited",
       "clock": {
-        "now_ist": "2026-12-20T15:57:57+05:30",
+        "now_ist": "2026-12-20T22:41:24+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-21T17:00+05:30",
         "submit_by": "2026-12-21T16:00+05:30",
         "mandate_by": "2026-12-21T16:40+05:30",
-        "countdown": "25h 02m",
+        "countdown": "18h 18m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1302,16 +1302,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 25h 02m"
+          "time to cut-off: 18h 18m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 22.2,
-      "valuation": 17.0,
-      "financials": 18.8
+      "demand": 22.9,
+      "valuation": 16.6,
+      "financials": 18.5
     },
     "valuation": {
       "sector_key": "pharma",
@@ -1368,8 +1368,8 @@
   },
   {
     "symbol": "CARLINDIA",
-    "ts": "2026-12-20T15:56:36",
-    "score": 59.4,
+    "ts": "2026-12-20T22:40:03",
+    "score": 59.5,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
     "stance_longterm": "good business, rich price - consider buying post-listing dips",
@@ -1561,13 +1561,13 @@
       "symbol": "CARLINDIA",
       "name": "Carlsberg India Limited",
       "clock": {
-        "now_ist": "2026-12-20T15:56:36+05:30",
+        "now_ist": "2026-12-20T22:40:03+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-21T17:00+05:30",
         "submit_by": "2026-12-21T16:00+05:30",
         "mandate_by": "2026-12-21T16:40+05:30",
-        "countdown": "25h 03m",
+        "countdown": "18h 19m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1583,16 +1583,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 25h 03m"
+          "time to cut-off: 18h 19m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 22.2,
-      "valuation": 17.0,
-      "financials": 18.8
+      "demand": 22.9,
+      "valuation": 16.6,
+      "financials": 18.5
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -1652,8 +1652,8 @@
   },
   {
     "symbol": "NDRINVIT",
-    "ts": "2026-12-20T15:58:32",
-    "score": 59.2,
+    "ts": "2026-12-20T22:42:00",
+    "score": 59.4,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
     "stance_longterm": "average - no strong long-term case",
@@ -1841,13 +1841,13 @@
       "symbol": "NDRINVIT",
       "name": "NDR InvIT Trust",
       "clock": {
-        "now_ist": "2026-12-20T15:58:32+05:30",
+        "now_ist": "2026-12-20T22:42:00+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-23T12:00+05:30",
         "submit_by": "2026-12-23T11:00+05:30",
         "mandate_by": "2026-12-23T11:40+05:30",
-        "countdown": "68h 01m",
+        "countdown": "61h 17m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1863,16 +1863,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 23 Dec 12:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 68h 01m"
+          "time to cut-off: 61h 17m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 17.7,
-      "valuation": 19.1,
-      "financials": 21.2
+      "demand": 18.4,
+      "valuation": 18.8,
+      "financials": 20.8
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -1924,8 +1924,8 @@
   },
   {
     "symbol": "HOTELPOLO",
-    "ts": "2026-12-20T15:57:33",
-    "score": 56.8,
+    "ts": "2026-12-20T22:41:00",
+    "score": 57.0,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
     "stance_longterm": "average - no strong long-term case",
@@ -2118,13 +2118,13 @@
       "symbol": "HOTELPOLO",
       "name": "Hotel Polo Towers Limited",
       "clock": {
-        "now_ist": "2026-12-20T15:57:33+05:30",
+        "now_ist": "2026-12-20T22:41:00+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-21T17:00+05:30",
         "submit_by": "2026-12-21T16:00+05:30",
         "mandate_by": "2026-12-21T16:40+05:30",
-        "countdown": "25h 02m",
+        "countdown": "18h 18m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -2140,16 +2140,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 25h 02m"
+          "time to cut-off: 18h 18m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 22.2,
-      "valuation": 17.0,
-      "financials": 18.8
+      "demand": 22.9,
+      "valuation": 16.6,
+      "financials": 18.5
     },
     "valuation": {
       "sector_key": "hotel",
@@ -2209,7 +2209,7 @@
   },
   {
     "symbol": "ECOFUEL",
-    "ts": "2026-12-20T15:58:48",
+    "ts": "2026-12-20T22:42:16",
     "score": 55.3,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -2357,13 +2357,13 @@
       "symbol": "ECOFUEL",
       "name": "Eco Fuel Systems (India) Limited",
       "clock": {
-        "now_ist": "2026-12-20T15:58:48+05:30",
+        "now_ist": "2026-12-20T22:42:16+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-23T17:00+05:30",
         "submit_by": "2026-12-23T16:00+05:30",
         "mandate_by": "2026-12-23T16:40+05:30",
-        "countdown": "73h 01m",
+        "countdown": "66h 17m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -2379,7 +2379,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 23 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 73h 01m"
+          "time to cut-off: 66h 17m"
         ]
       },
       "alerts": [],
@@ -2445,8 +2445,8 @@
   },
   {
     "symbol": "AELNCD4",
-    "ts": "2026-12-20T15:57:57",
-    "score": 52.8,
+    "ts": "2026-12-20T22:41:24",
+    "score": 52.9,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
     "stance_longterm": "average - no strong long-term case",
@@ -2589,13 +2589,13 @@
       "symbol": "AELNCD4",
       "name": "Adani Enterprises Limited",
       "clock": {
-        "now_ist": "2026-12-20T15:57:57+05:30",
+        "now_ist": "2026-12-20T22:41:24+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-22T17:00+05:30",
         "submit_by": "2026-12-22T16:00+05:30",
         "mandate_by": "2026-12-22T16:40+05:30",
-        "countdown": "49h 02m",
+        "countdown": "42h 18m",
         "source": "close date + 17:00 IST"
       },
       "spikes": {},
@@ -2611,16 +2611,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 49h 02m"
+          "time to cut-off: 42h 18m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 23.9,
-      "valuation": 16.2,
-      "financials": 18.0
+      "demand": 24.1,
+      "valuation": 16.1,
+      "financials": 17.8
     },
     "valuation": {
       "sector_key": "unclassified",
@@ -2672,8 +2672,8 @@
   },
   {
     "symbol": "APPLCONTNR",
-    "ts": "2026-12-20T15:56:01",
-    "score": 50.2,
+    "ts": "2026-12-20T22:39:28",
+    "score": 50.5,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
     "stance_longterm": "weak fundamentals - not a hold",
@@ -2866,13 +2866,13 @@
       "symbol": "APPLCONTNR",
       "name": "APPL Containers Limited",
       "clock": {
-        "now_ist": "2026-12-20T15:56:01+05:30",
+        "now_ist": "2026-12-20T22:39:28+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-21T17:00+05:30",
         "submit_by": "2026-12-21T16:00+05:30",
         "mandate_by": "2026-12-21T16:40+05:30",
-        "countdown": "25h 03m",
+        "countdown": "18h 20m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -2888,16 +2888,16 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 25h 03m"
+          "time to cut-off: 18h 20m"
         ]
       },
       "alerts": [],
       "max_level": "INFO"
     },
     "weights_used": {
-      "demand": 22.2,
-      "valuation": 17.0,
-      "financials": 18.8
+      "demand": 22.9,
+      "valuation": 16.6,
+      "financials": 18.5
     },
     "valuation": {
       "sector_key": "it",
@@ -2956,7 +2956,7 @@
   },
   {
     "symbol": "SDE",
-    "ts": "2026-12-20T15:59:54",
+    "ts": "2026-12-20T22:43:23",
     "score": 48.8,
     "grade": "AVOID",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -3150,13 +3150,13 @@
       "symbol": "SDE",
       "name": "Sagar Defence Engineering Limited",
       "clock": {
-        "now_ist": "2026-12-20T15:59:54+05:30",
+        "now_ist": "2026-12-20T22:43:23+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-24T17:00+05:30",
         "submit_by": "2026-12-24T16:00+05:30",
         "mandate_by": "2026-12-24T16:40+05:30",
-        "countdown": "97h 00m",
+        "countdown": "90h 16m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -3172,7 +3172,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 24 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 97h 00m"
+          "time to cut-off: 90h 16m"
         ]
       },
       "alerts": [],

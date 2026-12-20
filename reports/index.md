@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_20 Dec 2026 16:00 IST_
+_20 Dec 2026 22:43 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -10,10 +10,10 @@ _20 Dec 2026 16:00 IST_
 |---|---|---|---|---|---|
 | [SUPREET](SUPREET.md) | 2026-12-24 | 79 | STRONG APPLY | +63.3% | 30% |
 | [KBUILD](KBUILD.md) | 2026-12-24 | 76 | STRONG APPLY | +63.6% | 30% |
-| [HARITIND](HARITIND.md) | 2026-12-21 | 73 | STRONG APPLY | +63.5% | — |
+| [HARITIND](HARITIND.md) | 2026-12-21 | 72 | STRONG APPLY | +63.5% | — |
 | [ANJALILAB](ANJALILAB.md) | 2026-12-22 | 66 | APPLY | +59.4% | 49% |
 | [UJINPHARMA](UJINPHARMA.md) | 2026-12-21 | 65 | APPLY | +61.8% | 30% |
-| [CARLINDIA](CARLINDIA.md) | 2026-12-21 | 59 | NEUTRAL | +56.1% | 74% |
+| [CARLINDIA](CARLINDIA.md) | 2026-12-21 | 60 | NEUTRAL | +56.1% | 74% |
 | [NDRINVIT](NDRINVIT.md) | 2026-12-22 | 59 | NEUTRAL | +60.8% | 30% |
 | [HOTELPOLO](HOTELPOLO.md) | 2026-12-21 | 57 | NEUTRAL | +60.3% | 30% |
 | [ECOFUEL](ECOFUEL.md) | 2026-12-23 | 55 | NEUTRAL | +61.6% | — |
@@ -53,7 +53,7 @@ _ASBA blocks capital from the close date until roughly T+3 business days, so wha
 ### Skipped
 
 - **HARITIND** — no affordable application plan
-- **CARLINDIA** — score 59 below cutoff 61
+- **CARLINDIA** — score 60 below cutoff 61
 - **NDRINVIT** — score 59 below cutoff 61
 - **HOTELPOLO** — score 57 below cutoff 61
 - **ECOFUEL** — score 55 below cutoff 61

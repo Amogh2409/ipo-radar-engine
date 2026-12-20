@@ -1,6 +1,6 @@
 # Harit Industries Limited (HARITIND)
 
-**STRONG APPLY** · score **73/100** · confidence 45%
+**STRONG APPLY** · score **72/100** · confidence 45%
 
 ## Issue
 
@@ -45,7 +45,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 22.2%, valuation 17.0%, financials 18.8% — demand earns influence as the book fills._
+_Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -60,12 +60,12 @@ _Score weighting right now: demand 22.2%, valuation 17.0%, financials 18.8% — 
 
 ## Execution
 
-- Phase: **early**, 25h 02m to the UPI mandate cut-off
+- Phase: **early**, 18h 19m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 25h 02m
+  - time to cut-off: 18h 19m
 
 ## Why it scores where it does
 
@@ -80,4 +80,4 @@ _Score weighting right now: demand 22.2%, valuation 17.0%, financials 18.8% — 
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 20 Dec 2026 16:00 by IPO Radar. Analysis only — not investment advice.*
+*Generated 20 Dec 2026 22:43 by IPO Radar. Analysis only — not investment advice.*
