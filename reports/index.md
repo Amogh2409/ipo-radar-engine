@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_21 Dec 2026 17:51 IST_
+_22 Dec 2026 02:34 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,45 +8,14 @@ _21 Dec 2026 17:51 IST_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [SUPREET](SUPREET.md) | 2026-12-24 | 73 | STRONG APPLY | +35.9% | 19% |
-| [KBUILD](KBUILD.md) | 2026-12-24 | 70 | APPLY | +36.9% | 19% |
-| [ANJALILAB](ANJALILAB.md) | 2026-12-22 | 60 | NEUTRAL | +24.8% | 30% |
+| [SUPREET](SUPREET.md) | None | 73 | STRONG APPLY | +35.9% | 19% |
+| [KBUILD](KBUILD.md) | None | 70 | APPLY | +36.9% | 19% |
+| [ANJALILAB](ANJALILAB.md) | None | 60 | NEUTRAL | +39.2% | 12% |
 | [NDRINVIT](NDRINVIT.md) | 2026-12-22 | 53 | NEUTRAL | +28.8% | 19% |
 | [AELNCD4](AELNCD4.md) | 2026-12-22 | 53 | NEUTRAL | +22.9% | — |
 | [ECOFUEL](ECOFUEL.md) | 2026-12-23 | 51 | NEUTRAL | +31.1% | — |
-| [SDE](SDE.md) | 2026-12-24 | 42 | AVOID | +13.4% | 46% |
-
-## Suggested applications
-
-| PAN | IPO | Category | Lots | Capital | P(allot) | E[profit] |
-|---|---|---|---|---|---|---|
-| #1 | KBUILD | RETAIL | 1 | ₹14,960 | 19% | ₹1,025 |
-| #1 | SUPREET | RETAIL | 1 | ₹14,910 | 19% | ₹994 |
-
-Capital deployed **₹29,870** of ₹500,000, expected profit **₹2,018** (6.76% on blocked funds).
-
-### Cash flow projection
-
-_ASBA blocks capital from the close date until roughly T+3 business days, so what matters is how much is free on any given day._
-
-| Date | Blocked | Released | Outstanding | Free to deploy | Movements |
-|---|---|---|---|---|---|
-| Thu 24 Dec | ₹29,870 | — | ₹29,870 | ₹470,130 | +KBUILD +SUPREET |
-| Fri 25 Dec | — | — | ₹29,870 | ₹470,130 | — |
-| Sat 26 Dec | — | — | ₹29,870 | ₹470,130 | — |
-| Sun 27 Dec | — | — | ₹29,870 | ₹470,130 | — |
-| Mon 28 Dec | — | — | ₹29,870 | ₹470,130 | — |
-| Tue 29 Dec | — | — | ₹29,870 | ₹470,130 | — |
-| Wed 30 Dec | — | — | ₹29,870 | ₹470,130 | — |
-| Thu 31 Dec | — | ₹29,870 | ₹0 | ₹500,000 | -KBUILD -SUPREET |
-
-### Skipped
-
-- **ANJALILAB** — score 60 below cutoff 61
-- **NDRINVIT** — score 53 below cutoff 61
-- **AELNCD4** — score 53 below cutoff 61
-- **ECOFUEL** — score 51 below cutoff 61
-- **SDE** — score 42 below cutoff 61
+| [TRANSLINETECHNOLOGIE](TRANSLINETECHNOLOGIE.md) | None | 49 | AVOID | +22.9% | — |
+| [SDE](SDE.md) | None | 42 | AVOID | +13.4% | 46% |
 
 ## Closed and listed
 
@@ -55,12 +24,7 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | IPO | Closed | Issue price | Our call | Predicted | Listed | Listing price | Listing gain | Current price | Now vs issue |
 |---|---|---|---|---|---|---|---|---|---|
 | [APPLCONTNR](APPLCONTNR.md) | 2026-12-21 | ₹819.00 | AVOID | +25.0% | awaiting | — | — | — | — |
-| [CARLINDIA](CARLINDIA.md) | 2026-12-21 | ₹425.00 | NEUTRAL | +15.4% | awaiting | — | — | — | — |
 | [HARITIND](HARITIND.md) | 2026-12-21 | ₹120.00 | APPLY | +36.6% | awaiting | — | — | — | — |
-| [HOTELPOLO](HOTELPOLO.md) | 2026-12-21 | ₹268.00 | NEUTRAL | +27.4% | awaiting | — | — | — | — |
-| [UJINPHARMA](UJINPHARMA.md) | 2026-12-21 | ₹153.00 | NEUTRAL | +31.8% | awaiting | — | — | — | — |
-| [SILLVERTON](SILLVERTON.md) | 2026-12-18 | ₹72.00 | NEUTRAL | +60.7% | awaiting | — | — | — | — |
-| [SVATANTRA](SVATANTRA.md) | 2026-12-18 | ₹110.00 | APPLY | +58.3% | awaiting | — | — | — | — |
 | [ADD](ADD.md) | 2026-12-17 | ₹118.00 | APPLY | +62.6% | awaiting | — | — | — | — |
 | [DASRA](DASRA.md) | 2026-12-17 | ₹194.00 | APPLY | +62.5% | awaiting | — | — | — | — |
 | [ATOMBERG](ATOMBERG.md) | 2026-12-15 | ₹127.00 | NEUTRAL | +38.6% | 2026-12-18 | ₹166.00 | +30.7% | ₹171.31 | +34.9% |
@@ -84,3 +48,8 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | [SWARA](SWARA.md) | 2026-12-04 | ₹111.00 | AVOID | +1.5% | 2026-12-09 | ₹112.10 | +1.0% | ₹89.43 | -19.4% |
 | [AJPACK](AJPACK.md) | 2026-12-03 | ₹180.00 | NEUTRAL | +18.4% | awaiting | — | — | — | — |
 | [MATANGI](MATANGI.md) | 2026-12-03 | ₹172.00 | APPLY | +22.5% | 2026-12-08 | ₹172.00 | +0.0% | ₹139.20 | -19.1% |
+| [AIRPRO](AIRPRO.md) | 2026-12-01 | ₹99.00 | NEUTRAL | +12.6% | awaiting | — | — | — | — |
+| [FOODLINK](FOODLINK.md) | 2026-11-30 | ₹191.00 | NEUTRAL | +11.7% | 2026-12-03 | ₹192.00 | +0.5% | ₹183.78 | -3.8% |
+| [SHREESIDHI](SHREESIDHI.md) | 2026-11-27 | ₹142.00 | APPLY | +13.1% | awaiting | — | — | — | — |
+| [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹135.55 | -0.3% |
+| [WATRANA](WATRANA.md) | 2026-11-23 | ₹245.00 | NEUTRAL | +19.4% | awaiting | — | — | — | — |

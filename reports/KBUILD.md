@@ -1,4 +1,4 @@
-# Krishna Buildspace Limited (KBUILD)
+# Krishna Buildspace Ltd. (KBUILD)
 
 **APPLY** · score **70/100** · confidence 36%
 
@@ -9,7 +9,7 @@
 | Price band | ₹129 – ₹136 |
 | Lot size | 110 shares (₹14,960) |
 | Issue size | ₹135 Cr |
-| Dates | 2026-12-22 → 2026-12-24 |
+| Dates | None → None |
 | Registrar | MUFG Intime India Private Limited |
 | Lead managers | Mefcom Capital Markets Limited |
 
@@ -64,12 +64,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 71h 09m to the UPI mandate cut-off
+- Phase: **early**, 62h 26m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-24T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 24 Dec 17:00 IST.
+- Decide from the closing afternoon; mandate cut-off 24 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 71h 09m
+  - time to cut-off: 62h 26m
 
 ## Why it scores where it does
 
@@ -85,4 +85,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 21 Dec 2026 17:51 by IPO Radar. Analysis only — not investment advice.*
+*Generated 22 Dec 2026 02:34 by IPO Radar. Analysis only — not investment advice.*

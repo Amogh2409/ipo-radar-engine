@@ -1,4 +1,4 @@
-# Sagar Defence Engineering Limited (SDE)
+# Sagar Defence Engineering Ltd. (SDE)
 
 **AVOID** · score **42/100** · confidence 36%
 
@@ -9,7 +9,7 @@
 | Price band | ₹93 – ₹98 |
 | Lot size | 153 shares (₹14,994) |
 | Issue size | ₹3,593 Cr |
-| Dates | 2026-12-22 → 2026-12-24 |
+| Dates | None → None |
 | Registrar | MUFG Intime India Private Limited |
 | Lead managers | JM Financial Limited, IIFL Capital Services Limited, Kotak Mahindra Capital Company Limited, UBS Securities India Private Limited |
 
@@ -67,12 +67,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 71h 09m to the UPI mandate cut-off
+- Phase: **early**, 62h 26m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-24T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 24 Dec 17:00 IST.
+- Decide from the closing afternoon; mandate cut-off 24 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 71h 09m
+  - time to cut-off: 62h 26m
 
 ## Why it scores where it does
 
@@ -91,4 +91,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - Post-issue RoNW (~5.9%) falls below Cost of Equity (13.9%) once the fresh issue dilutes equity
 
 ---
-*Generated 21 Dec 2026 17:51 by IPO Radar. Analysis only — not investment advice.*
+*Generated 22 Dec 2026 02:34 by IPO Radar. Analysis only — not investment advice.*
