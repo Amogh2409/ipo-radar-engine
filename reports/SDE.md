@@ -1,6 +1,6 @@
 # Sagar Defence Engineering Limited (SDE)
 
-**AVOID** · score **49/100** · confidence 45%
+**AVOID** · score **42/100** · confidence 36%
 
 ## Issue
 
@@ -35,8 +35,6 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (no debt data)._
 
 _No bidding data yet._
 
-Grey market premium: **₹98** (+100.0%) via ipowatch
-
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -53,35 +51,35 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+55.4%**
-- Likely range: +5.1% to +105.7%
-- Probability of a positive listing: **86%**
+- Central estimate: **+13.4%**
+- Likely range: -7.6% to +34.4%
+- Probability of a positive listing: **74%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,994 | lottery | 73.9% | 113 |
-| RETAIL | 13 | ₹194,922 | lottery | 73.9% | 113 |
+| RETAIL | 1 | ₹14,994 | lottery | 45.7% | 70 |
+| RETAIL | 13 | ₹194,922 | lottery | 45.7% | 70 |
 | sNII | 14 | ₹209,916 | proportionate | 100.0% | 153 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **pre_open**, 90h 16m to the UPI mandate cut-off
+- Phase: **pre_open**, 71h 09m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-24T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 24 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 90h 16m
+  - time to cut-off: 71h 09m
 
 ## Why it scores where it does
 
 - RoNW 19.5% - strong returns on capital
 - EPS CAGR +100%
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- strong grey market premium (+100.0%)
+- no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.8% on average
 
@@ -93,4 +91,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - Post-issue RoNW (~5.9%) falls below Cost of Equity (13.9%) once the fresh issue dilutes equity
 
 ---
-*Generated 20 Dec 2026 22:43 by IPO Radar. Analysis only — not investment advice.*
+*Generated 21 Dec 2026 17:51 by IPO Radar. Analysis only — not investment advice.*

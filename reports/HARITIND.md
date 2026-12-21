@@ -1,6 +1,6 @@
 # Harit Industries Limited (HARITIND)
 
-**STRONG APPLY** · score **72/100** · confidence 45%
+**APPLY** · score **65/100** · confidence 36%
 
 ## Issue
 
@@ -31,8 +31,6 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (no debt data)._
 
 _No bidding data yet._
 
-Grey market premium: **₹120** (+100.0%) via ipowatch
-
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -45,13 +43,13 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
+_Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+63.5%**
-- Likely range: +7.5% to +119.5%
-- Probability of a positive listing: **87%**
+- Central estimate: **+36.6%**
+- Likely range: -0.6% to +73.8%
+- Probability of a positive listing: **84%**
 
 ## Allotment odds
 
@@ -60,12 +58,11 @@ _Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — 
 
 ## Execution
 
-- Phase: **early**, 18h 19m to the UPI mandate cut-off
+- Phase: **closed**, closed to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
-  - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 18h 19m
+- Bidding has closed.
+  - window shut - nothing to do
 
 ## Why it scores where it does
 
@@ -74,10 +71,9 @@ _Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — 
 - High-Spread Compounder: RoNW (27.4%) exceeds Cost of Equity (13.7%) by 13.7pp
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- strong grey market premium (+100.0%)
-- GMP firming into close
+- no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 20 Dec 2026 22:43 by IPO Radar. Analysis only — not investment advice.*
+*Generated 21 Dec 2026 17:51 by IPO Radar. Analysis only — not investment advice.*

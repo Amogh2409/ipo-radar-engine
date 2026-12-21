@@ -1,6 +1,6 @@
 # Krishna Buildspace Limited (KBUILD)
 
-**STRONG APPLY** · score **76/100** · confidence 45%
+**APPLY** · score **70/100** · confidence 36%
 
 ## Issue
 
@@ -32,8 +32,6 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (no debt data)._
 
 _No bidding data yet._
 
-Grey market premium: **₹136** (+100.0%) via ipowatch
-
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -50,28 +48,28 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+63.6%**
-- Likely range: +7.6% to +119.7%
-- Probability of a positive listing: **87%**
+- Central estimate: **+36.9%**
+- Likely range: -0.5% to +74.4%
+- Probability of a positive listing: **84%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,960 | lottery | 30.0% | 33 |
-| RETAIL | 13 | ₹194,480 | lottery | 30.0% | 33 |
+| RETAIL | 1 | ₹14,960 | lottery | 18.6% | 20 |
+| RETAIL | 13 | ₹194,480 | lottery | 18.6% | 20 |
 | sNII | 14 | ₹209,440 | lottery | 72.2% | 79 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **pre_open**, 90h 17m to the UPI mandate cut-off
+- Phase: **pre_open**, 71h 09m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-24T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 24 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 90h 17m
+  - time to cut-off: 71h 09m
 
 ## Why it scores where it does
 
@@ -81,10 +79,10 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - High-Spread Compounder: RoNW (30.7%) exceeds Cost of Equity (13.7%) by 17.0pp
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- strong grey market premium (+100.0%)
+- no GMP observed
 - anchor book could not be read from the RHP
 - selling holders exiting at 34.1x their cost
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 20 Dec 2026 22:43 by IPO Radar. Analysis only — not investment advice.*
+*Generated 21 Dec 2026 17:51 by IPO Radar. Analysis only — not investment advice.*

@@ -1,6 +1,6 @@
 # Carlsberg India Limited (CARLINDIA)
 
-**NEUTRAL** · score **60/100** · confidence 45%
+**NEUTRAL** · score **53/100** · confidence 36%
 
 ## Issue
 
@@ -30,8 +30,6 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer i
 
 _No bidding data yet._
 
-Grey market premium: **₹425** (+100.0%) via ipowatch
-
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -44,32 +42,31 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **5.91x** | 0.81x – 43.10x | 17% |
 | RETAIL | 0.00x | **2.63x** | 0.68x – 10.09x | 31% |
 
-_Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
+_Score weighting right now: demand 25.0%, valuation 15.6%, financials 17.4% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+56.1%**
-- Likely range: +5.3% to +106.9%
-- Probability of a positive listing: **86%**
+- Central estimate: **+15.4%**
+- Likely range: -7.0% to +37.7%
+- Probability of a positive listing: **75%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,875 | lottery | 73.9% | 26 |
-| RETAIL | 13 | ₹193,375 | lottery | 73.9% | 26 |
+| RETAIL | 1 | ₹14,875 | lottery | 45.7% | 16 |
+| RETAIL | 13 | ₹193,375 | lottery | 45.7% | 16 |
 | sNII | 14 | ₹208,250 | proportionate | 100.0% | 35 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 18h 19m to the UPI mandate cut-off
+- Phase: **closed**, closed to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-21T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 21 Dec 17:00 IST.
-  - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 18h 19m
+- Bidding has closed.
+  - window shut - nothing to do
 
 ## Why it scores where it does
 
@@ -77,8 +74,7 @@ _Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — 
 - EPS CAGR +29%
 - High-Spread Compounder: RoNW (24.9%) exceeds Cost of Equity (13.7%) by 11.1pp
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- strong grey market premium (+100.0%)
-- GMP firming into close
+- no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.8% on average
 
@@ -87,4 +83,4 @@ _Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — 
 - priced at 63.0x vs 24x benchmark - demanding
 
 ---
-*Generated 20 Dec 2026 22:43 by IPO Radar. Analysis only — not investment advice.*
+*Generated 21 Dec 2026 17:51 by IPO Radar. Analysis only — not investment advice.*

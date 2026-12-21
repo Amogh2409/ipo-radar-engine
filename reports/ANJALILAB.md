@@ -1,6 +1,6 @@
 # Anjali Labtech Limited (ANJALILAB)
 
-**APPLY** · score **66/100** · confidence 36%
+**NEUTRAL** · score **60/100** · confidence 28%
 
 ## Issue
 
@@ -27,8 +27,6 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹539** (+100.0%) via ipowatch
-
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -41,43 +39,42 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **9.00x** | 1.23x – 65.60x | 17% |
 | RETAIL | 0.00x | **4.00x** | 1.04x – 15.36x | 31% |
 
-_Score weighting right now: demand 18.4%, valuation 18.8%, financials 20.8% — demand earns influence as the book fills._
+_Score weighting right now: demand 22.9%, valuation 16.6%, financials 18.5% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+59.4%**
-- Likely range: +6.3% to +112.5%
-- Probability of a positive listing: **87%**
+- Central estimate: **+24.8%**
+- Likely range: -4.1% to +53.8%
+- Probability of a positive listing: **80%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,553 | lottery | 48.6% | 13 |
-| RETAIL | 13 | ₹189,189 | lottery | 48.6% | 13 |
+| RETAIL | 1 | ₹14,553 | lottery | 30.0% | 8 |
+| RETAIL | 13 | ₹189,189 | lottery | 30.0% | 8 |
 | sNII | 14 | ₹203,742 | proportionate | 100.0% | 27 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 42h 18m to the UPI mandate cut-off
+- Phase: **early**, 23h 10m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-22T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 22 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 42h 18m
+  - time to cut-off: 23h 10m
 
 ## Why it scores where it does
 
 - RoNW 48.0% - strong returns on capital
 - High-Spread Compounder: RoNW (48.0%) exceeds Cost of Equity (13.7%) by 34.3pp
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- strong grey market premium (+100.0%)
-- GMP firming into close
+- no GMP observed
 - mostly fresh capital (80%) into the business
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 20 Dec 2026 22:43 by IPO Radar. Analysis only — not investment advice.*
+*Generated 21 Dec 2026 17:51 by IPO Radar. Analysis only — not investment advice.*

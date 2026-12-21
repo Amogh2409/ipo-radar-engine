@@ -1,6 +1,6 @@
 # Supreet Chemicals Limited (SUPREET)
 
-**STRONG APPLY** · score **79/100** · confidence 45%
+**STRONG APPLY** · score **73/100** · confidence 36%
 
 ## Issue
 
@@ -33,8 +33,6 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 _No bidding data yet._
 
-Grey market premium: **₹142** (+100.0%) via ipowatch
-
 ## Demand — posterior view
 
 _Final subscription as a distribution. The 80% interval is the honest width of what is still unknown._
@@ -51,28 +49,28 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+63.3%**
-- Likely range: +7.5% to +119.1%
-- Probability of a positive listing: **87%**
+- Central estimate: **+35.9%**
+- Likely range: -0.8% to +72.6%
+- Probability of a positive listing: **84%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,910 | lottery | 30.0% | 32 |
-| RETAIL | 13 | ₹193,830 | lottery | 30.0% | 32 |
+| RETAIL | 1 | ₹14,910 | lottery | 18.6% | 19 |
+| RETAIL | 13 | ₹193,830 | lottery | 18.6% | 19 |
 | sNII | 14 | ₹208,740 | lottery | 72.2% | 76 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **pre_open**, 90h 16m to the UPI mandate cut-off
+- Phase: **pre_open**, 71h 08m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-24T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 24 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 90h 16m
+  - time to cut-off: 71h 08m
 
 ## Why it scores where it does
 
@@ -82,9 +80,9 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - High-Spread Compounder: RoNW (21.9%) exceeds Cost of Equity (13.6%) by 8.3pp
 - institutional book strong at 12.9x projected QIB
 - demand still early (22% of the bid window elapsed) - projections are indicative only
-- strong grey market premium (+100.0%)
+- no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 20 Dec 2026 22:43 by IPO Radar. Analysis only — not investment advice.*
+*Generated 21 Dec 2026 17:51 by IPO Radar. Analysis only — not investment advice.*
