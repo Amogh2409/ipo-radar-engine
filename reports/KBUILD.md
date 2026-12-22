@@ -1,6 +1,6 @@
 # Krishna Buildspace Ltd. (KBUILD)
 
-**APPLY** · score **70/100** · confidence 36%
+**APPLY** · score **70/100** · confidence 37%
 
 ## Issue
 
@@ -30,7 +30,13 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (no debt data)._
 
 ## Demand
 
-_No bidding data yet._
+| Category | Offered | Bid | Current | Projected final |
+|---|---|---|---|---|
+| NII | 1,485,000 | 405,570 | 0.27x | 11.67x |
+| QIB | 1,980,000 | 1,470,700 | 0.74x | 9.34x |
+| RETAIL | 3,465,000 | 1,776,940 | 0.51x | 4.19x |
+| bNII | 990,000 | 345,620 | 0.35x | 10.51x |
+| sNII | 495,000 | 59,950 | 0.12x | 14.01x |
 
 ## Demand — posterior view
 
@@ -38,38 +44,38 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| QIB | 0.00x | **12.93x** | 2.02x – 82.90x | 19% |
-| NII | 0.00x | **16.16x** | 2.36x – 110.49x | 18% |
-| sNII | 0.00x | **19.39x** | 2.84x – 132.59x | 18% |
-| bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
-| RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
+| NII | 0.27x | **11.67x** | 2.07x – 65.85x | 22% |
+| QIB | 0.74x | **9.34x** | 1.75x – 49.72x | 23% |
+| RETAIL | 0.51x | **4.19x** | 1.25x – 14.06x | 36% |
+| bNII | 0.35x | **10.51x** | 1.76x – 62.78x | 20% |
+| sNII | 0.12x | **14.01x** | 2.48x – 79.01x | 22% |
 
 _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+36.9%**
-- Likely range: -0.5% to +74.4%
-- Probability of a positive listing: **84%**
+- Central estimate: **+32.8%**
+- Likely range: -1.1% to +66.8%
+- Probability of a positive listing: **83%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,960 | lottery | 18.6% | 20 |
-| RETAIL | 13 | ₹194,480 | lottery | 18.6% | 20 |
-| sNII | 14 | ₹209,440 | lottery | 72.2% | 79 |
+| RETAIL | 1 | ₹14,960 | lottery | 29.9% | 33 |
+| RETAIL | 13 | ₹194,480 | lottery | 29.9% | 33 |
+| sNII | 14 | ₹209,440 | lottery | 100.0% | 110 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 62h 26m to the UPI mandate cut-off
+- Phase: **early**, 47h 24m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-24T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from the closing afternoon; mandate cut-off 24 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 62h 26m
+  - time to cut-off: 47h 24m
 
 ## Why it scores where it does
 
@@ -77,12 +83,11 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW 30.7% - strong returns on capital
 - EPS CAGR +47%
 - High-Spread Compounder: RoNW (30.7%) exceeds Cost of Equity (13.7%) by 17.0pp
-- institutional book strong at 12.9x projected QIB
-- demand still early (22% of the bid window elapsed) - projections are indicative only
+- demand still early (26% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
 - selling holders exiting at 34.1x their cost
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 22 Dec 2026 02:34 by IPO Radar. Analysis only — not investment advice.*
+*Generated 22 Dec 2026 17:36 by IPO Radar. Analysis only — not investment advice.*

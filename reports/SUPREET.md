@@ -1,6 +1,6 @@
 # Supreet Chemicals Ltd. (SUPREET)
 
-**STRONG APPLY** · score **73/100** · confidence 36%
+**STRONG APPLY** · score **73/100** · confidence 37%
 
 ## Issue
 
@@ -31,7 +31,13 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 ## Demand
 
-_No bidding data yet._
+| Category | Offered | Bid | Current | Projected final |
+|---|---|---|---|---|
+| NII | 4,477,612 | 2,852,115 | 0.64x | 11.25x |
+| QIB | 5,970,149 | 7,972,650 | 1.34x | 9.00x |
+| RETAIL | 10,447,762 | 4,998,105 | 0.48x | 3.99x |
+| bNII | 2,985,075 | 2,247,315 | 0.75x | 10.12x |
+| sNII | 1,492,537 | 604,800 | 0.41x | 13.50x |
 
 ## Demand — posterior view
 
@@ -39,38 +45,38 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| QIB | 0.00x | **12.93x** | 2.02x – 82.90x | 19% |
-| NII | 0.00x | **16.16x** | 2.36x – 110.49x | 18% |
-| sNII | 0.00x | **19.39x** | 2.84x – 132.59x | 18% |
-| bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
-| RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
+| NII | 0.64x | **11.25x** | 1.99x – 63.44x | 22% |
+| QIB | 1.34x | **9.00x** | 1.69x – 47.91x | 23% |
+| RETAIL | 0.48x | **3.99x** | 1.19x – 13.38x | 36% |
+| bNII | 0.75x | **10.12x** | 1.69x – 60.49x | 20% |
+| sNII | 0.41x | **13.50x** | 2.39x – 76.13x | 22% |
 
 _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+35.9%**
-- Likely range: -0.8% to +72.6%
-- Probability of a positive listing: **84%**
+- Central estimate: **+31.3%**
+- Likely range: -1.5% to +64.2%
+- Probability of a positive listing: **83%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,910 | lottery | 18.6% | 19 |
-| RETAIL | 13 | ₹193,830 | lottery | 18.6% | 19 |
-| sNII | 14 | ₹208,740 | lottery | 72.2% | 76 |
+| RETAIL | 1 | ₹14,910 | lottery | 31.3% | 33 |
+| RETAIL | 13 | ₹193,830 | lottery | 31.3% | 33 |
+| sNII | 14 | ₹208,740 | proportionate | 100.0% | 105 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 62h 25m to the UPI mandate cut-off
+- Phase: **early**, 47h 23m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-24T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from the closing afternoon; mandate cut-off 24 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 62h 25m
+  - time to cut-off: 47h 23m
 
 ## Why it scores where it does
 
@@ -78,11 +84,10 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW 21.9% - strong returns on capital
 - EPS CAGR +51%
 - High-Spread Compounder: RoNW (21.9%) exceeds Cost of Equity (13.6%) by 8.3pp
-- institutional book strong at 12.9x projected QIB
-- demand still early (22% of the bid window elapsed) - projections are indicative only
+- demand still early (26% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 22 Dec 2026 02:34 by IPO Radar. Analysis only — not investment advice.*
+*Generated 22 Dec 2026 17:36 by IPO Radar. Analysis only — not investment advice.*

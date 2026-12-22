@@ -1,6 +1,6 @@
 # Sagar Defence Engineering Ltd. (SDE)
 
-**AVOID** · score **42/100** · confidence 36%
+**AVOID** · score **42/100** · confidence 37%
 
 ## Issue
 
@@ -33,7 +33,14 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (no debt data)._
 
 ## Demand
 
-_No bidding data yet._
+| Category | Offered | Bid | Current | Projected final |
+|---|---|---|---|---|
+| EMPLOYEE | 267,857 | 411,417 | 1.54x | 1.54x |
+| NII | 54,955,643 | 5,400,288 | 0.10x | 4.18x |
+| QIB | 112,598,278 | 17,442 | 0.00x | 3.34x |
+| RETAIL | 36,637,095 | 14,708,502 | 0.40x | 1.44x |
+| bNII | 36,637,096 | 2,609,721 | 0.07x | 3.76x |
+| sNII | 18,318,547 | 2,790,567 | 0.15x | 5.01x |
 
 ## Demand — posterior view
 
@@ -41,44 +48,45 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| QIB | 0.00x | **5.26x** | 0.82x – 33.71x | 19% |
-| NII | 0.00x | **6.57x** | 0.96x – 44.92x | 18% |
-| sNII | 0.00x | **7.88x** | 1.15x – 53.91x | 18% |
-| bNII | 0.00x | **5.91x** | 0.81x – 43.10x | 17% |
-| RETAIL | 0.00x | **2.63x** | 0.68x – 10.09x | 31% |
+| EMPLOYEE | 1.54x | **1.54x** | 1.54x – 4.34x | 43% |
+| NII | 0.10x | **4.18x** | 0.74x – 23.57x | 22% |
+| QIB | 0.00x | **3.34x** | 0.63x – 17.80x | 23% |
+| RETAIL | 0.40x | **1.44x** | 0.43x – 4.82x | 36% |
+| bNII | 0.07x | **3.76x** | 0.63x – 22.47x | 20% |
+| sNII | 0.15x | **5.01x** | 0.89x – 28.28x | 22% |
 
 _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+13.4%**
-- Likely range: -7.6% to +34.4%
-- Probability of a positive listing: **74%**
+- Central estimate: **+8.5%**
+- Likely range: -8.7% to +25.6%
+- Probability of a positive listing: **69%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,994 | lottery | 45.7% | 70 |
-| RETAIL | 13 | ₹194,922 | lottery | 45.7% | 70 |
-| sNII | 14 | ₹209,916 | proportionate | 100.0% | 153 |
+| RETAIL | 1 | ₹14,994 | lottery | 86.4% | 132 |
+| RETAIL | 13 | ₹194,922 | lottery | 86.4% | 132 |
+| sNII | 14 | ₹209,916 | proportionate | 100.0% | 306 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 62h 26m to the UPI mandate cut-off
+- Phase: **early**, 47h 23m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-24T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from the closing afternoon; mandate cut-off 24 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 62h 26m
+  - time to cut-off: 47h 23m
 
 ## Why it scores where it does
 
 - RoNW 19.5% - strong returns on capital
 - EPS CAGR +100%
-- demand still early (22% of the bid window elapsed) - projections are indicative only
+- demand still early (27% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.8% on average
@@ -91,4 +99,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - Post-issue RoNW (~5.9%) falls below Cost of Equity (13.9%) once the fresh issue dilutes equity
 
 ---
-*Generated 22 Dec 2026 02:34 by IPO Radar. Analysis only — not investment advice.*
+*Generated 22 Dec 2026 17:36 by IPO Radar. Analysis only — not investment advice.*
