@@ -27,11 +27,11 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| NII | 3,222,656 | 390,036,411 | 121.03x | 121.03x |
+| NII | 3,222,656 | 390,043,458 | 121.03x | 121.03x |
 | QIB | 4,296,875 | 973,595,997 | 226.58x | 226.58x |
-| RETAIL | 7,519,531 | 189,479,142 | 25.20x | 25.20x |
+| RETAIL | 7,519,531 | 189,487,647 | 25.20x | 25.20x |
 | bNII | 2,148,438 | 273,453,840 | 127.28x | 127.28x |
-| sNII | 1,074,218 | 116,582,571 | 108.53x | 108.53x |
+| sNII | 1,074,218 | 116,589,618 | 108.53x | 108.53x |
 
 ## Demand — posterior view
 
@@ -39,11 +39,11 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| NII | 121.03x | **121.03x** | 121.03x – 682.75x | 22% |
+| NII | 121.03x | **121.03x** | 121.03x – 682.76x | 22% |
 | QIB | 226.58x | **226.58x** | 226.58x – 1206.57x | 23% |
-| RETAIL | 25.20x | **25.20x** | 25.20x – 71.90x | 36% |
+| RETAIL | 25.20x | **25.20x** | 25.20x – 71.91x | 36% |
 | bNII | 127.28x | **127.28x** | 127.28x – 760.64x | 20% |
-| sNII | 108.53x | **108.53x** | 108.53x – 612.23x | 22% |
+| sNII | 108.53x | **108.53x** | 108.53x – 612.26x | 22% |
 
 _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
 
@@ -85,4 +85,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.8% on average
 
 ---
-*Generated 22 Dec 2026 17:36 by IPO Radar. Analysis only — not investment advice.*
+*Generated 23 Dec 2026 00:38 by IPO Radar. Analysis only — not investment advice.*

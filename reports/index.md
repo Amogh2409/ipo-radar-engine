@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_22 Dec 2026 17:36 IST_
+_23 Dec 2026 00:38 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -13,7 +13,6 @@ _22 Dec 2026 17:36 IST_
 | [KBUILD](KBUILD.md) | None | 70 | APPLY | +32.8% | 30% |
 | [TRANSLINE](TRANSLINE.md) | 2026-12-30 | 61 | NEUTRAL | +32.0% | 19% |
 | [ANJALILAB](ANJALILAB.md) | None | 60 | NEUTRAL | +60.5% | 8% |
-| [NDRINVIT](NDRINVIT.md) | 2026-12-22 | 54 | NEUTRAL | +28.8% | 19% |
 | [ECOFUEL](ECOFUEL.md) | 2026-12-23 | 52 | NEUTRAL | +31.1% | — |
 | [SDE](SDE.md) | None | 42 | AVOID | +8.5% | 86% |
 
@@ -24,6 +23,7 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | IPO | Closed | Issue price | Our call | Predicted | Listed | Listing price | Listing gain | Current price | Now vs issue |
 |---|---|---|---|---|---|---|---|---|---|
 | [AELNCD4](AELNCD4.md) | 2026-12-22 | ₹1,000.00 | NEUTRAL | +22.9% | awaiting | — | — | — | — |
+| [NDRINVIT](NDRINVIT.md) | 2026-12-22 | ₹145.00 | NEUTRAL | +28.8% | awaiting | — | — | — | — |
 | [APPLCONTNR](APPLCONTNR.md) | 2026-12-21 | ₹819.00 | AVOID | +25.0% | awaiting | — | — | — | — |
 | [HARITIND](HARITIND.md) | 2026-12-21 | ₹120.00 | APPLY | +36.6% | awaiting | — | — | — | — |
 | [ADD](ADD.md) | 2026-12-17 | ₹118.00 | APPLY | +62.6% | awaiting | — | — | — | — |
@@ -52,4 +52,3 @@ _Listing price is the listing-day open; current price is the last Yahoo Finance 
 | [AIRPRO](AIRPRO.md) | 2026-12-01 | ₹99.00 | NEUTRAL | +12.6% | awaiting | — | — | — | — |
 | [FOODLINK](FOODLINK.md) | 2026-11-30 | ₹191.00 | NEUTRAL | +11.7% | 2026-12-03 | ₹192.00 | +0.5% | ₹179.84 | -5.8% |
 | [SHREESIDHI](SHREESIDHI.md) | 2026-11-27 | ₹142.00 | APPLY | +13.1% | awaiting | — | — | — | — |
-| [MAHACOAL](MAHACOAL.md) | 2026-11-23 | ₹136.00 | NEUTRAL | +3.3% | 2026-11-27 | ₹134.00 | -1.5% | ₹133.00 | -2.2% |
