@@ -1,6 +1,6 @@
 # Conceptia Technologies Limited (CONCEPTIA)
 
-**STRONG APPLY** · score **72/100** · confidence 36%
+**STRONG APPLY** · score **72/100** · confidence 45%
 
 ## Issue
 
@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹77 – ₹81 |
 | Lot size | — |
-| Issue size | ₹21 Cr |
+| Issue size | ₹15 Cr |
 | Dates | 2026-12-28 → 2026-12-30 |
 | Registrar | Integrated Registry Management Services Private Limited |
 | Lead managers | GYR Capital Advisors Private Limited |
@@ -57,12 +57,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 160h 32m to the UPI mandate cut-off
+- Phase: **pre_open**, 143h 32m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-30T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 160h 32m
+  - time to cut-off: 143h 32m
 
 ## Why it scores where it does
 
@@ -74,7 +74,7 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - demand still early (22% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.8% on average
+- recent IPOs listed +7.7% on average
 
 ---
-*Generated 24 Dec 2026 00:29 by IPO Radar. Analysis only — not investment advice.*
+*Generated 24 Dec 2026 17:29 by IPO Radar. Analysis only — not investment advice.*

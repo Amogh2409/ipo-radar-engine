@@ -1,6 +1,6 @@
 # Sagar Defence Engineering Ltd. (SDE)
 
-**AVOID** · score **42/100** · confidence 37%
+**AVOID** · score **43/100** · confidence 37%
 
 ## Issue
 
@@ -35,12 +35,12 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (no debt data)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 267,857 | 578,799 | 2.16x | 2.16x |
-| NII | 54,955,643 | 16,195,968 | 0.29x | 6.77x |
-| QIB | 112,598,278 | 69,156 | 0.00x | 5.42x |
-| RETAIL | 36,637,095 | 34,607,223 | 0.94x | 2.73x |
-| bNII | 36,637,096 | 8,616,654 | 0.24x | 6.09x |
-| sNII | 18,318,547 | 7,579,314 | 0.41x | 8.12x |
+| EMPLOYEE | 267,857 | 982,260 | 3.67x | 3.67x |
+| NII | 54,955,643 | 94,932,216 | 1.73x | 13.99x |
+| QIB | 112,598,278 | 157,162,365 | 1.40x | 11.19x |
+| RETAIL | 36,637,095 | 103,094,001 | 2.81x | 7.20x |
+| bNII | 36,637,096 | 49,284,513 | 1.35x | 12.59x |
+| sNII | 18,318,547 | 45,647,703 | 2.49x | 16.79x |
 
 ## Demand — posterior view
 
@@ -48,48 +48,49 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 2.16x | **2.16x** | 2.16x – 6.10x | 43% |
-| NII | 0.29x | **6.77x** | 1.20x – 38.19x | 22% |
-| QIB | 0.00x | **5.42x** | 1.02x – 28.84x | 23% |
-| RETAIL | 0.94x | **2.73x** | 0.94x – 9.18x | 36% |
-| bNII | 0.24x | **6.09x** | 1.02x – 36.41x | 20% |
-| sNII | 0.41x | **8.12x** | 1.44x – 45.82x | 22% |
+| EMPLOYEE | 3.67x | **3.67x** | 3.67x – 10.35x | 43% |
+| NII | 1.73x | **13.99x** | 2.48x – 78.94x | 22% |
+| QIB | 1.40x | **11.19x** | 2.10x – 59.61x | 23% |
+| RETAIL | 2.81x | **7.20x** | 2.81x – 24.17x | 36% |
+| bNII | 1.35x | **12.59x** | 2.11x – 75.26x | 20% |
+| sNII | 2.49x | **16.79x** | 2.98x – 94.72x | 22% |
 
 _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+13.7%**
-- Likely range: -7.0% to +34.5%
-- Probability of a positive listing: **75%**
+- Central estimate: **+22.6%**
+- Likely range: -4.2% to +49.3%
+- Probability of a positive listing: **80%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,994 | lottery | 47.3% | 72 |
-| RETAIL | 13 | ₹194,922 | lottery | 47.3% | 72 |
-| sNII | 14 | ₹209,916 | proportionate | 100.0% | 153 |
+| RETAIL | 1 | ₹14,994 | lottery | 20.1% | 31 |
+| RETAIL | 13 | ₹194,922 | lottery | 20.1% | 31 |
+| sNII | 14 | ₹209,916 | lottery | 83.4% | 128 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 16h 30m to the UPI mandate cut-off
+- Phase: **early**, closed to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-24T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from the closing afternoon; mandate cut-off 24 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 16h 30m
+  - time to cut-off: closed
 
 ## Why it scores where it does
 
 - RoNW 19.5% - strong returns on capital
 - EPS CAGR +100%
+- institutional book strong at 11.2x projected QIB
 - demand still early (27% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.8% on average
+- recent IPOs listed +7.7% on average
 
 ## Risks
 
@@ -99,4 +100,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - Post-issue RoNW (~5.9%) falls below Cost of Equity (13.9%) once the fresh issue dilutes equity
 
 ---
-*Generated 24 Dec 2026 00:29 by IPO Radar. Analysis only — not investment advice.*
+*Generated 24 Dec 2026 17:29 by IPO Radar. Analysis only — not investment advice.*

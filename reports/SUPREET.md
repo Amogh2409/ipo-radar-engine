@@ -33,11 +33,11 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| NII | 4,477,612 | 19,646,445 | 4.39x | 26.31x |
-| QIB | 5,970,149 | 11,458,545 | 1.92x | 21.05x |
-| RETAIL | 10,447,762 | 19,924,485 | 1.91x | 12.38x |
-| bNII | 2,985,075 | 15,622,530 | 5.23x | 23.68x |
-| sNII | 1,492,537 | 4,023,915 | 2.70x | 31.58x |
+| NII | 4,477,612 | 530,669,055 | 118.52x | 118.52x |
+| QIB | 5,970,149 | 163,460,850 | 27.38x | 35.59x |
+| RETAIL | 10,447,762 | 197,865,360 | 18.94x | 24.94x |
+| bNII | 2,985,075 | 422,260,230 | 141.46x | 141.46x |
+| sNII | 1,492,537 | 108,408,825 | 72.63x | 72.63x |
 
 ## Demand — posterior view
 
@@ -45,38 +45,38 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| NII | 4.39x | **26.31x** | 4.66x – 148.44x | 22% |
-| QIB | 1.92x | **21.05x** | 3.95x – 112.10x | 23% |
-| RETAIL | 1.91x | **12.38x** | 3.69x – 41.57x | 36% |
-| bNII | 5.23x | **23.68x** | 5.23x – 141.52x | 20% |
-| sNII | 2.70x | **31.58x** | 5.60x – 178.13x | 22% |
+| NII | 118.52x | **118.52x** | 118.52x – 668.57x | 22% |
+| QIB | 27.38x | **35.59x** | 27.38x – 189.50x | 23% |
+| RETAIL | 18.94x | **24.94x** | 18.94x – 83.71x | 36% |
+| bNII | 141.46x | **141.46x** | 141.46x – 845.36x | 20% |
+| sNII | 72.63x | **72.63x** | 72.63x – 409.74x | 22% |
 
 _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+42.2%**
-- Likely range: +1.9% to +82.6%
-- Probability of a positive listing: **85%**
+- Central estimate: **+52.3%**
+- Likely range: +5.1% to +99.5%
+- Probability of a positive listing: **87%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,910 | lottery | 11.1% | 12 |
-| RETAIL | 13 | ₹193,830 | lottery | 11.1% | 12 |
-| sNII | 14 | ₹208,740 | lottery | 44.3% | 47 |
+| RETAIL | 1 | ₹14,910 | lottery | 7.6% | 8 |
+| RETAIL | 13 | ₹193,830 | lottery | 7.6% | 8 |
+| sNII | 14 | ₹208,740 | lottery | 19.3% | 20 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 16h 30m to the UPI mandate cut-off
+- Phase: **early**, closed to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-24T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from the closing afternoon; mandate cut-off 24 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 16h 30m
+  - time to cut-off: closed
 
 ## Why it scores where it does
 
@@ -84,12 +84,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - RoNW 21.9% - strong returns on capital
 - EPS CAGR +51%
 - High-Spread Compounder: RoNW (21.9%) exceeds Cost of Equity (13.6%) by 8.3pp
-- institutional book strong at 21.1x projected QIB
-- heavy retail demand (12.4x) - allotment will be a lottery
+- institutional book strong at 35.6x projected QIB
+- heavy retail demand (24.9x) - allotment will be a lottery
 - demand still early (26% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
-- recent IPOs listed +7.8% on average
+- recent IPOs listed +7.7% on average
 
 ---
-*Generated 24 Dec 2026 00:29 by IPO Radar. Analysis only — not investment advice.*
+*Generated 24 Dec 2026 17:29 by IPO Radar. Analysis only — not investment advice.*
