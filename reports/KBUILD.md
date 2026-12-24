@@ -34,7 +34,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (no debt data)._
 |---|---|---|---|---|
 | NII | 1,485,000 | 14,896,860 | 10.03x | 44.48x |
 | QIB | 1,980,000 | 3,770,800 | 1.90x | 35.59x |
-| RETAIL | 3,465,000 | 26,499,330 | 7.65x | 24.94x |
+| RETAIL | 3,465,000 | 26,499,440 | 7.65x | 24.94x |
 | bNII | 990,000 | 7,865,770 | 7.95x | 40.03x |
 | sNII | 495,000 | 7,031,090 | 14.20x | 53.38x |
 
@@ -92,4 +92,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.7% on average
 
 ---
-*Generated 24 Dec 2026 17:29 by IPO Radar. Analysis only — not investment advice.*
+*Generated 25 Dec 2026 00:09 by IPO Radar. Analysis only — not investment advice.*

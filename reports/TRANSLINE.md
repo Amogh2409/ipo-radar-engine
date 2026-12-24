@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹252 – ₹265 |
 | Lot size | 56 shares (₹14,840) |
-| Issue size | ₹429 Cr |
+| Issue size | ₹300 Cr |
 | Dates | 2026-12-28 → 2026-12-30 |
 | Registrar | Bigshare Services Private Limited |
 | Lead managers | Motilal Oswal Investment Advisors Limited |
@@ -46,8 +46,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+32.0%**
-- Likely range: -2.0% to +66.0%
+- Central estimate: **+32.5%**
+- Likely range: -1.8% to +66.8%
 - Probability of a positive listing: **83%**
 
 ## Allotment odds
@@ -62,12 +62,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 143h 31m to the UPI mandate cut-off
+- Phase: **pre_open**, 136h 51m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-30T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 143h 31m
+  - time to cut-off: 136h 51m
 
 ## Why it scores where it does
 
@@ -81,4 +81,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.7% on average
 
 ---
-*Generated 24 Dec 2026 17:29 by IPO Radar. Analysis only — not investment advice.*
+*Generated 25 Dec 2026 00:09 by IPO Radar. Analysis only — not investment advice.*

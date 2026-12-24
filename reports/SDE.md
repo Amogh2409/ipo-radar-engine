@@ -38,7 +38,7 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (no debt data)._
 | EMPLOYEE | 267,857 | 982,260 | 3.67x | 3.67x |
 | NII | 54,955,643 | 94,932,216 | 1.73x | 13.99x |
 | QIB | 112,598,278 | 157,162,365 | 1.40x | 11.19x |
-| RETAIL | 36,637,095 | 103,094,001 | 2.81x | 7.20x |
+| RETAIL | 36,637,095 | 103,094,154 | 2.81x | 7.20x |
 | bNII | 36,637,096 | 49,284,513 | 1.35x | 12.59x |
 | sNII | 18,318,547 | 45,647,703 | 2.49x | 16.79x |
 
@@ -100,4 +100,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - Post-issue RoNW (~5.9%) falls below Cost of Equity (13.9%) once the fresh issue dilutes equity
 
 ---
-*Generated 24 Dec 2026 17:29 by IPO Radar. Analysis only — not investment advice.*
+*Generated 25 Dec 2026 00:09 by IPO Radar. Analysis only — not investment advice.*

@@ -8,7 +8,7 @@
 |---|---|
 | Price band | ₹100 – ₹106 |
 | Lot size | 141 shares (₹14,946) |
-| Issue size | ₹453 Cr |
+| Issue size | ₹315 Cr |
 | Dates | 2026-12-28 → 2026-12-30 |
 | Registrar | MUFG Intime India Private Limited |
 | Lead managers | Pantomath Capital Advisors Private Limited |
@@ -28,7 +28,7 @@
 
 EPS trajectory: FY24 ₹1.41 → FY25 ₹1.58 → FY26 ₹1.53
 
-_Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer is 226% of implied market cap)._
+_Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer is 157% of implied market cap)._
 
 ## Demand
 
@@ -50,8 +50,8 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Listing expectation
 
-- Central estimate: **+25.8%**
-- Likely range: -3.9% to +55.4%
+- Central estimate: **+26.3%**
+- Likely range: -3.7% to +56.2%
 - Probability of a positive listing: **81%**
 
 ## Allotment odds
@@ -66,12 +66,12 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 ## Execution
 
-- Phase: **pre_open**, 143h 31m to the UPI mandate cut-off
+- Phase: **pre_open**, 136h 52m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-30T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 143h 31m
+  - time to cut-off: 136h 52m
 
 ## Why it scores where it does
 
@@ -92,4 +92,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - Aggressive Accruals Warning: Negative/weak operating cash flow (CFO) despite reported accounting profit.
 
 ---
-*Generated 24 Dec 2026 17:29 by IPO Radar. Analysis only — not investment advice.*
+*Generated 25 Dec 2026 00:09 by IPO Radar. Analysis only — not investment advice.*

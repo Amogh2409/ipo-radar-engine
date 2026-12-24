@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_24 Dec 2026 17:29 IST_
+_25 Dec 2026 00:09 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -11,11 +11,11 @@ _24 Dec 2026 17:29 IST_
 | [SUPREET](SUPREET.md) | None | 73 | STRONG APPLY | +52.3% | 8% |
 | [CONCEPTIA](CONCEPTIA.md) | 2026-12-30 | 72 | STRONG APPLY | +38.4% | — |
 | [KBUILD](KBUILD.md) | None | 71 | APPLY | +50.3% | 7% |
-| [TRANSLINE](TRANSLINE.md) | 2026-12-30 | 61 | NEUTRAL | +32.0% | 19% |
+| [TRANSLINE](TRANSLINE.md) | 2026-12-30 | 61 | NEUTRAL | +32.5% | 19% |
 | [ANJALILAB](ANJALILAB.md) | None | 60 | NEUTRAL | +60.5% | 8% |
 | [SFIL](SFIL.md) | 2026-12-30 | 56 | NEUTRAL | +32.2% | 19% |
 | [SDE](SDE.md) | None | 43 | AVOID | +22.6% | 20% |
-| [OSWALCABLE](OSWALCABLE.md) | 2026-12-30 | 42 | AVOID | +25.8% | 19% |
+| [OSWALCABLE](OSWALCABLE.md) | 2026-12-30 | 42 | AVOID | +26.3% | 19% |
 
 ## Closed and listed
 
