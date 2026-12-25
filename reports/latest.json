@@ -1,7 +1,7 @@
 [
   {
     "symbol": "SUPREET",
-    "ts": "2026-12-25T00:09:36",
+    "ts": "2026-12-25T17:21:12",
     "score": 73.3,
     "grade": "STRONG APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -199,7 +199,7 @@
       "symbol": "SUPREET",
       "name": "Supreet Chemicals Ltd.",
       "clock": {
-        "now_ist": "2026-12-25T00:09:36+05:30",
+        "now_ist": "2026-12-25T17:21:12+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-24T17:00+05:30",
@@ -290,7 +290,7 @@
   },
   {
     "symbol": "CONCEPTIA",
-    "ts": "2026-12-25T00:07:40",
+    "ts": "2026-12-25T17:19:20",
     "score": 72.1,
     "grade": "STRONG APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -439,13 +439,13 @@
       "symbol": "CONCEPTIA",
       "name": "Conceptia Technologies Limited",
       "clock": {
-        "now_ist": "2026-12-25T00:07:40+05:30",
+        "now_ist": "2026-12-25T17:19:20+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "136h 52m",
+        "countdown": "119h 40m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -461,7 +461,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 136h 52m"
+          "time to cut-off: 119h 40m"
         ]
       },
       "alerts": [],
@@ -527,7 +527,7 @@
   },
   {
     "symbol": "KBUILD",
-    "ts": "2026-12-25T00:09:01",
+    "ts": "2026-12-25T17:20:37",
     "score": 70.6,
     "grade": "APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -726,7 +726,7 @@
       "symbol": "KBUILD",
       "name": "Krishna Buildspace Ltd.",
       "clock": {
-        "now_ist": "2026-12-25T00:09:01+05:30",
+        "now_ist": "2026-12-25T17:20:37+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-24T17:00+05:30",
@@ -821,7 +821,7 @@
   },
   {
     "symbol": "TRANSLINE",
-    "ts": "2026-12-25T00:08:23",
+    "ts": "2026-12-25T17:20:00",
     "score": 60.9,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1012,13 +1012,13 @@
       "symbol": "TRANSLINE",
       "name": "Transline Technologies Limited",
       "clock": {
-        "now_ist": "2026-12-25T00:08:23+05:30",
+        "now_ist": "2026-12-25T17:20:00+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "136h 51m",
+        "countdown": "119h 39m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1034,7 +1034,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 136h 51m"
+          "time to cut-off: 119h 39m"
         ]
       },
       "alerts": [],
@@ -1100,7 +1100,7 @@
   },
   {
     "symbol": "ANJALILAB",
-    "ts": "2026-12-25T00:08:43",
+    "ts": "2026-12-25T17:20:19",
     "score": 59.6,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1297,7 +1297,7 @@
       "symbol": "ANJALILAB",
       "name": "Anjali Labtech Ltd.",
       "clock": {
-        "now_ist": "2026-12-25T00:08:43+05:30",
+        "now_ist": "2026-12-25T17:20:19+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-22T17:00+05:30",
@@ -1382,7 +1382,7 @@
   },
   {
     "symbol": "SFIL",
-    "ts": "2026-12-25T00:08:09",
+    "ts": "2026-12-25T17:19:47",
     "score": 56.5,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1572,13 +1572,13 @@
       "symbol": "SFIL",
       "name": "Shriram Food Industry Limited",
       "clock": {
-        "now_ist": "2026-12-25T00:08:09+05:30",
+        "now_ist": "2026-12-25T17:19:47+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "136h 51m",
+        "countdown": "119h 40m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1594,7 +1594,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 136h 51m"
+          "time to cut-off: 119h 40m"
         ]
       },
       "alerts": [],
@@ -1657,7 +1657,7 @@
   },
   {
     "symbol": "SDE",
-    "ts": "2026-12-25T00:09:22",
+    "ts": "2026-12-25T17:20:58",
     "score": 42.7,
     "grade": "AVOID",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1879,7 +1879,7 @@
       "symbol": "SDE",
       "name": "Sagar Defence Engineering Ltd.",
       "clock": {
-        "now_ist": "2026-12-25T00:09:22+05:30",
+        "now_ist": "2026-12-25T17:20:58+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-24T17:00+05:30",
@@ -1986,7 +1986,7 @@
   },
   {
     "symbol": "OSWALCABLE",
-    "ts": "2026-12-25T00:07:57",
+    "ts": "2026-12-25T17:19:36",
     "score": 42.3,
     "grade": "AVOID",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -2182,13 +2182,13 @@
       "symbol": "OSWALCABLE",
       "name": "Oswal Cables Limited",
       "clock": {
-        "now_ist": "2026-12-25T00:07:57+05:30",
+        "now_ist": "2026-12-25T17:19:36+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "136h 52m",
+        "countdown": "119h 40m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -2204,7 +2204,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 136h 52m"
+          "time to cut-off: 119h 40m"
         ]
       },
       "alerts": [],

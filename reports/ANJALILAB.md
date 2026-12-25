@@ -85,4 +85,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.7% on average
 
 ---
-*Generated 25 Dec 2026 00:09 by IPO Radar. Analysis only — not investment advice.*
+*Generated 25 Dec 2026 17:21 by IPO Radar. Analysis only — not investment advice.*
