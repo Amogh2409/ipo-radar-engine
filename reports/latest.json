@@ -1,7 +1,7 @@
 [
   {
     "symbol": "SUPREET",
-    "ts": "2026-12-26T16:55:08",
+    "ts": "2026-12-26T23:09:37",
     "score": 73.3,
     "grade": "STRONG APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -199,7 +199,7 @@
       "symbol": "SUPREET",
       "name": "Supreet Chemicals Ltd.",
       "clock": {
-        "now_ist": "2026-12-26T16:55:08+05:30",
+        "now_ist": "2026-12-26T23:09:37+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-24T17:00+05:30",
@@ -208,7 +208,38 @@
         "countdown": "closed",
         "source": "NSE issue circular"
       },
-      "spikes": {},
+      "spikes": {
+        "QIB": {
+          "category": "QIB",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": 0.0,
+          "is_spike": false,
+          "samples": 3,
+          "note": "flat baseline; relative test applied"
+        },
+        "sNII": {
+          "category": "sNII",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": 0.0,
+          "is_spike": false,
+          "samples": 3,
+          "note": "flat baseline; relative test applied"
+        },
+        "RETAIL": {
+          "category": "RETAIL",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": -0.707,
+          "is_spike": false,
+          "samples": 3,
+          "note": ""
+        }
+      },
       "advice": {
         "action": "WAIT",
         "category": null,
@@ -290,7 +321,7 @@
   },
   {
     "symbol": "CONCEPTIA",
-    "ts": "2026-12-26T16:53:08",
+    "ts": "2026-12-26T23:07:40",
     "score": 72.1,
     "grade": "STRONG APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -439,13 +470,13 @@
       "symbol": "CONCEPTIA",
       "name": "Conceptia Technologies Limited",
       "clock": {
-        "now_ist": "2026-12-26T16:53:08+05:30",
+        "now_ist": "2026-12-26T23:07:40+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "96h 06m",
+        "countdown": "89h 52m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -461,7 +492,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 96h 06m"
+          "time to cut-off: 89h 52m"
         ]
       },
       "alerts": [],
@@ -527,7 +558,7 @@
   },
   {
     "symbol": "KBUILD",
-    "ts": "2026-12-26T16:54:32",
+    "ts": "2026-12-26T23:09:02",
     "score": 70.6,
     "grade": "APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -726,7 +757,7 @@
       "symbol": "KBUILD",
       "name": "Krishna Buildspace Ltd.",
       "clock": {
-        "now_ist": "2026-12-26T16:54:32+05:30",
+        "now_ist": "2026-12-26T23:09:02+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-24T17:00+05:30",
@@ -735,7 +766,38 @@
         "countdown": "closed",
         "source": "NSE issue circular"
       },
-      "spikes": {},
+      "spikes": {
+        "QIB": {
+          "category": "QIB",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": 0.0,
+          "is_spike": false,
+          "samples": 3,
+          "note": "flat baseline; relative test applied"
+        },
+        "sNII": {
+          "category": "sNII",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": 0.0,
+          "is_spike": false,
+          "samples": 3,
+          "note": "flat baseline; relative test applied"
+        },
+        "RETAIL": {
+          "category": "RETAIL",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": -0.707,
+          "is_spike": false,
+          "samples": 3,
+          "note": ""
+        }
+      },
       "advice": {
         "action": "WAIT",
         "category": null,
@@ -821,7 +883,7 @@
   },
   {
     "symbol": "TRANSLINE",
-    "ts": "2026-12-26T16:53:53",
+    "ts": "2026-12-26T23:08:24",
     "score": 60.9,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1012,13 +1074,13 @@
       "symbol": "TRANSLINE",
       "name": "Transline Technologies Limited",
       "clock": {
-        "now_ist": "2026-12-26T16:53:53+05:30",
+        "now_ist": "2026-12-26T23:08:24+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "96h 06m",
+        "countdown": "89h 51m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1034,7 +1096,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 96h 06m"
+          "time to cut-off: 89h 51m"
         ]
       },
       "alerts": [],
@@ -1100,7 +1162,7 @@
   },
   {
     "symbol": "ANJALILAB",
-    "ts": "2026-12-26T16:54:14",
+    "ts": "2026-12-26T23:08:44",
     "score": 59.6,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1297,7 +1359,7 @@
       "symbol": "ANJALILAB",
       "name": "Anjali Labtech Ltd.",
       "clock": {
-        "now_ist": "2026-12-26T16:54:14+05:30",
+        "now_ist": "2026-12-26T23:08:44+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-22T17:00+05:30",
@@ -1306,7 +1368,38 @@
         "countdown": "closed",
         "source": "NSE issue circular"
       },
-      "spikes": {},
+      "spikes": {
+        "QIB": {
+          "category": "QIB",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": 0.0,
+          "is_spike": false,
+          "samples": 3,
+          "note": "flat baseline; relative test applied"
+        },
+        "sNII": {
+          "category": "sNII",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": -0.707,
+          "is_spike": false,
+          "samples": 3,
+          "note": ""
+        },
+        "RETAIL": {
+          "category": "RETAIL",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": -0.707,
+          "is_spike": false,
+          "samples": 3,
+          "note": ""
+        }
+      },
       "advice": {
         "action": "WAIT",
         "category": null,
@@ -1382,7 +1475,7 @@
   },
   {
     "symbol": "SFIL",
-    "ts": "2026-12-26T16:53:38",
+    "ts": "2026-12-26T23:08:09",
     "score": 56.5,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1572,13 +1665,13 @@
       "symbol": "SFIL",
       "name": "Shriram Food Industry Limited",
       "clock": {
-        "now_ist": "2026-12-26T16:53:38+05:30",
+        "now_ist": "2026-12-26T23:08:09+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "96h 06m",
+        "countdown": "89h 51m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1594,7 +1687,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 96h 06m"
+          "time to cut-off: 89h 51m"
         ]
       },
       "alerts": [],
@@ -1657,7 +1750,7 @@
   },
   {
     "symbol": "SDE",
-    "ts": "2026-12-26T16:54:53",
+    "ts": "2026-12-26T23:09:22",
     "score": 42.7,
     "grade": "AVOID",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1879,7 +1972,7 @@
       "symbol": "SDE",
       "name": "Sagar Defence Engineering Ltd.",
       "clock": {
-        "now_ist": "2026-12-26T16:54:53+05:30",
+        "now_ist": "2026-12-26T23:09:22+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-24T17:00+05:30",
@@ -1888,7 +1981,38 @@
         "countdown": "closed",
         "source": "NSE issue circular"
       },
-      "spikes": {},
+      "spikes": {
+        "QIB": {
+          "category": "QIB",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": 0.0,
+          "is_spike": false,
+          "samples": 3,
+          "note": "flat baseline; relative test applied"
+        },
+        "sNII": {
+          "category": "sNII",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": 0.0,
+          "is_spike": false,
+          "samples": 3,
+          "note": "flat baseline; relative test applied"
+        },
+        "RETAIL": {
+          "category": "RETAIL",
+          "current_rate": 0.0,
+          "baseline_mean": 0.0,
+          "baseline_sd": 0.0,
+          "z_score": -1.0,
+          "is_spike": false,
+          "samples": 3,
+          "note": "flat baseline; relative test applied"
+        }
+      },
       "advice": {
         "action": "WAIT",
         "category": null,
@@ -1986,7 +2110,7 @@
   },
   {
     "symbol": "OSWALCABLE",
-    "ts": "2026-12-26T16:53:26",
+    "ts": "2026-12-26T23:07:58",
     "score": 42.3,
     "grade": "AVOID",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -2182,13 +2306,13 @@
       "symbol": "OSWALCABLE",
       "name": "Oswal Cables Limited",
       "clock": {
-        "now_ist": "2026-12-26T16:53:26+05:30",
+        "now_ist": "2026-12-26T23:07:58+05:30",
         "phase": "pre_open",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "96h 06m",
+        "countdown": "89h 52m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -2204,7 +2328,7 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 96h 06m"
+          "time to cut-off: 89h 52m"
         ]
       },
       "alerts": [],

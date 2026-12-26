@@ -100,4 +100,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - Post-issue RoNW (~5.9%) falls below Cost of Equity (13.9%) once the fresh issue dilutes equity
 
 ---
-*Generated 26 Dec 2026 16:55 by IPO Radar. Analysis only — not investment advice.*
+*Generated 26 Dec 2026 23:09 by IPO Radar. Analysis only — not investment advice.*
