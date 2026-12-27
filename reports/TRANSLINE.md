@@ -1,6 +1,6 @@
-# Transline Technologies Limited (TRANSLINE)
+# Transline Technologies Ltd. (TRANSLINE)
 
-**NEUTRAL** · score **61/100** · confidence 36%
+**APPLY** · score **63/100** · confidence 36%
 
 ## Issue
 
@@ -9,7 +9,7 @@
 | Price band | ₹252 – ₹265 |
 | Lot size | 56 shares (₹14,840) |
 | Issue size | ₹300 Cr |
-| Dates | 2026-12-28 → 2026-12-30 |
+| Dates | None → None |
 | Registrar | Bigshare Services Private Limited |
 | Lead managers | Motilal Oswal Investment Advisors Limited |
 
@@ -60,14 +60,18 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
+## Macro regime
+
+- Regime score **88.0/100**, stress 0.00
+
 ## Execution
 
-- Phase: **pre_open**, 89h 51m to the UPI mandate cut-off
+- Phase: **early**, 71h 57m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-30T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
-- Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.
+- Decide from the closing afternoon; mandate cut-off 30 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 89h 51m
+  - time to cut-off: 71h 57m
 
 ## Why it scores where it does
 
@@ -81,4 +85,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.7% on average
 
 ---
-*Generated 26 Dec 2026 23:09 by IPO Radar. Analysis only — not investment advice.*
+*Generated 27 Dec 2026 17:02 by IPO Radar. Analysis only — not investment advice.*

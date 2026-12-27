@@ -1,6 +1,6 @@
 # Conceptia Technologies Limited (CONCEPTIA)
 
-**STRONG APPLY** · score **72/100** · confidence 45%
+**STRONG APPLY** · score **74/100** · confidence 45%
 
 ## Issue
 
@@ -55,14 +55,18 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
 
+## Macro regime
+
+- Regime score **88.0/100**, stress 0.00
+
 ## Execution
 
-- Phase: **pre_open**, 89h 52m to the UPI mandate cut-off
+- Phase: **pre_open**, 71h 58m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-30T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 89h 52m
+  - time to cut-off: 71h 58m
 
 ## Why it scores where it does
 
@@ -77,4 +81,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.7% on average
 
 ---
-*Generated 26 Dec 2026 23:09 by IPO Radar. Analysis only — not investment advice.*
+*Generated 27 Dec 2026 17:02 by IPO Radar. Analysis only — not investment advice.*
