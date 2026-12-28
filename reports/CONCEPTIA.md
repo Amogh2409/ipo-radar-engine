@@ -1,6 +1,6 @@
 # Conceptia Technologies Limited (CONCEPTIA)
 
-**STRONG APPLY** · score **74/100** · confidence 45%
+**APPLY** · score **71/100** · confidence 45%
 
 ## Issue
 
@@ -42,7 +42,7 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 | bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
 | RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
 
-_Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
+_Score weighting right now: demand 12.0%, valuation 21.8%, financials 24.2% — demand earns influence as the book fills._
 
 ## Listing expectation
 
@@ -55,18 +55,14 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
 
-## Macro regime
-
-- Regime score **88.0/100**, stress 0.00
-
 ## Execution
 
-- Phase: **pre_open**, 71h 58m to the UPI mandate cut-off
+- Phase: **early**, 45h 48m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-30T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 71h 58m
+  - time to cut-off: 45h 48m
 
 ## Why it scores where it does
 
@@ -81,4 +77,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - recent IPOs listed +7.7% on average
 
 ---
-*Generated 27 Dec 2026 17:02 by IPO Radar. Analysis only — not investment advice.*
+*Generated 28 Dec 2026 19:12 by IPO Radar. Analysis only — not investment advice.*

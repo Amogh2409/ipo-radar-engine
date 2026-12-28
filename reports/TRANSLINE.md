@@ -1,6 +1,6 @@
 # Transline Technologies Ltd. (TRANSLINE)
 
-**APPLY** · score **63/100** · confidence 36%
+**NEUTRAL** · score **61/100** · confidence 37%
 
 ## Issue
 
@@ -28,7 +28,13 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (EPS and PAT disagree in sign
 
 ## Demand
 
-_No bidding data yet._
+| Category | Offered | Bid | Current | Projected final |
+|---|---|---|---|---|
+| NII | 2,428,725 | 12,705,728 | 5.23x | 13.13x |
+| QIB | 3,238,300 | 2,145,472 | 0.66x | 10.50x |
+| RETAIL | 5,667,025 | 3,591,840 | 0.63x | 4.90x |
+| bNII | 1,619,150 | 11,746,112 | 7.25x | 11.82x |
+| sNII | 809,575 | 959,616 | 1.19x | 15.75x |
 
 ## Demand — posterior view
 
@@ -36,53 +42,49 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| QIB | 0.00x | **12.93x** | 2.02x – 82.90x | 19% |
-| NII | 0.00x | **16.16x** | 2.36x – 110.49x | 18% |
-| sNII | 0.00x | **19.39x** | 2.84x – 132.59x | 18% |
-| bNII | 0.00x | **14.54x** | 2.00x – 106.02x | 17% |
-| RETAIL | 0.00x | **6.46x** | 1.68x – 24.83x | 31% |
+| NII | 5.23x | **13.13x** | 5.23x – 74.06x | 22% |
+| QIB | 0.66x | **10.50x** | 1.97x – 55.93x | 23% |
+| RETAIL | 0.63x | **4.90x** | 1.46x – 16.45x | 36% |
+| bNII | 7.25x | **11.82x** | 7.25x – 70.61x | 20% |
+| sNII | 1.19x | **15.75x** | 2.79x – 88.87x | 22% |
 
 _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+32.5%**
-- Likely range: -1.8% to +66.8%
+- Central estimate: **+29.9%**
+- Likely range: -2.0% to +61.7%
 - Probability of a positive listing: **83%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,840 | lottery | 18.6% | 10 |
-| RETAIL | 13 | ₹192,920 | lottery | 18.6% | 10 |
-| sNII | 14 | ₹207,760 | lottery | 72.2% | 40 |
+| RETAIL | 1 | ₹14,840 | lottery | 25.8% | 14 |
+| RETAIL | 13 | ₹192,920 | lottery | 25.8% | 14 |
+| sNII | 14 | ₹207,760 | lottery | 88.9% | 50 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
-## Macro regime
-
-- Regime score **88.0/100**, stress 0.00
-
 ## Execution
 
-- Phase: **early**, 71h 57m to the UPI mandate cut-off
+- Phase: **early**, 45h 47m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-30T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from the closing afternoon; mandate cut-off 30 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 71h 57m
+  - time to cut-off: 45h 47m
 
 ## Why it scores where it does
 
 - RoNW 32.9% - strong returns on capital
 - EPS CAGR +32%
 - High-Spread Compounder: RoNW (32.9%) exceeds Cost of Equity (13.7%) by 19.1pp
-- institutional book strong at 12.9x projected QIB
-- demand still early (22% of the bid window elapsed) - projections are indicative only
+- institutional book strong at 10.5x projected QIB
+- demand still early (26% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.7% on average
 
 ---
-*Generated 27 Dec 2026 17:02 by IPO Radar. Analysis only — not investment advice.*
+*Generated 28 Dec 2026 19:12 by IPO Radar. Analysis only — not investment advice.*
