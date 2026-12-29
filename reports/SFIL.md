@@ -1,6 +1,6 @@
 # Shriram Food Industry Ltd. (SFIL)
 
-**NEUTRAL** · score **56/100** · confidence 29%
+**NEUTRAL** · score **57/100** · confidence 29%
 
 ## Issue
 
@@ -27,12 +27,12 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (missing EPS or PAT)._
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| EMPLOYEE | 100,000 | 130,000 | 1.30x | 2.27x |
-| NII | 7,627,000 | 61,307,480 | 8.04x | 11.33x |
-| QIB | 263,000 | 4,104,100 | 15.60x | 15.60x |
-| RETAIL | 18,410,000 | 8,927,100 | 0.48x | 4.02x |
-| bNII | 5,084,667 | 58,609,720 | 11.53x | 11.53x |
-| sNII | 2,542,333 | 2,697,760 | 1.06x | 13.59x |
+| EMPLOYEE | 100,000 | 380,900 | 3.81x | 5.82x |
+| NII | 7,627,000 | 105,555,060 | 13.84x | 29.11x |
+| QIB | 263,000 | 4,157,660 | 15.81x | 23.29x |
+| RETAIL | 18,410,000 | 40,710,540 | 2.21x | 14.17x |
+| bNII | 5,084,667 | 97,717,360 | 19.22x | 26.20x |
+| sNII | 2,542,333 | 7,837,700 | 3.08x | 34.94x |
 
 ## Demand — posterior view
 
@@ -40,49 +40,50 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| EMPLOYEE | 1.30x | **2.27x** | 1.30x – 6.40x | 43% |
-| NII | 8.04x | **11.33x** | 8.04x – 63.90x | 22% |
-| QIB | 15.60x | **15.60x** | 15.60x – 83.10x | 23% |
-| RETAIL | 0.48x | **4.02x** | 1.20x – 13.51x | 36% |
-| bNII | 11.53x | **11.53x** | 11.53x – 68.88x | 20% |
-| sNII | 1.06x | **13.59x** | 2.41x – 76.68x | 22% |
+| EMPLOYEE | 3.81x | **5.82x** | 3.81x – 16.44x | 43% |
+| NII | 13.84x | **29.11x** | 13.84x – 164.24x | 22% |
+| QIB | 15.81x | **23.29x** | 15.81x – 124.03x | 23% |
+| RETAIL | 2.21x | **14.17x** | 4.22x – 47.57x | 36% |
+| bNII | 19.22x | **26.20x** | 19.22x – 156.59x | 20% |
+| sNII | 3.08x | **34.94x** | 6.19x – 197.09x | 22% |
 
 _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+31.4%**
-- Likely range: -1.4% to +64.2%
-- Probability of a positive listing: **83%**
+- Central estimate: **+39.9%**
+- Likely range: +1.3% to +78.5%
+- Probability of a positive listing: **85%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,820 | lottery | 31.1% | 81 |
-| RETAIL | 13 | ₹192,660 | lottery | 31.1% | 81 |
-| sNII | 14 | ₹207,480 | proportionate | 100.0% | 260 |
+| RETAIL | 1 | ₹14,820 | lottery | 9.9% | 26 |
+| RETAIL | 13 | ₹192,660 | lottery | 9.9% | 26 |
+| sNII | 14 | ₹207,480 | lottery | 40.1% | 104 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 37h 11m to the UPI mandate cut-off
+- Phase: **early**, 22h 26m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-30T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from the closing afternoon; mandate cut-off 30 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 37h 11m
+  - time to cut-off: 22h 26m
 
 ## Why it scores where it does
 
 - RoNW 20.0% - strong returns on capital
 - High-Spread Compounder: RoNW (20.0%) exceeds Cost of Equity (13.7%) by 6.3pp
-- institutional book strong at 15.6x projected QIB
+- institutional book strong at 23.3x projected QIB
+- heavy retail demand (14.2x) - allotment will be a lottery
 - demand still early (27% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - anchor book could not be read from the RHP
 - recent IPOs listed +7.7% on average
 
 ---
-*Generated 29 Dec 2026 03:48 by IPO Radar. Analysis only — not investment advice.*
+*Generated 29 Dec 2026 18:33 by IPO Radar. Analysis only — not investment advice.*

@@ -1,6 +1,6 @@
 # Oswal Cables Ltd. (OSWALCABLE)
 
-**AVOID** · score **42/100** · confidence 37%
+**AVOID** · score **43/100** · confidence 37%
 
 ## Issue
 
@@ -34,11 +34,11 @@ _Valuation basis: P/E only - EV/EBITDA unavailable (scale check failed - offer i
 
 | Category | Offered | Bid | Current | Projected final |
 |---|---|---|---|---|
-| NII | 6,410,400 | 2,645,442 | 0.41x | 12.26x |
-| QIB | 8,317,953 | 1,420,434 | 0.17x | 9.81x |
-| RETAIL | 14,957,600 | 8,390,487 | 0.56x | 4.47x |
-| bNII | 4,273,600 | 1,540,143 | 0.36x | 11.03x |
-| sNII | 2,136,800 | 1,105,299 | 0.52x | 14.71x |
+| NII | 6,410,400 | 11,139,000 | 1.74x | 24.08x |
+| QIB | 8,317,953 | 3,796,566 | 0.46x | 19.26x |
+| RETAIL | 14,957,600 | 25,007,619 | 1.67x | 11.00x |
+| bNII | 4,273,600 | 6,224,586 | 1.46x | 21.67x |
+| sNII | 2,136,800 | 4,914,414 | 2.30x | 28.89x |
 
 ## Demand — posterior view
 
@@ -46,43 +46,45 @@ _Final subscription as a distribution. The 80% interval is the honest width of w
 
 | Category | Now | Posterior median | 80% interval | Confidence |
 |---|---|---|---|---|
-| NII | 0.41x | **12.26x** | 2.17x – 69.15x | 22% |
-| QIB | 0.17x | **9.81x** | 1.84x – 52.22x | 23% |
-| RETAIL | 0.56x | **4.47x** | 1.33x – 15.01x | 36% |
-| bNII | 0.36x | **11.03x** | 1.85x – 65.93x | 20% |
-| sNII | 0.52x | **14.71x** | 2.61x – 82.98x | 22% |
+| NII | 1.74x | **24.08x** | 4.27x – 135.83x | 22% |
+| QIB | 0.46x | **19.26x** | 3.62x – 102.58x | 23% |
+| RETAIL | 1.67x | **11.00x** | 3.28x – 36.93x | 36% |
+| bNII | 1.46x | **21.67x** | 3.63x – 129.51x | 20% |
+| sNII | 2.30x | **28.89x** | 5.12x – 163.00x | 22% |
 
 _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — demand earns influence as the book fills._
 
 ## Listing expectation
 
-- Central estimate: **+22.8%**
-- Likely range: -4.2% to +49.8%
-- Probability of a positive listing: **80%**
+- Central estimate: **+31.5%**
+- Likely range: -1.5% to +64.4%
+- Probability of a positive listing: **83%**
 
 ## Allotment odds
 
 | Apply as | Lots | Capital blocked | Mechanism | P(allotment) | E[shares] |
 |---|---|---|---|---|---|
-| RETAIL | 1 | ₹14,946 | lottery | 28.1% | 40 |
-| RETAIL | 13 | ₹194,298 | lottery | 28.1% | 40 |
-| sNII | 14 | ₹209,244 | lottery | 95.2% | 134 |
+| RETAIL | 1 | ₹14,946 | lottery | 12.4% | 17 |
+| RETAIL | 13 | ₹194,298 | lottery | 12.4% | 17 |
+| sNII | 14 | ₹209,244 | lottery | 48.5% | 68 |
 
 > Retail is a lottery here: every winner gets exactly one lot, so a larger bid on one PAN does not improve your odds. Additional PANs do.
 
 ## Execution
 
-- Phase: **early**, 37h 12m to the UPI mandate cut-off
+- Phase: **early**, 22h 26m to the UPI mandate cut-off
 - Mandate cut-off: **2026-12-30T17:00+05:30 IST** (NSE issue circular)
 - Call: **WAIT**
 - Decide from the closing afternoon; mandate cut-off 30 Dec 17:00 IST.
   - QIB demand lands late - the book is not yet informative enough to commit against
-  - time to cut-off: 37h 12m
+  - time to cut-off: 22h 26m
 
 ## Why it scores where it does
 
 - RoNW 21.1% - strong returns on capital
 - High-Spread Compounder: RoNW (21.1%) exceeds Cost of Equity (13.6%) by 7.5pp
+- institutional book strong at 19.3x projected QIB
+- heavy retail demand (11.0x) - allotment will be a lottery
 - demand still early (26% of the bid window elapsed) - projections are indicative only
 - no GMP observed
 - mostly fresh capital (66%) into the business
@@ -97,4 +99,4 @@ _Score weighting right now: demand 5.0%, valuation 25.1%, financials 27.9% — d
 - Aggressive Accruals Warning: Negative/weak operating cash flow (CFO) despite reported accounting profit.
 
 ---
-*Generated 29 Dec 2026 03:48 by IPO Radar. Analysis only — not investment advice.*
+*Generated 29 Dec 2026 18:33 by IPO Radar. Analysis only — not investment advice.*
