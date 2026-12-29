@@ -1,7 +1,7 @@
 [
   {
     "symbol": "CONCEPTIA",
-    "ts": "2026-12-29T18:33:13",
+    "ts": "2026-12-30T01:22:49",
     "score": 69.1,
     "grade": "APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -150,13 +150,13 @@
       "symbol": "CONCEPTIA",
       "name": "Conceptia Technologies Limited",
       "clock": {
-        "now_ist": "2026-12-29T18:33:13+05:30",
-        "phase": "early",
-        "is_final_day": false,
+        "now_ist": "2026-12-30T01:22:49+05:30",
+        "phase": "final_day_morning",
+        "is_final_day": true,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "22h 26m",
+        "countdown": "15h 37m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -172,11 +172,17 @@
         "deadline_text": "Decide from 14:00 IST on the closing day; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 22h 26m"
+          "time to cut-off: 15h 37m"
         ]
       },
-      "alerts": [],
-      "max_level": "INFO"
+      "alerts": [
+        {
+          "level": "WATCH",
+          "kind": "final_day",
+          "message": "CONCEPTIA: closes today, 15h 37m to cut-off"
+        }
+      ],
+      "max_level": "WATCH"
     },
     "weights_used": {
       "demand": 19.9,
@@ -238,7 +244,7 @@
   },
   {
     "symbol": "TRANSLINE",
-    "ts": "2026-12-29T18:33:56",
+    "ts": "2026-12-30T01:23:50",
     "score": 61.3,
     "grade": "APPLY",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -435,13 +441,13 @@
       "symbol": "TRANSLINE",
       "name": "Transline Technologies Ltd.",
       "clock": {
-        "now_ist": "2026-12-29T18:33:56+05:30",
+        "now_ist": "2026-12-30T01:23:50+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "22h 26m",
+        "countdown": "15h 36m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -457,7 +463,7 @@
         "deadline_text": "Decide from the closing afternoon; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 22h 26m"
+          "time to cut-off: 15h 36m"
         ]
       },
       "alerts": [],
@@ -523,7 +529,7 @@
   },
   {
     "symbol": "SFIL",
-    "ts": "2026-12-29T18:33:41",
+    "ts": "2026-12-30T01:23:29",
     "score": 56.9,
     "grade": "NEUTRAL",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -741,13 +747,13 @@
       "symbol": "SFIL",
       "name": "Shriram Food Industry Ltd.",
       "clock": {
-        "now_ist": "2026-12-29T18:33:41+05:30",
+        "now_ist": "2026-12-30T01:23:29+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "22h 26m",
+        "countdown": "15h 36m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -763,7 +769,7 @@
         "deadline_text": "Decide from the closing afternoon; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 22h 26m"
+          "time to cut-off: 15h 36m"
         ]
       },
       "alerts": [],
@@ -826,7 +832,7 @@
   },
   {
     "symbol": "OSWALCABLE",
-    "ts": "2026-12-29T18:33:30",
+    "ts": "2026-12-30T01:23:13",
     "score": 42.6,
     "grade": "AVOID",
     "stance_listing": "apply for listing gains - attractive risk/reward",
@@ -1028,13 +1034,13 @@
       "symbol": "OSWALCABLE",
       "name": "Oswal Cables Ltd.",
       "clock": {
-        "now_ist": "2026-12-29T18:33:30+05:30",
+        "now_ist": "2026-12-30T01:23:13+05:30",
         "phase": "early",
         "is_final_day": false,
         "cutoff_at": "2026-12-30T17:00+05:30",
         "submit_by": "2026-12-30T16:00+05:30",
         "mandate_by": "2026-12-30T16:40+05:30",
-        "countdown": "22h 26m",
+        "countdown": "15h 36m",
         "source": "NSE issue circular"
       },
       "spikes": {},
@@ -1050,7 +1056,7 @@
         "deadline_text": "Decide from the closing afternoon; mandate cut-off 30 Dec 17:00 IST.",
         "rationale": [
           "QIB demand lands late - the book is not yet informative enough to commit against",
-          "time to cut-off: 22h 26m"
+          "time to cut-off: 15h 36m"
         ]
       },
       "alerts": [],
