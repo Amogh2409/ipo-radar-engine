@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_30 Dec 2026 17:46 IST_
+_31 Dec 2026 00:51 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
@@ -8,9 +8,7 @@ _30 Dec 2026 17:46 IST_
 
 | IPO | Closes | Score | Verdict | Est. listing | Retail P(allot) |
 |---|---|---|---|---|---|
-| [TRANSLINE](TRANSLINE.md) | None | 61 | APPLY | +45.9% | 7% |
-| [SFIL](SFIL.md) | None | 57 | NEUTRAL | +45.6% | 7% |
-| [OSWALCABLE](OSWALCABLE.md) | None | 43 | AVOID | +39.7% | 6% |
+| _no open or upcoming issues_ | | | | | |
 
 ## Closed and listed
 
