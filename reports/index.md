@@ -1,6 +1,6 @@
 # IPO Radar — live board
 
-_31 Dec 2026 18:13 IST_
+_01 Jan 2027 01:17 IST_
 
 > Personal research output, not investment advice. Verdicts come from a scoring model on public data; see the README disclaimer.
 
